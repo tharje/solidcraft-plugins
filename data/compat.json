@@ -122,6 +122,19 @@
    "solidcraft": "0.51.2",
    "tested": "2026-11-28"
   },
+  "gearlab-configurator": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "spur",
+    "measure-axes",
+    "configure-from-axes",
+    "bind-axes"
+   ],
+   "release": "v0.6.0",
+   "solidcraft": "0.51.2",
+   "tested": "2026-11-29"
+  },
   "gears": {
    "entries": 13,
    "loads": true,
