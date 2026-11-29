@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3D Printing Holes: SolidCraft plugin by SB97</title>
-<meta name="description" content="Holes made for 3D printing. Teardrop: select sketch circles and run it; each gets a small tip a few percent of the diameter above it, so the top of a…">
+<meta name="description" content="Holes that print without supports: Teardrop for horizontal holes, Sacrificial Bridges for counterbores printed upside down. Both stay parametric; with…">
 <link rel="canonical" href="https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SolidCraft Plugins">
 <meta property="og:title" content="3D Printing Holes: SolidCraft plugin by SB97">
-<meta property="og:description" content="Holes made for 3D printing. Teardrop: select sketch circles and run it; each gets a small tip a few percent of the diameter above it, so the top of a…">
+<meta property="og:description" content="Holes that print without supports: Teardrop for horizontal holes, Sacrificial Bridges for counterbores printed upside down. Both stay parametric; with…">
 <meta property="og:url" content="https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/">
-<meta property="og:image" content="https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/teardrop.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/cover.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "3D Printing Holes", "description": "Holes made for 3D printing. Teardrop: select sketch circles and run it; each gets a small tip a few percent of the diameter above it, so the top of a horizontal hole does not sag. Nothing selected: it draws an example hole.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "SB97", "url": "https://github.com/SB97"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/SB97/solidcraft-3d-printing-holes", "softwareVersion": "0.2.2", "image": "https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/teardrop.png", "downloadUrl": "https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.2.2/solidcraft-3d-printing-holes.zip", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-11-24T20:18:15Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "3D Printing Holes", "description": "Holes that print without supports: Teardrop for horizontal holes, Sacrificial Bridges for counterbores printed upside down. Both stay parametric; with nothing selected each builds an example.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "SB97", "url": "https://github.com/SB97"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/SB97/solidcraft-3d-printing-holes", "softwareVersion": "0.3.0", "image": "https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/cover.png", "downloadUrl": "https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.3.0/solidcraft-3d-printing-holes.zip", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-11-29T20:15:37Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "3D Printing Holes", "item": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/"}]}</script>
 </head>
 <body>
@@ -37,21 +37,21 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › 3D Printing Holes</p>
-  <h1>3D Printing Holes <span class="ver">v0.2.2</span></h1>
-  <a class="qc big" href="#quality" title="Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed.">✓ Quality checked · 7/7</a>
-  <p class="lead">Holes made for 3D printing. Teardrop: select sketch circles and run it; each gets a small tip a few percent of the diameter above it, so the top of a horizontal hole does not sag. Nothing selected: it draws an example hole.</p>
+  <h1>3D Printing Holes <span class="ver">v0.3.0</span></h1>
+  <a class="qc old big" href="#quality" title="Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed. The newer version has not been checked yet.">✓ Quality checked (v0.2.2) · 7/7</a>
+  <p class="lead">Holes that print without supports: Teardrop for horizontal holes, Sacrificial Bridges for counterbores printed upside down. Both stay parametric; with nothing selected each builds an example.</p>
   <div class="actions">
-    <a class="btn primary" href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.2.2/solidcraft-3d-printing-holes.zip">Download .zip</a>
+    <a class="btn primary" href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.3.0/solidcraft-3d-printing-holes.zip">Download .zip</a>
     <a class="btn gh" href="https://github.com/SB97/solidcraft-3d-printing-holes">Source on GitHub</a>
   </div>
-  <img class="hero-pic" src="https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/teardrop.png" alt="3D Printing Holes in SolidCraft">
+  <img class="hero-pic" src="https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/cover.png" alt="3D Printing Holes in SolidCraft">
   <div class="cols">
     <section>
       <h2>What it adds to SolidCraft</h2>
-      <ul><li>Teardrop</li></ul>
+      <ul><li>Teardrop</li><li>Sacrificial Bridges</li></ul>
       <h2>Install 3D Printing Holes</h2>
       <ol>
-        <li>Download the zip above (from release v0.2.2).</li>
+        <li>Download the zip above (from release v0.3.0).</li>
         <li>In SolidCraft: <b>Plugins › Install plugin…</b> and pick the zip.</li>
         <li>Run it from the <b>Plugins</b> menu, or its button in the ribbon (SolidCraft 0.42 and later).</li>
       </ol>
@@ -60,7 +60,7 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+3D+Printing+Holes&amp;plugin=3D+Printing+Holes+%28https%3A%2F%2Fgithub.com%2FSB97%2Fsolidcraft-3d-printing-holes%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/SB97">SB97</a></dd><dt>Category</dt><dd><a href="../../?category=3D%20printing">3D printing</a></dd><dt>Version</dt><dd>0.2.2</dd><dt>Latest release</dt><dd><a href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/tag/v0.2.2">v0.2.2</a> (2026-11-24)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 1 stars · ⬇ 568 downloads</dd><dt>Quality check</dt><dd title="Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed."><a href="#quality">Passed, v0.2.2 (2026-11-28)</a><br>7 of 7 runs passed</dd><dt>Tested</dt><dd title="Tested 2026-11-28 on Linux: SolidCraft 0.51.2 loaded this release and ran every command with its default values.">✓ Runs in SolidCraft 0.51.2 (2026-11-28)</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/SB97">SB97</a></dd><dt>Category</dt><dd><a href="../../?category=3D%20printing">3D printing</a></dd><dt>Version</dt><dd>0.3.0</dd><dt>Latest release</dt><dd><a href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/tag/v0.3.0">v0.3.0</a> (2026-11-29)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 1 stars · ⬇ 586 downloads</dd><dt>Quality check</dt><dd title="Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed. The newer version has not been checked yet."><a href="#quality">Passed, v0.2.2 (2026-11-28)</a><br>7 of 7 runs passed</dd></dl>
       <div class="chips"><span>3d-printing</span></div>
     </aside>
   </div>
@@ -68,7 +68,7 @@
     <h2>Quality check: passed · 7 of 7 runs passed</h2>
     <p class="meta-line">Version 0.2.2, checked 2026-11-28 by tharje in SolidCraft 0.50.0 on a 4-core Intel i7-4770K with 6 GB, Linux.
       <a href="../../quality/">What a quality check is ›</a></p>
-    
+    <p class="note">This check is for version 0.2.2; version 0.3.0 has not been checked yet.</p>
     
     <ul class="criteria"><li class="yes"><b>✓</b> Installs and loads in the newest SolidCraft <span class="why"><code>plugin check</code>: no problems.</span></li><li class="yes"><b>✓</b> Every command runs, with its defaults and with real settings <span class="why">7 runs on a picked sketch circle. Apply to all needs the sketch open, and says so.</span></li><li class="yes"><b>✓</b> Makes whole, valid bodies that can be edited <span class="why">It changes sketch circles; no bodies are made.</span></li><li class="yes"><b>✓</b> Asks for no more than it needs, and never for the network <span class="why">Only sketch commands. No files, no network.</span></li><li class="yes"><b>✓</b> Open source licence, a README, and a release with its zip <span class="why">MIT, README, a zip on the release.</span></li><li class="yes"><b>✓</b> Takes issues, for questions and bugs</li></ul>
     
@@ -76,13 +76,13 @@
     
   </section>
   <section class="notes">
-    <h2>What's new in v0.2.2 (2026-11-24)</h2>
-    <p><b>Full Changelog</b>: <a href="https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.1...v0.2.2" rel="nofollow noopener">https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.1...v0.2.2</a></p>
-    <p><a href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/tag/v0.2.2">The release on GitHub ›</a></p>
+    <h2>What's new in v0.3.0 (2026-11-29)</h2>
+    <p><b>Full Changelog</b>: <a href="https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.2...v0.3.0" rel="nofollow noopener">https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.2...v0.3.0</a></p>
+    <p><a href="https://github.com/SB97/solidcraft-3d-printing-holes/releases/tag/v0.3.0">The release on GitHub ›</a></p>
   </section>
   <section class="more">
     <h2>Similar SolidCraft plugins</h2>
-    <ul><li><a href="../mould-maker/">Mould Maker</a> <span>Printed moulds sized to your printer. Round: bowls, planters. Box: flat-sided parts.…</span></li><li><a href="../solidcraft-aprilcube/">AprilCube</a> <span>Generate printable cuboids and voxel targets with AprilTag or ArUco markers, edge…</span></li><li><a href="../filament-swatch/">Filament Swatch</a> <span>Filament sample tiles: brand, material, colour and temperatures in text, and thin steps…</span></li><li><a href="../mesh-solidify/">Mesh Solidify</a> <span>Rebuild a broken mesh body (holes, open shells, overlaps) as one watertight, printable…</span></li><li><a href="../breakaway-supports/">Breakaway Supports</a> <span>Generate one hollow support with dotted contacts under level faces.</span></li><li><a href="../gear-kit/">Gear Kit</a> <span>Gears and timing belt pulleys for SolidCraft: spur, helical, herringbone, ring gear,…</span></li></ul>
+    <ul><li><a href="../revmesh-convert/">revmesh-convert</a> <span>Converts a mesh body in the open design into an editable parametric history: pick a…</span></li><li><a href="../mould-maker/">Mould Maker</a> <span>Printed moulds sized to your printer. Round: bowls, planters. Box: flat-sided parts.…</span></li><li><a href="../solidcraft-aprilcube/">AprilCube</a> <span>Generate printable cuboids and voxel targets with AprilTag or ArUco markers, edge…</span></li><li><a href="../filament-swatch/">Filament Swatch</a> <span>Filament sample tiles: brand, material, colour and temperatures in text, and thin steps…</span></li><li><a href="../mesh-solidify/">Mesh Solidify</a> <span>Rebuild a broken mesh body (holes, open shells, overlaps) as one watertight, printable…</span></li><li><a href="../breakaway-supports/">Breakaway Supports</a> <span>Generate one hollow support with dotted contacts under level faces.</span></li></ul>
     <p><a href="../../">All SolidCraft plugins ›</a></p>
   </section>
 </main>
