@@ -199,9 +199,9 @@
     "layout-remove",
     "layout-restore"
    ],
-   "release": "v1.7.1",
+   "release": "v1.7.2",
    "solidcraft": "0.52.0",
-   "tested": "2026-11-29"
+   "tested": "2026-11-30"
   },
   "gridfinity-bitcldr": {
    "entries": 2,
