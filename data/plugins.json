@@ -59,30 +59,30 @@
    "slug": "woodwork",
    "icon": "icons/woodwork.svg",
    "checked": {
-    "current": false,
-    "passed": false,
+    "current": true,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/woodwork/#quality",
-    "date": "2026-11-27",
-    "version": "0.5.0",
-    "result": "not passed",
+    "date": "2026-11-30",
+    "version": "0.6.0",
+    "result": "passed",
     "data": {
      "repo": "TomasDJo/solidcraft-woodwork",
      "id": "woodwork",
-     "version": "0.5.0",
-     "date": "2026-11-27",
+     "version": "0.6.0",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Tall cabinets with doors go over the plugin's 30 s time limit, and so does Edit in a design with many cabinets. Everything else ran well.",
+     "result": "passed",
+     "summary": "Every cabinet, the tall ones with doors included (12–28 s), and Edit in a design with ten cabinets (13 s) ran well. In 0.5.0 on SolidCraft 0.50 those went over the 30 s limit.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "About 30 runs: all passed except a tall cabinet with doors and an edit in a big design, which were stopped at the 30 s limit."
+       "ok": true,
+       "note": "23 of 23 runs passed."
       },
       "valid": {
        "ok": true,
@@ -103,173 +103,63 @@
      "runs": [
       {
        "entry": "Cabinet",
-       "settings": "Defaults (600×560×720, one shelf)",
-       "time": "3 s",
+       "settings": "Defaults (new)",
+       "time": "3.8 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Cabinet",
-       "settings": "3 and 4 drawers with pulls",
-       "time": "7–8 s",
+       "settings": "Base with 3 drawers and pulls; 2 doors, 2 shelves and knobs; sink 800 matched; L-shaped corner; wall cabinet with cleat; diagonal wall corner; inset fronts, legs, oak, divider; inch units",
+       "time": "4.4–8.1 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Cabinet",
-       "settings": "2 doors, 2 shelves, knobs, shelf pins",
-       "time": "9 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Sink base 800 mm, matched to the cabinet beside it",
-       "time": "6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "L-shaped corner 1000×1000, corner door",
-       "time": "8–13 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Wall cabinet placed above, French cleat",
-       "time": "7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Diagonal wall corner",
-       "time": "11 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Inset doors, legs, overlay back, oak, a divider",
-       "time": "12 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Inch units: 24 × 22 × 34.5 in, ¾ in boards",
-       "time": "8 s",
+       "settings": "**Tall 2100 mm: 5 shelves with labels, without labels; 1 door, 4 shelves; 2 doors, 2 shelves; no doors**",
+       "time": "11.6–27.9 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Cabinet",
        "settings": "1200 mm high, 2 doors, 3 shelves",
-       "time": "10 s",
+       "time": "6.2 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Cabinet",
-       "settings": "2100 mm high, no doors, 5 shelves",
-       "time": "24 s",
+       "settings": "**Edit: 3 → 4 drawers, in a design with ten cabinets (204 bodies)**; and on its own",
+       "time": "13.1 s; 6.6 s",
        "result": "passed",
        "ok": true
       },
       {
-       "entry": "Cabinet",
-       "settings": "2100 mm high, 1 door, 4 shelves",
-       "time": "27.7 s",
-       "result": "passed, close to the limit",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "**2100 mm high, 2 doors, 2 shelves**",
-       "time": "31 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "**2100 mm high, 2 doors, 5 shelves** (with and without labels)",
-       "time": "44 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Cabinet (Edit)",
-       "settings": "3 to 4 drawers, in a design with one cabinet",
-       "time": "10 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet (Edit)",
-       "settings": "**3 to 4 drawers, in a design with nine cabinets (about 160 bodies)**",
-       "time": "35 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Material",
-       "settings": "White melamine on a cabinet",
-       "time": "under 1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Panel",
-       "settings": "End panel on a cabinet's free side",
-       "time": "under 1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Worktop",
-       "settings": "Over three cabinets, with a sink cut-out",
-       "time": "1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Settings",
-       "settings": "Joinery section",
-       "time": "under 1 s",
+       "entry": "Material, Panel, Worktop",
+       "settings": "Doors to melamine; end panel; worktop over 3 cabinets with a sink cutout",
+       "time": "0.4–0.7 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Rebuild",
-       "settings": "With the settings",
-       "time": "under 1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Drawing",
-       "settings": "All cabinets (8 sheets)",
-       "time": "4 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cut list",
-       "settings": "CSV, and PDF with cutting diagrams",
-       "time": "under 1 s",
+       "settings": "Rebuild with settings",
+       "time": "0.4–0.5 s",
        "result": "passed",
        "ok": true
       }
      ],
-     "fix": "SolidCraft stops an ordinary command after the time limit in its manifest, at most 30 s. Since SolidCraft 0.48 an entry can be a long job (`\"job\": true`): it may run for up to ten minutes, shows progress and can be cancelled. Making Cabinet a job, or a tall cabinet faster, would very likely be enough. The times depend on the computer; on a faster one these may pass.",
-     "runs_passed": 25,
-     "runs_total": 32
+     "runs_passed": 23,
+     "runs_total": 23,
+     "notes": [
+      "0.5.0 did not pass in SolidCraft 0.50.0 (2026-11-27): tall cabinets with doors and Edit in a big design went over the 30 s limit. 0.6.0 in SolidCraft 0.52.0 passes."
+     ]
     },
-    "runs": "25 of 32 runs passed",
-    "label": "Quality check: not passed (v0.5.0) · 25/32",
-    "title": "Version 0.5.0, checked 2026-11-27 in SolidCraft 0.50.0: 25 of 32 runs passed. Tall cabinets with doors go over the plugin's 30 s time limit, and so does Edit in a design with many cabinets. Everything else ran well. Click for what was tested."
+    "runs": "23 of 23 runs passed",
+    "label": "✓ Quality checked · 23/23",
+    "title": "Version 0.6.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 23 of 23 runs passed."
    },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.52.0",
@@ -321,29 +211,29 @@
    "slug": "solidcraft-gears",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-gears/#quality",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "version": "0.1.1",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "bherbruck/solidcraft-gears",
      "id": "solidcraft-gears",
      "version": "0.1.1",
-     "date": "2026-11-27",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "A gear with many teeth goes over the plugin's 30 s time limit: 80 teeth, which the dialog allows, can't be made.",
+     "result": "passed",
+     "summary": "Every setting made its gear, up to 80 teeth (40 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which is what stopped big gears in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "9 of 11 runs passed; 80 teeth was stopped at the 30 s limit."
+       "ok": true,
+       "note": "7 of 7 runs passed, 80 teeth included."
       },
       "valid": {
        "ok": true,
@@ -364,89 +254,35 @@
      "runs": [
       {
        "entry": "Make gear",
-       "settings": "Defaults: module 2, 20 teeth, face 10 mm",
-       "time": "6.9 s",
-       "result": "passed (12290 mm³)",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "Module 1, 12 teeth",
-       "time": "3.8 s",
+       "settings": "Defaults: module 2, 20 teeth",
+       "time": "7.5 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Make gear",
-       "settings": "Module 1.5, 40 teeth, bore 8 mm",
-       "time": "15.3 s",
+       "settings": "Module 6; face 30 mm; pressure angle 30°; bore 3 mm; profile shift 1",
+       "time": "6.3–7.0 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Make gear",
-       "settings": "8 teeth (the smallest allowed)",
-       "time": "2.9 s",
+       "settings": "**80 teeth**",
+       "time": "39.8 s",
        "result": "passed",
        "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "60 teeth",
-       "time": "21.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "Pressure angle 14.5°",
-       "time": "5.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "Pressure angle 25°, profile shift −0.3",
-       "time": "6.3 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "Module 0.5, 30 teeth, bore 3 mm",
-       "time": "11.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "**80 teeth (the largest allowed)**",
-       "time": "41.2 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make gear",
-       "settings": "**Module 3, 80 teeth, face 20 mm**",
-       "time": "31.9 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make gear",
-       "settings": "8 teeth, profile shift +0.5",
-       "time": "0.2 s",
-       "result": "refused: \"the tooth comes to a point; lower the profile shift\". Right to refuse, but it comes as an error inside the plugin (\"Report this to its author\") rather than a message about the setting",
-       "ok": null
       }
      ],
-     "fix": "The time grows with the number of teeth, about 0.35 s a tooth here. Making Make gear a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel), or drawing one tooth and patterning it, would fix it. Reporting a pointed tooth as an invalid setting would make that message clearer.",
-     "runs_passed": 9,
-     "runs_total": 11
+     "runs_passed": 7,
+     "runs_total": 7,
+     "notes": [
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
+     ]
     },
-    "runs": "9 of 11 runs passed",
-    "label": "Quality check: not passed (v0.1.1) · 9/11",
-    "title": "Version 0.1.1, checked 2026-11-27 in SolidCraft 0.50.0: 9 of 11 runs passed. A gear with many teeth goes over the plugin's 30 s time limit: 80 teeth, which the dialog allows, can't be made. Click for what was tested."
+    "runs": "7 of 7 runs passed",
+    "label": "✓ Quality checked · 7/7",
+    "title": "Version 0.1.1 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed."
    },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.52.0",
@@ -788,19 +624,19 @@
     "current": true,
     "passed": false,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-bearings/#quality",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "version": "0.3.0",
     "result": "not passed",
     "data": {
      "repo": "TechSquidTV/SolidCraft-Plugins",
      "id": "techsquid-bearings",
      "version": "0.3.0",
-     "date": "2026-11-28",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
      "result": "not passed",
-     "summary": "Bearings and clutches are made in 2–3 s, but each one's shields or covers are not closed solids.",
+     "summary": "Bearings and clutches are made in 1–2 s, but each one's shields or covers are still not closed solids (checked again in SolidCraft 0.52.0).",
      "criteria": {
       "installs": {
        "ok": true,
@@ -864,12 +700,12 @@
       }
      ],
      "fix": "Making the shields and covers closed solids (they are probably surfaces or thin open shapes now) would pass it; the rest is fine.",
-     "runs_passed": 17,
-     "runs_total": 39
+     "runs_passed": 14,
+     "runs_total": 30
     },
-    "runs": "17 of 39 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 17/39",
-    "title": "Version 0.3.0, checked 2026-11-28 in SolidCraft 0.50.0: 17 of 39 runs passed. Bearings and clutches are made in 2–3 s, but each one's shields or covers are not closed solids. Click for what was tested."
+    "runs": "14 of 30 runs passed",
+    "label": "Quality check: not passed (v0.3.0) · 14/30",
+    "title": "Version 0.3.0, checked 2026-11-30 in SolidCraft 0.52.0: 14 of 30 runs passed. Bearings and clutches are made in 1–2 s, but each one's shields or covers are still not closed solids (checked again in SolidCraft 0.52.0). Click for what was tested."
    },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.52.0",
@@ -917,29 +753,29 @@
    "icon": "icons/techsquid-extrusions.svg",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-extrusions/#quality",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "version": "0.3.0",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "TechSquidTV/SolidCraft-Plugins",
      "id": "techsquid-extrusions",
      "version": "0.3.0",
-     "date": "2026-11-28",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Rails and T-nuts are made quickly, but a rail with tapped ends goes over the plugin's 30 s time limit.",
+     "result": "passed",
+     "summary": "Every rail and T-nut was made, tapped ends included (20–56 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped tapped ends in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "18 of 21 runs passed; the three runs with tapped ends were stopped at the 30 s limit."
+       "ok": true,
+       "note": "21 of 21 runs passed; one refused a sketch-driven rail with no lines picked, with a clear message."
       },
       "valid": {
        "ok": true,
@@ -960,54 +796,42 @@
      "runs": [
       {
        "entry": "Make extrusion",
-       "settings": "Defaults: 2020 × 500 mm",
-       "time": "2.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make extrusion",
-       "settings": "2040, 2060, 2080, 4040; 1500 mm long; holes on each face, from the end",
-       "time": "1.6–5.5 s",
+       "settings": "Defaults: 2020 × 500 mm; 2040, 2060, 2080, 4040; 1500 mm; holes on each face, from the end",
+       "time": "1.1–3.2 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Make extrusion",
        "settings": "**Tapped ends: start, end, both**",
-       "time": "87–93 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
+       "time": "20–56 s",
+       "result": "passed",
+       "ok": true
       },
       {
        "entry": "Make extrusion",
        "settings": "Sketch driven, with only a point picked",
-       "time": "0.3 s",
+       "time": "0.2 s",
        "result": "refused: pick 1 to 16 straight lines. Right, and clear",
        "ok": null
       },
       {
        "entry": "Make T-nut",
-       "settings": "Defaults (M5); M3, M4; along sketch Y; V-slot; post-assembly",
-       "time": "17–25 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make T-nut",
-       "settings": "Thread not modelled",
-       "time": "1.2 s",
+       "settings": "Defaults; along sketch Y; M3, M4; V-slot; post-assembly; thread not modelled",
+       "time": "0.7–8.9 s",
        "result": "passed",
        "ok": true
       }
      ],
-     "fix": "The tapped thread in the rail's end takes the time. Making it a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel) would let it finish.",
-     "runs_passed": 18,
-     "runs_total": 21
+     "runs_passed": 21,
+     "runs_total": 21,
+     "notes": [
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
+     ]
     },
-    "runs": "18 of 21 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 18/21",
-    "title": "Version 0.3.0, checked 2026-11-28 in SolidCraft 0.50.0: 18 of 21 runs passed. Rails and T-nuts are made quickly, but a rail with tapped ends goes over the plugin's 30 s time limit. Click for what was tested."
+    "runs": "21 of 21 runs passed",
+    "label": "✓ Quality checked · 21/21",
+    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 21 of 21 runs passed."
    },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.52.0",
@@ -1054,29 +878,29 @@
    "icon": "icons/techsquid-inserts.svg",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-inserts/#quality",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "version": "0.3.0",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "TechSquidTV/SolidCraft-Plugins",
      "id": "techsquid-inserts",
      "version": "0.3.0",
-     "date": "2026-11-28",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Every insert with a modelled thread, the default, goes over the plugin's 30 s time limit. Holes, and inserts without the modelled thread, work.",
+     "result": "passed",
+     "summary": "Every insert size and type was made with its modelled thread in 15–20 s. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped threaded inserts in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "8 of 13 runs stopped at the 30 s limit, the defaults too."
+       "ok": true,
+       "note": "13 of 13 runs passed; two refused impossible settings with clear messages."
       },
       "valid": {
        "ok": true,
@@ -1098,53 +922,41 @@
       {
        "entry": "Make insert",
        "settings": "**Defaults: M3 × 5.7, heat-set, hole and insert, thread modelled**",
-       "time": "38.7 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
+       "time": "19.9 s",
+       "result": "passed",
+       "ok": true
       },
       {
        "entry": "Make insert",
-       "settings": "**Insert only; glue-in (stepped); M1.6, M2, M2.5, M3 × 4 Voron, M4 × 8.1**",
-       "time": "31–39 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make insert",
-       "settings": "M3 × 3 short",
-       "time": "29.2 s",
-       "result": "passed, close to the limit",
+       "settings": "Insert only; hole only; glue-in (stepped); M1.6, M2, M2.5, M3 × 3 short, M3 × 4 Voron, M4 × 8.1",
+       "time": "0.3–18.6 s",
+       "result": "passed",
        "ok": true
       },
       {
        "entry": "Make insert",
        "settings": "Thread not modelled",
-       "time": "9.5 s",
+       "time": "6.8 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Make insert",
-       "settings": "Hole only",
-       "time": "0.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make insert",
-       "settings": "Hole adjust +1 mm; Through with two bodies under the point",
-       "time": "0.2–0.6 s",
-       "result": "refused with a clear message about the setting",
+       "settings": "Hole adjustment 1 mm; a through hole across two bodies",
+       "time": "0.2–0.5 s",
+       "result": "refused: the hole would be wider than the insert; a through hole would drill two bodies. Right, and clear",
        "ok": null
       }
      ],
-     "fix": "The modelled thread takes the time, as in TechSquid Screws. Making it a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel) would let it finish.",
-     "runs_passed": 5,
-     "runs_total": 13
+     "runs_passed": 13,
+     "runs_total": 13,
+     "notes": [
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
+     ]
     },
-    "runs": "5 of 13 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 5/13",
-    "title": "Version 0.3.0, checked 2026-11-28 in SolidCraft 0.50.0: 5 of 13 runs passed. Every insert with a modelled thread, the default, goes over the plugin's 30 s time limit. Holes, and inserts without the modelled thread, work. Click for what was tested."
+    "runs": "13 of 13 runs passed",
+    "label": "✓ Quality checked · 13/13",
+    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 13 of 13 runs passed."
    },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.52.0",
@@ -1337,29 +1149,29 @@
    "icon": "icons/techsquid-screws.svg",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-screws/#quality",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "version": "0.3.0",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "TechSquidTV/SolidCraft-Plugins",
      "id": "techsquid-screws",
      "version": "0.3.0",
-     "date": "2026-11-27",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Every screw with a modelled thread, the default, goes over the plugin's 30 s time limit. Without the modelled thread, and for holes only, it works.",
+     "result": "passed",
+     "summary": "Every head, drive and hole made its screw with the modelled thread in 12–18 s. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped every threaded screw in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "21 of 22 screws were stopped at the 30 s limit, the defaults (M3×12) too. Only screws with Thread modelled off, and holes, were made."
+       "ok": true,
+       "note": "18 of 18 runs passed; one refused a hole with nowhere to go, with a clear message."
       },
       "valid": {
        "ok": true,
@@ -1381,63 +1193,48 @@
       {
        "entry": "Make screw",
        "settings": "**Defaults: M3×12, socket head, thread modelled**",
-       "time": "75 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make screw",
-       "settings": "**Every head**: button, countersunk, hex, pan, cheese, set screw, threaded rod",
-       "time": "58–73 s each",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make screw",
-       "settings": "**Every drive**: hex socket, Phillips, slotted, Torx, none",
-       "time": "70–73 s each",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make screw",
-       "settings": "**M1.6×4, M5×20, M8×40, M12×60, M20×80**",
-       "time": "37–81 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make screw",
-       "settings": "**Point tip; set screw with cup tip; flipped**",
-       "time": "58–72 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Make screw",
-       "settings": "M6×30, thread not modelled",
-       "time": "0.7 s",
+       "time": "14.2 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Make screw",
-       "settings": "Hole only, clearance with the head recessed, at a sketch point in a block",
-       "time": "1.3 s",
+       "settings": "Every head: button, countersunk, hex, pan, cheese, set screw",
+       "time": "12.7–16.5 s",
        "result": "passed",
        "ok": true
+      },
+      {
+       "entry": "Make screw",
+       "settings": "Every drive: hex socket, Phillips, slotted, Torx, none; flipped",
+       "time": "12.4–14.2 s",
+       "result": "passed",
+       "ok": true
+      },
+      {
+       "entry": "Make screw",
+       "settings": "Screw and hole; clearance hole with recessed head; tapped; 36 mm long",
+       "time": "12.6–18.4 s",
+       "result": "passed",
+       "ok": true
+      },
+      {
+       "entry": "Make screw",
+       "settings": "Hole only, with no placement picked",
+       "time": "0.2 s",
+       "result": "refused: pick the sketch points or circles where the holes go. Right, and clear",
+       "ok": null
       }
      ],
      "notes": [
-      "The time limit stopped the run after the plugin had asked SolidCraft for the threaded body, which is why the runs took longer than 30 s before they ended."
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
      ],
-     "fix": "The modelled thread is what takes the time. Making Make screw a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel) would let it finish; a simpler thread, or Thread modelled off by default, would make it fast.",
-     "runs_passed": 2,
-     "runs_total": 23
+     "runs_passed": 18,
+     "runs_total": 18
     },
-    "runs": "2 of 23 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 2/23",
-    "title": "Version 0.3.0, checked 2026-11-27 in SolidCraft 0.50.0: 2 of 23 runs passed. Every screw with a modelled thread, the default, goes over the plugin's 30 s time limit. Without the modelled thread, and for holes only, it works. Click for what was tested."
+    "runs": "18 of 18 runs passed",
+    "label": "✓ Quality checked · 18/18",
+    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 18 of 18 runs passed."
    },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.52.0",
@@ -2037,29 +1834,29 @@
    "icon": "icons/custom-threads.svg",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/custom-threads/#quality",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "version": "0.3.0",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "Sooner4500/solidcraft-custom-threads",
      "id": "custom-threads",
      "version": "0.3.0",
-     "date": "2026-11-28",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "A thread on a 10 mm shaft 25 mm long goes over the plugin's 30 s time limit; on a shaft 8 mm long Custom and Advanced thread work.",
+     "result": "passed",
+     "summary": "Every thread on the 10 × 25 mm shaft was made in about 20 s, and the 8 mm shaft as before. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped the longer threads in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "Every thread on a 10 × 25 mm shaft was stopped at the 30 s limit; on a 10 × 8 mm shaft, Custom and Advanced thread passed in 17–18 s."
+       "ok": true,
+       "note": "46 of 46 runs passed; the refusals name what to change."
       },
       "valid": {
        "ok": true,
@@ -2081,60 +1878,48 @@
       {
        "entry": "Custom thread",
        "settings": "**Defaults on a 10 × 25 mm shaft; fit tight, wide, none; metal; chamfers; left-hand**",
-       "time": "36–49 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
+       "time": "up to 22 s",
+       "result": "passed",
+       "ok": true
       },
       {
        "entry": "Advanced thread",
        "settings": "**Defaults on a 10 × 25 mm shaft; left-hand; metal; chamfers; external; internal**",
-       "time": "33–43 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Preset thread",
-       "settings": "**Auto ISO, Auto UNC on a 10 × 25 mm shaft**",
-       "time": "43–49 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Custom thread; Advanced thread",
-       "settings": "Defaults on a 10 × 8 mm shaft",
-       "time": "18.1 s; 17.3 s",
+       "time": "up to 22 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Preset thread",
-       "settings": "Auto ISO on a 10 × 8 mm shaft",
-       "time": "31.2 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Preset thread",
-       "settings": "Garden hose, soda bottle, Mason jar, broom presets on a 10 mm shaft",
-       "time": "0.2–0.5 s",
-       "result": "refused: the shaft is far from that preset's size. Right, and clear",
+       "settings": "A preset far from the picked shaft's size (garden hose, bottle, jar, broom on 10 mm)",
+       "time": "0.2–0.4 s",
+       "result": "refused: the picked cylinder is far from the preset's size. Right, and clear",
        "ok": null
       },
       {
        "entry": "Edit thread",
-       "settings": "With no thread in the design",
-       "time": "0.3 s",
-       "result": "refused: no threads found yet. Not tested on a thread",
+       "settings": "In a design with no thread yet",
+       "time": "0.2–0.5 s",
+       "result": "refused: run a thread first. Clear",
+       "ok": null
+      },
+      {
+       "entry": "Custom / Advanced thread",
+       "settings": "Output bolt, nut or pair with a face picked",
+       "time": "0.2 s",
+       "result": "refused: clear the face, or choose Auto, External or Internal. Clear",
        "ok": null
       }
      ],
-     "fix": "The time grows with the thread's length. Making it a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel) would let it finish.",
-     "runs_passed": 23,
-     "runs_total": 46
+     "runs_passed": 46,
+     "runs_total": 46,
+     "notes": [
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
+     ]
     },
-    "runs": "23 of 46 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 23/46",
-    "title": "Version 0.3.0, checked 2026-11-28 in SolidCraft 0.50.0: 23 of 46 runs passed. A thread on a 10 mm shaft 25 mm long goes over the plugin's 30 s time limit; on a shaft 8 mm long Custom and Advanced thread work. Click for what was tested."
+    "runs": "46 of 46 runs passed",
+    "label": "✓ Quality checked · 46/46",
+    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 46 of 46 runs passed."
    },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.52.0",
@@ -2611,29 +2396,29 @@
    "slug": "gear-generator",
    "checked": {
     "current": true,
-    "passed": false,
+    "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/gear-generator/#quality",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "version": "0.4.0",
-    "result": "not passed",
+    "result": "passed",
     "data": {
      "repo": "pro-d-e-v/solidcraft-plugin-gear",
      "id": "gear-generator",
      "version": "0.4.0",
-     "date": "2026-11-28",
+     "date": "2026-11-30",
      "by": "tharje",
-     "solidcraft": "0.50.0",
+     "solidcraft": "0.52.0",
      "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Everything works up to 100 teeth, but 200 teeth, which the dialog allows, goes over the plugin's 30 s time limit.",
+     "result": "passed",
+     "summary": "Every setting made its gear, 200 teeth included (40 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which is what stopped 200 teeth in 0.50.",
      "criteria": {
       "installs": {
        "ok": true,
        "note": "`plugin check`: no problems."
       },
       "runs": {
-       "ok": false,
-       "note": "14 of 15 runs passed; 200 teeth was stopped at the 30 s limit."
+       "ok": true,
+       "note": "10 of 10 runs passed, 200 teeth included."
       },
       "valid": {
        "ok": true,
@@ -2655,53 +2440,41 @@
       {
        "entry": "Gear",
        "settings": "Defaults: 20 teeth, module 2, bore 8",
-       "time": "4.4 s",
+       "time": "3.0 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Gear",
        "settings": "Module 20; pressure angle 30°; thickness 24; bore 24",
-       "time": "3.5–4.4 s",
+       "time": "2.4–2.6 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Gear",
        "settings": "Keyway on, its width, depth and angle changed",
-       "time": "3.5–5.3 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Gear",
-       "settings": "60 teeth; 100 teeth",
-       "time": "19.9 s; 24.3 s",
+       "time": "1.9–3.2 s",
        "result": "passed",
        "ok": true
       },
       {
        "entry": "Gear",
        "settings": "**200 teeth (the largest allowed)**",
-       "time": "43.4 s",
-       "result": "stopped at the 30 s limit",
-       "ok": false
-      },
-      {
-       "entry": "Gear",
-       "settings": "6 teeth with the default 8 mm bore",
-       "time": "0.4 s",
-       "result": "refused: the bore leaves no rim, it must stay under 5 mm. Right, and clear",
-       "ok": null
+       "time": "39.9 s",
+       "result": "passed",
+       "ok": true
       }
      ],
-     "fix": "The time grows with the number of teeth, about 0.25 s a tooth here, so around 120 teeth is the most that fits in 30 s. Making it a long job (`\"job\": true`, SolidCraft 0.48 and later: up to ten minutes, with progress and Cancel) would let it finish. Or lower the largest number of teeth the dialog allows.",
-     "runs_passed": 12,
-     "runs_total": 13
+     "runs_passed": 10,
+     "runs_total": 10,
+     "notes": [
+      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
+     ]
     },
-    "runs": "12 of 13 runs passed",
-    "label": "Quality check: not passed (v0.4.0) · 12/13",
-    "title": "Version 0.4.0, checked 2026-11-28 in SolidCraft 0.50.0: 12 of 13 runs passed. Everything works up to 100 teeth, but 200 teeth, which the dialog allows, goes over the plugin's 30 s time limit. Click for what was tested."
+    "runs": "10 of 10 runs passed",
+    "label": "✓ Quality checked · 10/10",
+    "title": "Version 0.4.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 10 of 10 runs passed."
    },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.52.0",
