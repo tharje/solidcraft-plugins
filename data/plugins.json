@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T05:20:49Z",
+ "generated": "2026-11-30T08:31:01Z",
  "plugins": [
   {
    "repo": "TomasDJo/solidcraft-woodwork",
@@ -51,7 +51,7 @@
     "zip": "https://github.com/TomasDJo/solidcraft-woodwork/releases/download/v0.6.0/woodwork-0.6.0.zip",
     "notes": "Needs SolidCraft 0.51.2 or later.\n\n## Place cabinets along a wall\n\nModel the room first, then put the cabinets against it. With Place **Along a line**, pick a sketch line, the bottom edge of a wall or a wall's face. The cabinet stands with its back on that line, starting from the left end, the right end or the middle, with an offset. **Width from line** makes it as wide as the line, and **Height from line** as tall as a second line, for example up to the underside of a window. Give the sketch line a length dimension and the cabinet follows it at once. For a wall's edge or face, run Apply settings after changing the wall. Select the line before you open Cabinet, and Place is set to Along a line with that line already picked.\n\n| Two cabinets against a wall, from its left and right ends | Width from line: one cabinet fills the wall between two side walls |\n|---|---|\n| ![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/line.png) | ![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/line-fill.png) |\n\n## Mobile base: a workbench that rolls\n\n**Mobile base** is a new function. Pick a board of each cabinet, and it makes one frame under all of them, boards on edge with a cross board where two cabinets meet. It stands the frame on locking casters, with a block in each corner and a pair in the middle of a long frame, and lifts the cabinets onto it. The cut list lists the frame's boards and blocks and counts the casters.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/base.png)\n\n*One frame on locking casters under a run of two cabinets.*\n\nCabinets standing side by side on the base are bolted together. Where two sides touch, four 9 mm holes for M6 connector bolts go through both sides, counterbored on the outside so the bolt's head, the nut and a washer sit below the surface. The cut list counts `Connector bolt, M6` and two `Washer, M6` a bolt.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/base-bolts.png)\n\n*Four bolt holes through the touching sides of two cabinets, seen through the boards.*\n\nThe cabinets are also screwed down to the frame. Where a cabinet's bottom rests on a frame board, two 4.5 mm holes for 4 x 50 mm screws go down through the bottom into the board. The cut list counts them as `Frame screw, 4 x 50 mm`. Make the cabinets with Plinth No: a cabinet on a plinth doesn't rest on the frame and gets no screws.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/base-screws.png)\n\n*Two holes down through the cabinet's bottom into each frame board under it, seen through the boards.*\n\n**Frame of: Timber** builds the frame of solid timber on edge instead of boards: 48 x 98 mm by default, or any section you set with Timber thickness and Timber width. The cut list buys it in running metres per section, under \"Timber, bought to length\", and lists each caster block as a piece of its own. Put a price per metre in Prices, such as `Timber 48x98 = 3.5`, and the cost estimate counts it.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/base-timber.png)\n\n*A mobile base of 48 x 98 timber.*\n\n**Stiffeners** go across the frame so no two boards across are more than **Stiffener spacing** apart (600 mm by default). The casters go in the four corners and, on a long base, in evenly spaced pairs between them, at most 1500 mm apart. The boards along the frame stop at every board across, so none run through each other.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/92db3523e2f843063aa9ad18f14bb30529758e60/docs/images/base-stiffeners.png)\n\n*A long base seen from below: stiffeners across the frame and casters spaced evenly between the corners.*\n\n**Edit a base like a cabinet.** Pick a board of the base and open Mobile base: the dialog starts at that base's values. Pick cabinets beside it, and they are added to the base. Mobile base runs as a long job, with progress and Cancel, so a long run of cabinets fits.\n\n**The base follows its cabinets.** Apply settings makes every base again under its cabinets, so the frame fits a cabinet that changed size, and a cabinet placed along a line goes back onto its line with its base under it.\n\n## Connector bolts without a base\n\n**Connector bolts** is also a function of its own: pick cabinets that stand side by side, and it drills the same counterbored M6 bolt holes through their touching sides, with no mobile base.\n\n## Handles: set apart for doors and drawers, or none at all\n\nHandles are now two Woodwork settings: **Door handles** (Doors settings) and **Drawer handles** (Drawer settings), so doors can have pulls and drawers a grip edge, say. A new cabinet takes them from the settings; Edit still gives one cabinet its own. Besides a knob and a pull, three choices have no handle at all:\n- **Grip edge**: the back of the front's edge is bevelled, so your fingers reach behind it.\n- **Finger groove**: a rounded groove is routed along the front face.\n- **Bottom tab** (drawers only): the drawer's bottom runs on under the front and sticks out 12 mm past its face, with rounded corners and a cove underneath for a finger.\n\nThe grip edge and the groove run the front's whole width and follow a resize. Handle position puts them on the top or the bottom edge. A grip edge's front is cut back by **Grip gap** (Fronts settings, 20 mm by default), so a finger fits in the gap and behind the bevel. A bottom tab is as wide as **Tab width** (Drawer settings, 120 mm by default) and as thick as the drawer bottom (12 mm or more pulls well). With a bottom tab the fronts are inset and stand on the bottom. It works with separate and integrated fronts, but not with undermount sl"
    },
-   "downloads": 11268,
+   "downloads": 11417,
    "image": "https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/develop/docs/banner.png",
    "has_topic": false,
    "category": "Woodworking",
@@ -314,7 +314,7 @@
     "zip": "https://github.com/bherbruck/solidcraft-gears/releases/download/v0.1.1/solidcraft-gears-0.1.1.zip",
     "notes": "Involute spur gear generator plugin for SolidCraft. Unzip into your SolidCraft plugins folder; see the README."
    },
-   "downloads": 4303,
+   "downloads": 4310,
    "image": "https://raw.githubusercontent.com/bherbruck/solidcraft-gears/main/og-image.png",
    "has_topic": false,
    "category": "Gears & motion",
@@ -466,7 +466,7 @@
    "name": "Gridfinity",
    "description": "Gridfinity bins (hollow, eco or solid), baseplates, and drawer baseplates split to fit your printer or a picked drawer floor, on a full, half or custom grid. Edit bin changes a bin it made, showing its settings.",
    "note": null,
-   "version": "1.7.1",
+   "version": "1.7.2",
    "entries": [
     "Gridfinity bin",
     "Gridfinity baseplate",
@@ -484,7 +484,7 @@
     "layout-restore",
     "settings-change"
    ],
-   "commands": 29,
+   "commands": 31,
    "permissions": [],
    "topics": [
     "3d-printing",
@@ -504,24 +504,24 @@
    "stars": 39,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-11-27T18:26:42Z",
+   "updated": "2026-11-30T08:24:51Z",
    "created": "2026-11-13T11:28:54Z",
    "release": {
-    "tag": "v1.7.1",
-    "url": "https://github.com/tharje/gridfinity-solidcraft/releases/tag/v1.7.1",
-    "date": "2026-11-27T18:26:45Z",
-    "zip": "https://github.com/tharje/gridfinity-solidcraft/releases/download/v1.7.1/gridfinity-1.7.1.zip",
-    "notes": "**Needs SolidCraft 0.50.0 or newer.** For SolidCraft 0.49.1, use [1.7.0](https://github.com/tharje/gridfinity-solidcraft/releases/tag/v1.7.0).\n\n## A grid on stackable lids (#13, thanks to sapstar)\n\nA **Stackable** lid now has a baseplate's grid on top: a pocket over each cell, so the bins you put on it stand in place, as on a baseplate. The pockets stop 0.6 mm below a baseplate's top, so the lid's edge keeps a 0.4 mm wall (a lid is 0.5 mm narrower than a baseplate). A 3×2 lid takes 67.9 cm³.\n\n![A stackable lid with a pocket over each cell](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/lid-stackable-grid.png)\n\n## Fewer buttons in the ribbon (#18, thanks to vilts)\n\nThe panel's ten helper commands (panel-refresh, quick-bin-…, layout-…, settings-change) no longer fill the Plugins group: they sit behind one **Panel helpers** button. They are for the Gridfinity panel; use the panel's buttons instead. SolidCraft can't hide them yet (tangency-labs/solidcraft#22060).\n\n![The Panel helpers button and its menu](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/ribbon-panel-helpers.png)\n\n## Install\nDownload `gridfinity-1.7.1.zip` below, then in SolidCraft: **Plugins › Install plugin…** and pick the zip. Or use **Open in SolidCraft** on the [Workshop](https://workshop.solidcraft.io/plugin/tharje/gridfinity).\n\nTested with SolidCraft 0.50.0 on Linux, through `solidcraft-cli` (30 of 30 plugin tests) and in the desktop app."
+    "tag": "v1.7.2",
+    "url": "https://github.com/tharje/gridfinity-solidcraft/releases/tag/v1.7.2",
+    "date": "2026-11-30T08:24:54Z",
+    "zip": "https://github.com/tharje/gridfinity-solidcraft/releases/download/v1.7.2/gridfinity-1.7.2.zip",
+    "notes": "**Needs SolidCraft 0.52.0 or newer.** For SolidCraft 0.50 or 0.51, use [1.7.1](https://github.com/tharje/gridfinity-solidcraft/releases/tag/v1.7.1).\n\n![Bins on a baseplate](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/workshop-cover.png)\n\n## Shaped bins: L, T, U and tetris shapes\n\nA bin can leave cells out (**Leave out cells**, `leave_out`): make it as wide and deep as the whole shape and list the cells to leave out, column-row from 1 at the front left, for example `2-2` for an L of 2 × 2 cells. The walls, the stacking lip, the inside and a lid follow the cells that are left, and there are no feet under the cells left out. Dividers, scoops and label tabs stop at the walls. **Edit bin** shows and changes the cells.\n\n![L, T, S and U bins](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/bin-shapes.png)\n\n## No more size limits\n\nSince SolidCraft 0.51 the time SolidCraft itself spends joining the cells no longer counts against a plugin's 30 seconds, so the plugin no longer refuses big parts: every size the form allows is built in one run, up to 12 × 12 cells. Big parts take a while (a 10 × 10 bin about 30 s on a 4-core desktop); the run shows at the bottom right of the view and can be cancelled.\n\n## In the form and the app\n\n- The Bin form shows the outside size under **Height** (\"Outside: 83.5 x 41.5 x 25.1 mm\") as you change the fields, or why the settings can't be made.\n- The live preview leaves out the magnet and screw holes, so it keeps up (a 6 × 6 bin with both: 12 s instead of 31). Run makes them as asked.\n- A **Gridfinity workspace** beside Design and Render, with the parts in its ribbon and the panel along the bottom (restart SolidCraft after installing).\n\n![The Gridfinity workspace](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/workspace.png)\n\n## Install\nDownload `gridfinity-1.7.2.zip` below, then in SolidCraft: **Plugins › Install plugin…** and pick the zip. Or use **Open in SolidCraft** on the [Workshop](https://workshop.solidcraft.io/plugin/tharje/gridfinity).\n\nTested with SolidCraft 0.52.0 on Linux, through `solidcraft-cli` (33 of 33 plugin tests) and in the desktop app."
    },
-   "downloads": 1660,
-   "image": "https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/bin-3x2x6.png",
+   "downloads": 1664,
+   "image": "https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/workshop-cover.png",
    "has_topic": true,
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/tharje/gridfinity",
    "slug": "gridfinity",
    "icon": "icons/gridfinity.svg",
    "checked": {
-    "current": true,
+    "current": false,
     "passed": true,
     "report": "https://tharje.github.io/solidcraft-plugins/plugins/gridfinity/#quality",
     "date": "2026-11-27",
@@ -606,14 +606,10 @@
      "runs_total": 30
     },
     "runs": "30 of 30 runs passed",
-    "label": "✓ Quality checked · 30/30",
-    "title": "Version 1.7.1 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 30 of 30 runs passed."
+    "label": "✓ Quality checked (v1.7.1) · 30/30",
+    "title": "Version 1.7.1 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 30 of 30 runs passed. The newer version has not been checked yet."
    },
-   "tested": {
-    "label": "✓ Loads in SolidCraft 0.52.0",
-    "date": "2026-11-29",
-    "title": "Tested 2026-11-29 on Linux: SolidCraft 0.52.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fgridfinity-solidcraft%29",
    "report_author": "https://github.com/tharje/gridfinity-solidcraft/issues/new?title=Gridfinity%3A+"
@@ -654,7 +650,7 @@
     "zip": "https://github.com/NoOneExceptEnderk/SolidInserts/releases/download/v1.3.1/solidinserts-1.3.1.zip",
     "notes": "## Captive Nut Pockets\n\nSolidInserts now creates internal pockets for **DIN 934 hex nuts** that you insert during a print pause. **Insert Seats** remains available for heat-set inserts. The same ZIP works without patches on official SolidCraft Desktop **0.46.2** and **0.48.1**. Compatibility with 0.48.1 was verified on Linux.\n\n- Select the hole rims and the face that rests on the print bed. Automatic sizing picks the nearest nominal nut size for each hole within **±0.25 mm**. A Ø3 mm hole selects M3. Use manual sizing for ties or diameters outside that range.\n- **Pause heights (mm)** estimates where to pause with fixed layers, including a different first-layer height. For adaptive layers, set **Layer height** to **0** to see the geometric height at which each pocket closes.\n- **Send to Slicer** reuses the print face saved when you apply the pockets. Add the pauses in the slicer after checking its layer preview.\n\n## Italiano\n\n**Captive Nut Pockets** crea tasche interne per dadi esagonali DIN 934 da inserire durante una pausa di stampa. **Insert Seats** resta disponibile per gli inserti a caldo. Lo stesso ZIP funziona senza patch su SolidCraft Desktop **0.46.2** e **0.48.1** ufficiali. La compatibilità con la 0.48.1 è stata verificata su Linux.\n\n- La misura automatica sceglie per ciascun foro il diametro nominale più vicino entro **±0,25 mm**. Un foro Ø3 mm seleziona M3. Scegli la misura manualmente se due diametri sono equidistanti o se il foro è fuori soglia.\n- **Pause heights (mm)** stima le quote di pausa per layer fissi, anche con un primo layer di altezza diversa. Per i layer adattivi, imposta **Layer height** a **0** per vedere la quota geometrica di chiusura di ogni tasca.\n- **Send to Slicer** riusa la faccia di stampa salvata quando applichi le tasche. Controlla l’anteprima dei layer nello slicer e aggiungi lì le pause.\n\nInstall `solidinserts-1.3.1.zip` from **File → Plugins…**. The `.zip.sha256` file contains the ZIP's SHA-256 checksum.\n\n- [SolidCraft Desktop 0.46.2](https://github.com/tangency-labs/solidcraft/releases/tag/v0.46.2)\n- [SolidCraft Desktop 0.48.1](https://github.com/tangency-labs/solidcraft/releases/tag/v0.48.1)\n- [Changelog / Modifiche dalla v1.2.0](https://github.com/NoOneExceptEnderk/SolidInserts/compare/v1.2.0...v1.3.1)"
    },
-   "downloads": 692,
+   "downloads": 693,
    "image": null,
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -778,7 +774,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-bearings-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 599,
+   "downloads": 601,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/bearings-and-clutches/bearings-and-clutches.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -909,7 +905,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-extrusions-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 664,
+   "downloads": 666,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/v-slot-gantry/v-slot-gantry.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1046,7 +1042,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-inserts-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 701,
+   "downloads": 702,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/pcb-enclosure/insert-detail.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1183,7 +1179,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-nuts-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 790,
+   "downloads": 792,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/editable-mounting-plate/pockets-after.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1329,7 +1325,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-screws-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 945,
+   "downloads": 948,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/editable-mounting-plate/editable-mounting-plate.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1476,7 +1472,7 @@
     "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-v-wheels-0.3.0.zip",
     "notes": "All six plugins now share internal part definitions and verified component reuse.\nBearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105.\nCSK clutches add customizable exterior geometry with reference sources recorded\nseparately.\n\n## Bearings and V-wheels\n\n- **Bearings** offers base size and closure or a search by nominal bore, outside diameter and width. Thirteen closed variants use estimated exteriors. Twelve carry catalog-confirmed MISUMI numbers, and the sealed 105 has a supplier-neutral BOM row. Open remains available for 626. The [product table](../plugins/techsquid-bearings/README.md#supported-bearings-and-csk-presets) lists each exterior basis.\n- **V-wheels** offers Solid, Xtreme Solid, grooved Delrin, Delrin Mini and Xtreme Mini products. Choose a bare wheel or a core comprising one wheel, two bearings and one internal shim.\n- Direct bearings and wheel assemblies reuse the same verified bearing definition. The wheel package contains its dependencies; installing Bearings separately is optional.\n- Core assemblies list their separate purchases in the BOM. They are not retail kits and do not include mounting axles, external spacers, washers or nuts.\n- Geometry is built from native features using measured STEP profiles. Source hashes, dimensional discrepancies and the 105ZZ correction from 4.2 to 4 mm are documented. Original STEP files are not distributed.\n\nBearing closures are intentional zero-thickness surface bodies; rings are exterior\nenvelopes. These models support layout and appearance, not physical bearing mass,\ninternal contact or manufacturing sections. Metal wheels and the supplied inch and\n8 × 16 × 5 bearings remain unpublished candidates pending exact product evidence.\n\n## Bearings dialogs\n\nThe Bearings submenu has four commands. **Bearing** inserts a radial preset. **CSK clutch** inserts or edits a preset, or starts from scratch. It shows the inherited closure next to each starting preset. **Bearing by dimensions** and **CSK clutch by dimensions** share the numeric millimetre controls for nominal bore, outside diameter and width. See the [Bearings reference](../plugins/techsquid-bearings/REFERENCE.md).\n\n## Customizable CSK clutches\n\n- Reference publishers such as Formsprag are not assigned manufacturers. CSK specifications have no purchase identity or BOM part number. Purchasing assignment is [future work for a shared component workflow](../docs/parts-library.md#future-component-purchasing-workflow) after creation.\n- Custom and unsourced parts remain countable in the BOM. Repeated identical geometry reuses a definition; different keyway values stay separate.\n- Each component contains two chamfered solid rings and two cover/seal faces, with full-width rectangular keyways. Eight supplied STEP files establish measured exterior sections; other variants use explicitly recorded estimates. PP keyways default to opposing sides. Hidden sprags, raceways, seal cross-sections, rotation simulation and mass predictions remain outside the representation. Torque and load ratings are source-specific selection information, not geometry parameters.\n\nSee the [CSK example](../examples/bearings-and-clutches/#csk-references-and-overrides) and [source ledger](../docs/sources/csk.md).\n\n## Nylon-insert lock nuts\n\nThe Hex nut dialog adds thin DIN 985 nylon-insert lock nuts. Choose the style and size to create a loose nut, a flush captive pocket, or both. The [V-slot gantry](../examples/v-slot-gantry/) uses four M5 lock nuts.\n\nNew custom nut descriptions include thread size, pitch, width across flats and height.\n\n**BOM change for near-diameter inputs.** New insertions of `M5.0000001x0.8` and `M5` now share the nominal M5 part number. Existing saved definitions keep their original part numbers and descriptions. To consolidate a duplicate row in a saved design, replace its occurrences with the nominal size.\n\nIf Hex nuts is already installed, install the updated ZIP through **Preferences → Plugins** and review the replacement. SolidCraft ties plugin approvals to the exact package.\n\n**Breaking change for installed-tool calls.** Scripts calling `techsquid-nuts.make-nut` must pass `style`. Add `\"style\": \"Plain hex\"` to keep creating plain nuts. Existing `plugin.run` recipes default to Plain hex.\n\n## Extrusions and slot nuts\n\n- **Slot nuts come in M3, M4 and M5.** Size picks the thread of the MISUMI pre-assembly (HNTT5) or post-assembly (HNTP5) nut. The outer shape stays the same within each type; the tapped hole and the part number change.\n- **The Extrusion dialog starts with Mode**, then Slot, Size and Length. Holes from is now **Hole face** and Hole distances from is now **Measure holes from**; the keys `hole_face` and `holes_from` are unchanged.\n\n## One parts-library foundation\n\nNut-pocket batches and repeated runs now reserve distinct names for their planes,\nprofiles, cuts and bolt holes. Existing names in other components, case variants\nand numbered suffixes are respected, including after reopening a saved design.\nRenaming a part and all its bodies no longer lets a replacement collide with the\noriginal sketches. Face-attached pocket layouts preserve the selected copied or\nnested assembly through consecutive insertions; hardware seat joints identify\nthat exact placement.\n\nPackages expose insertion tools only. The shared internal descriptors retain\ndimensions, provenance, attachment frames, configuration rules and assembly\nmembers. Catalog discovery is deferred: the host currently displays every entry\nas a command but cannot provide a useful Catalog form. No Catalog buttons or\npublic query handlers are shipped.\n\nProduct identity is separate from CAD detail, placement and display names.\nCosmetic/modeled threads can share a purchasing identity while retaining different\nrepresentations. Reuse verifies native features, sketches, body history, materials,\nappearances, metadata and nested children. Edited definitions remain inta"
    },
-   "downloads": 279,
+   "downloads": 280,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/v-slot-gantry/axle-section.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1526,7 +1522,7 @@
     "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.17.0/gen-design-engine-0.17.0.zip",
     "notes": "## What's new in 0.17.0\n\nThe plate optimiser (`optimise-plate`) closes the gaps against other generative design tools (Fusion, Inspire, SolidWorks) that fit a flat plate:\n\n- **Supports in a custom setup**: `fixed=x0:y0:x1:y1` holds the grid nodes in a box (part of an edge, a face patch); `roller=bottom` or `roller=x0:y0:x1:y1:y` holds one direction only and lets the part slide the other way; `pin=x:y:d:ring` is a bolt hole whose rim is held. Supports that would let the plate slide or turn are refused.\n- **Spread loads**: `line=x0:y0:x1:y1:fx:fy` spreads a force along a line (the cells there stay solid as a load pad); `bearing=x:y:d:ring:fx:fy` is a pin pushing in a hole (cosine spread on the half of the rim it points to); `moment=x:y:d:ring:M` is a turning moment in N mm round a hole's rim, with no net force. `|` starts the next load case in every load list. A spread load is not a point load, so its cells stay in the stress measure.\n- **Deflection limit** (`max_deflection_mm`): with goal Lightest the optimiser keeps every load case's load-weighted deflection under it (one MMA constraint per case), and the drawn part is checked against it too; with goal Stiffness it is only checked.\n- **Pattern** (`repeat_x`, `repeat_y`): 1 to 8 equal sections along the width and the height, exactly equal (the pattern works through the density filter on the design cells). The setup's holes and keep areas are not repeated; the cells across move to the nearest grid that divides into the sections. Not along the build direction.\n- **Material comparison** (`compare_materials`): the drawn shape in every library material, with mass, deflection, safety factor, whether it passes and the thickness that would reach the safety factor; the lightest that pass first.\n\nTested on SolidCraft 0.51.2 (headless): `tests/run-all.sh` all 8 stages, `plugin test` 17 of 17 cases. The user manual (attached) covers the new fields.\n\nInstall: in SolidCraft, **Preferences › Plugins › Install plugin…** and pick `gen-design-engine-0.17.0.zip`, or `plugin.install {\"path\": \".../gen-design-engine-0.17.0.zip\", \"replace\": true}`."
    },
-   "downloads": 583,
+   "downloads": 586,
    "image": "https://raw.githubusercontent.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/main/docs/showcase/render-metal.jpg",
    "has_topic": false,
    "category": "Analysis & simulation",
@@ -1666,7 +1662,7 @@
    "stars": 5,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-11-29T22:35:04Z",
+   "updated": "2026-11-30T08:11:46Z",
    "created": "2026-11-21T21:48:04Z",
    "release": {
     "tag": "v0.5.0",
@@ -1675,7 +1671,7 @@
     "zip": "https://github.com/stritti/revmesh/releases/download/v0.5.0/revmesh-0.5.0-de.zip",
     "notes": "## [0.5.0](https://github.com/stritti/revmesh/compare/v0.4.2...v0.5.0) (2026-11-29)\n\n\n### Features\n\n* **convert:** convert a selected mesh body in the open design (roadmap 7.7, issue [#70](https://github.com/stritti/revmesh/issues/70)) ([#141](https://github.com/stritti/revmesh/issues/141)) ([8d3ef11](https://github.com/stritti/revmesh/commit/8d3ef1129e72e6e036b59266f37075ad6d4d8a80))\n* **import:** import files up to 64 MiB and simplify large meshes losslessly before recognition (roadmap 7.4) ([#131](https://github.com/stritti/revmesh/issues/131)) ([fa4dff8](https://github.com/stritti/revmesh/commit/fa4dff84d2a750e62697db417a6e67dd8aff8dc7))\n* **plate:** concave arc sides in outlines and cut-outs (roadmap 5.2) ([#140](https://github.com/stritti/revmesh/issues/140)) ([0470f63](https://github.com/stritti/revmesh/commit/0470f6357f5914a425f037efd034a4fa76030915))\n* **plate:** D-shaped and rounded-corner cut-outs (roadmap 5.2) ([#132](https://github.com/stritti/revmesh/issues/132)) ([11fabaa](https://github.com/stritti/revmesh/commit/11fabaa04b19e5705d35114f115f845026849485))\n* **plate:** full ellipses in outlines and cut-outs (roadmap 5.2, open point 1) ([#143](https://github.com/stritti/revmesh/issues/143)) ([d154a0f](https://github.com/stritti/revmesh/commit/d154a0f4cb0f29d3d76158a3d8e37533c130ad8f))\n\n\n### Documentation\n\n* point the Workshop listing at v0.4.2 ([#138](https://github.com/stritti/revmesh/issues/138)) ([2192bcf](https://github.com/stritti/revmesh/commit/2192bcf24559526c05911f658769de65e3090355))"
    },
-   "downloads": 272,
+   "downloads": 287,
    "image": "https://raw.githubusercontent.com/stritti/revmesh/main/docs/public/examples/nema17-motor-plate.png",
    "has_topic": true,
    "category": "Import & export",
@@ -1714,7 +1710,7 @@
    "stars": 5,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-11-29T22:35:04Z",
+   "updated": "2026-11-30T08:11:46Z",
    "created": "2026-11-21T21:48:04Z",
    "release": {
     "tag": "v0.5.0",
@@ -1723,7 +1719,7 @@
     "zip": "https://github.com/stritti/revmesh/releases/download/v0.5.0/revmesh-convert-0.5.0-de.zip",
     "notes": "## [0.5.0](https://github.com/stritti/revmesh/compare/v0.4.2...v0.5.0) (2026-11-29)\n\n\n### Features\n\n* **convert:** convert a selected mesh body in the open design (roadmap 7.7, issue [#70](https://github.com/stritti/revmesh/issues/70)) ([#141](https://github.com/stritti/revmesh/issues/141)) ([8d3ef11](https://github.com/stritti/revmesh/commit/8d3ef1129e72e6e036b59266f37075ad6d4d8a80))\n* **import:** import files up to 64 MiB and simplify large meshes losslessly before recognition (roadmap 7.4) ([#131](https://github.com/stritti/revmesh/issues/131)) ([fa4dff8](https://github.com/stritti/revmesh/commit/fa4dff84d2a750e62697db417a6e67dd8aff8dc7))\n* **plate:** concave arc sides in outlines and cut-outs (roadmap 5.2) ([#140](https://github.com/stritti/revmesh/issues/140)) ([0470f63](https://github.com/stritti/revmesh/commit/0470f6357f5914a425f037efd034a4fa76030915))\n* **plate:** D-shaped and rounded-corner cut-outs (roadmap 5.2) ([#132](https://github.com/stritti/revmesh/issues/132)) ([11fabaa](https://github.com/stritti/revmesh/commit/11fabaa04b19e5705d35114f115f845026849485))\n* **plate:** full ellipses in outlines and cut-outs (roadmap 5.2, open point 1) ([#143](https://github.com/stritti/revmesh/issues/143)) ([d154a0f](https://github.com/stritti/revmesh/commit/d154a0f4cb0f29d3d76158a3d8e37533c130ad8f))\n\n\n### Documentation\n\n* point the Workshop listing at v0.4.2 ([#138](https://github.com/stritti/revmesh/issues/138)) ([2192bcf](https://github.com/stritti/revmesh/commit/2192bcf24559526c05911f658769de65e3090355))"
    },
-   "downloads": 7,
+   "downloads": 14,
    "image": "https://raw.githubusercontent.com/stritti/revmesh/main/docs/public/examples/nema17-motor-plate.png",
    "has_topic": true,
    "category": "3D printing",
@@ -1738,6 +1734,72 @@
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh-convert&plugin=revmesh-convert+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%2Ftree%2Fmain%2Fplugin%2Frevmesh-convert%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh-convert%3A+"
+  },
+  {
+   "repo": "0ndrec/solidcraft-topopt",
+   "url": "https://github.com/0ndrec/solidcraft-topopt",
+   "owner": "0ndrec",
+   "avatar": "https://avatars.githubusercontent.com/u/30905073?v=4",
+   "id": "topopt",
+   "name": "TopOpt",
+   "description": "Topology optimization: pick a design body, supports and loads; get a lightweight, stiff part as a mesh or solid.",
+   "note": null,
+   "version": "0.12.2",
+   "entries": [
+    "Design body",
+    "Add support",
+    "Add load",
+    "Keep surface",
+    "Optimize",
+    "Create body",
+    "Re-mesh",
+    "Delete item",
+    "Clear supports and loads",
+    "Refresh TopOpt panel",
+    "TopOpt panel"
+   ],
+   "commands": 8,
+   "permissions": [
+    "clock",
+    "command_groups",
+    "files"
+   ],
+   "topics": [
+    "cad",
+    "finite-element-method",
+    "topology-optimization"
+   ],
+   "stars": 5,
+   "issues": true,
+   "license": "Apache-2.0",
+   "updated": "2026-11-28T12:45:39Z",
+   "created": "2026-11-26T06:58:24Z",
+   "release": {
+    "tag": "v0.12.2",
+    "url": "https://github.com/0ndrec/solidcraft-topopt/releases/tag/v0.12.2",
+    "date": "2026-11-28T12:45:42Z",
+    "zip": "https://github.com/0ndrec/solidcraft-topopt/releases/download/v0.12.2/topopt-0.12.2.zip",
+    "notes": "Topology optimization for SolidCraft: pick a body, its supports and loads, and get a light, stiff part as a mesh or a solid.\n\n**New in 0.12.2**\n- **Clearer panel and dialogs.** Every tab starts with a short note on what it is for. Each setting says its unit and what more or less does, with the default where it helps: \"Keep, % of the body (less = lighter, weaker)\", \"Element budget (more = finer, slower)\" and so on. The dialogs explain how to choose Keep, the element budget, the thinnest member and load cases. On the Run tab, Compliance says \"lower = stiffer\", and the rows read Elements and Through-holes.\n- **One cover image** with the FPV frame study's numbers. Renders that showed mesh artefacts are gone from the documentation.\n\n**Assets**\n- `topopt-0.12.2.zip`: the plugin. Install it from Preferences › Plugins (or from the SolidCraft Workshop), then restart SolidCraft.\n- `topopt-solvers-0.12.2-windows-x64.zip`: TopOpt Solver (all CPU cores) and TopOpt CUDA Solver (NVIDIA GPU), optional. Run one on the folder granted to the plugin as `results`; Optimize then hands the run to it.\n\n**Also in 0.12**\n- **Every support joined to the part.** Left to itself, the optimizer leads the load into the nearest supports and may leave a far bolt hole without material. Such a support is now made to hold the load alone in a helper load case and the study runs again, so every mounting point belongs to the part (\"Join every support to the part\", Settings, on by default).\n- **Solids more often:** triangles turned over inside the mesh surface, which SolidCraft could not sew, are mended.\n- **[Choosing the settings](https://github.com/0ndrec/solidcraft-topopt/blob/main/docs/settings-guide.md):** what each study and mesh setting costs and gives, measured on a bracket with seven bolt holes.\n- Since 0.12.1 the licence is Apache-2.0.\n\nTested with SolidCraft 0.49.1 and 0.50. Licence: Apache-2.0."
+   },
+   "downloads": 47,
+   "image": "https://raw.githubusercontent.com/0ndrec/solidcraft-topopt/main/docs/images/cover.png",
+   "has_topic": false,
+   "category": "Analysis & simulation",
+   "workshop": "https://workshop.solidcraft.io/plugin/0ndrec/topopt",
+   "slug": "topopt",
+   "icon": "icons/topopt.svg",
+   "checked": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.52.0",
+    "date": "2026-11-29",
+    "title": "Tested 2026-11-29 on Linux: SolidCraft 0.52.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
+   "asks": {
+    "label": "Asks for: files, extra SolidCraft commands",
+    "title": "SolidCraft asks you to allow this when you install the plugin."
+   },
+   "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+TopOpt&plugin=TopOpt+%28https%3A%2F%2Fgithub.com%2F0ndrec%2Fsolidcraft-topopt%29",
+   "report_author": "https://github.com/0ndrec/solidcraft-topopt/issues/new?title=TopOpt%3A+"
   },
   {
    "repo": "WilliamHJKL/solidcraft-wood-joinery",
@@ -1773,7 +1835,7 @@
    "stars": 5,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-11-28T17:50:47Z",
+   "updated": "2026-11-30T07:46:34Z",
    "created": "2026-11-14T21:51:21Z",
    "release": {
     "tag": "v0.15.1",
@@ -1782,7 +1844,7 @@
     "zip": "https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/download/v0.15.1/wood-joinery-en.zip",
     "notes": "Woodworking joints for SolidCraft, as a command plugin. This patch brings back the *Joints* panel once you have closed it.\n\n## Install\n\nYou need the SolidCraft desktop application, **version 0.51.0 or later**. On 0.50 everything works but opening a joint's form from the Joints panel. On SolidCraft 0.46 to 0.49, install [v0.13.0](https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/tag/v0.13.0) instead.\n\n1. Download `wood-joinery-en.zip` (English) or `wood-joinery-fr.zip` (French) below. Do not take the \"Source code\" archives, and do not unzip the file.\n2. In SolidCraft, open Preferences › Extensions (Plugins before 0.51). If an older version is installed, click Remove on its card first.\n3. Click Install plugin… and pick the file. The plugin asks for the same commands and capabilities as 0.15.0.\n\nInstall one package only. Both have the same plugin id. Your designs keep their joints.\n\n## Fixed\n\n- **A closed Joints panel opens again.** SolidCraft has no menu to bring back a plugin's panel. *Refresh the Joints panel*, under Joints ▾ in the ribbon's Extensions group, now opens the panel as well as filling it.\n\nJoints, sizes, forms and results are the same as in 0.15.0.\n\n## Tested\n\nOn SolidCraft 0.51.2: 96 unit tests, 208 end-to-end checks and 13 joints in 12 orientations each, from the command line. In the 0.51.2 app: the Joints panel closed, then *Refresh the Joints panel* from the ribbon, which opened it again."
    },
-   "downloads": 716,
+   "downloads": 720,
    "image": "https://raw.githubusercontent.com/WilliamHJKL/solidcraft-wood-joinery/main/docs/mortise-tenon.png",
    "has_topic": true,
    "category": "Woodworking",
@@ -1963,7 +2025,7 @@
     "zip": "https://github.com/Sooner4500/solidcraft-custom-threads/releases/download/v0.3.0/custom-threads.zip",
     "notes": "**Full Changelog**: https://github.com/Sooner4500/solidcraft-custom-threads/compare/v0.2.0...v0.3.0"
    },
-   "downloads": 509,
+   "downloads": 511,
    "image": "https://raw.githubusercontent.com/Sooner4500/solidcraft-custom-threads/main/docs/images/printed-test-parts.jpg",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -2080,70 +2142,49 @@
    "report_author": "https://github.com/Sooner4500/solidcraft-custom-threads/issues/new?title=Custom+Threads%3A+"
   },
   {
-   "repo": "0ndrec/solidcraft-topopt",
-   "url": "https://github.com/0ndrec/solidcraft-topopt",
-   "owner": "0ndrec",
-   "avatar": "https://avatars.githubusercontent.com/u/30905073?v=4",
-   "id": "topopt",
-   "name": "TopOpt",
-   "description": "Topology optimization: pick a design body, supports and loads; get a lightweight, stiff part as a mesh or solid.",
+   "repo": "bitcldr/solidcraft-gridfinity-generator",
+   "url": "https://github.com/bitcldr/solidcraft-gridfinity-generator",
+   "owner": "bitcldr",
+   "avatar": "https://avatars.githubusercontent.com/u/1039447?v=4",
+   "id": "gridfinity",
+   "name": "Gridfinity Generator",
+   "description": "Generates parametric Gridfinity bins and baseplates.",
    "note": null,
-   "version": "0.12.2",
+   "version": "0.1.1",
    "entries": [
-    "Design body",
-    "Add support",
-    "Add load",
-    "Keep surface",
-    "Optimize",
-    "Create body",
-    "Re-mesh",
-    "Delete item",
-    "Clear supports and loads",
-    "Refresh TopOpt panel",
-    "TopOpt panel"
+    "bin",
+    "baseplate"
    ],
-   "commands": 8,
-   "permissions": [
-    "clock",
-    "command_groups",
-    "files"
-   ],
-   "topics": [
-    "cad",
-    "finite-element-method",
-    "topology-optimization"
-   ],
-   "stars": 4,
+   "commands": 31,
+   "permissions": [],
+   "topics": [],
+   "stars": 3,
    "issues": true,
-   "license": "Apache-2.0",
-   "updated": "2026-11-28T12:45:39Z",
-   "created": "2026-11-26T06:58:24Z",
+   "license": "MIT",
+   "updated": "2026-11-30T01:42:20Z",
+   "created": "2026-11-29T21:46:18Z",
    "release": {
-    "tag": "v0.12.2",
-    "url": "https://github.com/0ndrec/solidcraft-topopt/releases/tag/v0.12.2",
-    "date": "2026-11-28T12:45:42Z",
-    "zip": "https://github.com/0ndrec/solidcraft-topopt/releases/download/v0.12.2/topopt-0.12.2.zip",
-    "notes": "Topology optimization for SolidCraft: pick a body, its supports and loads, and get a light, stiff part as a mesh or a solid.\n\n**New in 0.12.2**\n- **Clearer panel and dialogs.** Every tab starts with a short note on what it is for. Each setting says its unit and what more or less does, with the default where it helps: \"Keep, % of the body (less = lighter, weaker)\", \"Element budget (more = finer, slower)\" and so on. The dialogs explain how to choose Keep, the element budget, the thinnest member and load cases. On the Run tab, Compliance says \"lower = stiffer\", and the rows read Elements and Through-holes.\n- **One cover image** with the FPV frame study's numbers. Renders that showed mesh artefacts are gone from the documentation.\n\n**Assets**\n- `topopt-0.12.2.zip`: the plugin. Install it from Preferences › Plugins (or from the SolidCraft Workshop), then restart SolidCraft.\n- `topopt-solvers-0.12.2-windows-x64.zip`: TopOpt Solver (all CPU cores) and TopOpt CUDA Solver (NVIDIA GPU), optional. Run one on the folder granted to the plugin as `results`; Optimize then hands the run to it.\n\n**Also in 0.12**\n- **Every support joined to the part.** Left to itself, the optimizer leads the load into the nearest supports and may leave a far bolt hole without material. Such a support is now made to hold the load alone in a helper load case and the study runs again, so every mounting point belongs to the part (\"Join every support to the part\", Settings, on by default).\n- **Solids more often:** triangles turned over inside the mesh surface, which SolidCraft could not sew, are mended.\n- **[Choosing the settings](https://github.com/0ndrec/solidcraft-topopt/blob/main/docs/settings-guide.md):** what each study and mesh setting costs and gives, measured on a bracket with seven bolt holes.\n- Since 0.12.1 the licence is Apache-2.0.\n\nTested with SolidCraft 0.49.1 and 0.50. Licence: Apache-2.0."
+    "tag": "v0.1.0",
+    "url": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/tag/v0.1.0",
+    "date": "2026-11-29T22:51:47Z",
+    "zip": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/download/v0.1.0/gridfinity-0.1.0.zip",
+    "notes": "**Full Changelog**: https://github.com/bitcldr/solidcraft-gridfinity-generator/commits/v0.1.0"
    },
-   "downloads": 43,
-   "image": "https://raw.githubusercontent.com/0ndrec/solidcraft-topopt/main/docs/images/cover.png",
+   "downloads": 9,
+   "image": null,
    "has_topic": false,
-   "category": "Analysis & simulation",
-   "workshop": "https://workshop.solidcraft.io/plugin/0ndrec/topopt",
-   "slug": "topopt",
-   "icon": "icons/topopt.svg",
+   "category": "Storage & organizing",
+   "slug": "gridfinity-bitcldr",
+   "icon": "icons/gridfinity-bitcldr.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.52.0",
+    "label": "✓ Runs in SolidCraft 0.52.0",
     "date": "2026-11-29",
-    "title": "Tested 2026-11-29 on Linux: SolidCraft 0.52.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "title": "Tested 2026-11-29 on Linux: SolidCraft 0.52.0 loaded this release and ran every command with its default values."
    },
-   "asks": {
-    "label": "Asks for: files, extra SolidCraft commands",
-    "title": "SolidCraft asks you to allow this when you install the plugin."
-   },
-   "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+TopOpt&plugin=TopOpt+%28https%3A%2F%2Fgithub.com%2F0ndrec%2Fsolidcraft-topopt%29",
-   "report_author": "https://github.com/0ndrec/solidcraft-topopt/issues/new?title=TopOpt%3A+"
+   "asks": null,
+   "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
+   "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
   },
   {
    "repo": "Xusr404/solidcraft-honeycomb-plugin",
@@ -2345,7 +2386,7 @@
    "stars": 3,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-11-27T18:58:36Z",
+   "updated": "2026-11-30T08:26:02Z",
    "created": "2026-11-23T20:40:03Z",
    "release": {
     "tag": "v0.18.0",
@@ -2354,7 +2395,7 @@
     "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.18.0/sw2sc-0.18.0.zip",
     "notes": "This release expands editable feature-tree conversion and fixes a serious rebuild-memory failure.\nRust previously allocated every sketch-plane combination before trying one: 293,932,800,000\ncombinations in one public NIST case, driving a conversion to **43 GB**. The search now iterates\nlazily, and the process watchdog terminates a conversion and its process tree when its memory cap is\nexceeded. The complete 356-part public batch finished with **zero memory-limit terminations**.\n\n### Release verification\n\n- **21 of 22 regression parts rebuild, with zero losses.** PartT8 is restored by using only the\n  file-selected fillet edges; the timeout and 0.1% match threshold are unchanged.\n- Full public structural batch: **29 of 356 exact feature-tree rebuilds (8.1%)**, up from 26.\n  All 12 previous crashes are cleared; no previous match is lost.\n- NIST: **0 of 19 exact matches**, 12 fully decoded rebuild attempts and 7 reader-blocked parts.\n  This is unchanged in success rate; imported-solid fallbacks are not counted.\n- Private release sample: **6 of 40 exact rebuilds**, no losses, crashes or memory-limit events.\n  Only this aggregate is public; names, paths, geometry and per-file results remain local.\n- **120 Python tests pass (5 skipped); all 19 Rust tests pass.** Python/Rust parity is zero\n  differences on 54 public files and 43 designs. Checks used SolidCraft CLI 0.50.0.\n- See `logs/survey-0.18.0.md` for the measured release summary. The remaining long private scan is\n  diagnostic work and is not needed to validate this release.\n\n### Added\n- `tools/process_limit.py` adds a watchdog that checks working-set memory and terminates a\n  conversion and its process tree if `--memory-mb` is exceeded (default 8192 MiB). Timeout and\n  memory-limit results include the reason; large output is drained without deadlocking the watcher.\n- `tools/convert_sample.py` accepts a whole folder as well as a list, skips lock files, and takes\n  `--timeout` for long per-part conversion runs. JSONL results are flushed after every part and\n  aggregate progress prints every ten parts. Files over 250 MB run singly by default to limit\n  memory pressure; ordinary files keep the selected `--jobs` count.\n- The unattended check queue can run a rotating private external sample alongside the existing\n  long sample, with a commit-derived seed, eight jobs and a separate regression baseline. Private\n  filenames and paths stay in the private check directory; only aggregate outcomes go in public logs.\n- `tools/feature_check.py` and `tools/rebuild_triage.py` rebuild parts in parallel with `--jobs`\n  (default 20), preserving report order and per-part errors. Process-based regression tests cover\n  the new runners. Triage's default per-part budget is now 300 seconds (was 90), with a CLI\n  regression test for the default. `tools/feature_blockers.py` reads parts with `--jobs` (default 20), with per-part\n  timeouts, memory caps and optional incremental JSONL output, so one difficult file cannot hold up\n  or erase the rest of a full-folder census.\n- Body and face colours from Parasolid `SDL/TYSA_COLOUR` / `SDL/TYSA_COLOUR_2` attributes are\n  written as AP214 presentation styles in STEP, with identical RGB styles shared. Python and Rust.\n- Body moves (`moMoveCopyBody_c`) convert to SolidCraft's move: translation and rotation are\n  written as a rigid matrix, with the original translation-only form kept for identity rotations.\n  Python and Rust. Independent body copies remain to be done.\n- Ribs (`moRib_c`) convert to SolidCraft's rib: the wall's sides, thickness and free-edge profile\n  are read from the rib's own faces in the part's solid (ported from cadkit-kernel\n  `ck-swedit/src/rib.rs`, MIT; see THIRD_PARTY_NOTICES.md); its side and whether its ends run on\n  to the body are chosen in the rebuild. Python and Rust.\n\n### Fixed\n- Fillets use only the edge set selected in the SolidWorks file (`tangent_chain: false`), rather than\n  adding SolidCraft's tangent-propagated edges. PartT8 matches again through Python and Rust within\n  the normal 300-second budget, restoring the 21-of-22 regression baseline (B-023). The match\n  threshold and search timeout are unchanged.\n- Straight, uniformly spaced `moCurvePattern_c` features now convert as linear patterns when the\n  record uniquely references an unused one-line path sketch. The line and sketch plane supply the\n  direction; count and spacing are required. Two public parts become fully decoded; unspaced and\n  genuinely curved cases remain TBD. Python and Rust.\n- Mid-plane extrudes (`moEndSpec_c` type 6) are read from the file and written as symmetric\n  total-distance extrudes, with only the symmetric direction offered to the rebuild search.\n  Other end conditions keep their previous behavior. Python and Rust; layout checked against\n  public samples with help from cadkit-kernel.\n- Linear patterns whose KeyWords contain one consecutive `FIX_n` spacing/count pair now read those\n  values instead of becoming TBD. Two public parts, with five such patterns each, are now fully\n  decoded. Ordinary `D1`/`D3` dimensions remain unchanged. Python and Rust.\n- Through-all bosses no longer index a nonexistent previous feature when an imported body precedes\n  them; the search checks `i > 0` before using it. All 12 GrabCAD crashes now return normal results,\n  and three are exact rebuilds. The full 356-part result rises from 26 to **29 exact matches (8.1%)**,\n  with no previous match lost.\n- The Rust rebuild search no longer allocates every sketch-plane combination before starting:\n  combinations are iterated lazily, like Python's `itertools.product`. One NIST part had\n  293,932,800,000 combinations and previously exhausted memory in seconds.\n- The main rebuild search budget is now 300 seconds in Python and Rust (was 240), matching the\n  triage default. One previously timed-out regression part matches again.\n- Revolves and revolved cuts are included at their own place in the sequential rebuild, and the\n  material bounds acc"
    },
-   "downloads": 199,
+   "downloads": 201,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
@@ -2400,7 +2441,7 @@
     "zip": "https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.3.0/solidcraft-3d-printing-holes.zip",
     "notes": "**Full Changelog**: https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.2...v0.3.0"
    },
-   "downloads": 594,
+   "downloads": 598,
    "image": "https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/cover.png",
    "has_topic": true,
    "category": "3D printing",
@@ -2514,7 +2555,7 @@
     "zip": "https://github.com/MMMatth/solidcraft-code-maker/releases/download/v0.7.2/code-maker-0.7.2.zip",
     "notes": "### Changed\n- **An inlay or an engraving is much faster, on a plate or on a face.** The code is now made first, sunk into the part, and\n  one combine cuts the part with it (an inlay keeps the code as its own body, an engraving uses it up). Cutting the\n  outlines out of the part as an extrusion took several times longer, and the time grew so fast that a longer link\n  hit the 30 s the host allows. The time now grows evenly with the length of the text, so an inlay or an engraving\n  takes a link as long as a raised code does (200 outlines, about 150 characters). The plugin now asks the host for\n  `solid.combine`.\n\n  | New plate, a link of | 0.7.1 | 0.7.2 |\n  |---|---|---|\n  | 56 characters (95 outlines), inlay | 16.0 s | 5.5 s |\n  | 77 characters, inlay | 22.4 s | 7.7 s |\n  | 97 characters, inlay | stopped at 30 s | 9.5 s |\n  | 117 characters, inlay | stopped at 30 s | 10.3 s |\n  | 56 characters, engraving | 13.3 s | 5.0 s |\n\n  Measured once each on a laptop, with the same link and the same size (40 mm) for both versions. On a face, a\n  120-outline inlay takes 8 s, where 0.7.1 stopped at 30 s.\n\n### Added\n- Pictures for the workshop: the three styles side by side, an inlay on a part and the types of code. The manifest lists\n  them and takes the README as its description."
    },
-   "downloads": 149,
+   "downloads": 150,
    "image": "https://raw.githubusercontent.com/MMMatth/solidcraft-code-maker/main/docs/demo.webp",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -2559,7 +2600,7 @@
     "zip": "https://github.com/pro-d-e-v/solidcraft-plugin-gear/releases/download/v0.4.0/gear-generator-0.4.0.zip",
     "notes": ""
    },
-   "downloads": 679,
+   "downloads": 680,
    "image": "https://raw.githubusercontent.com/pro-d-e-v/solidcraft-plugin-gear/main/docs/gear-iso.png",
    "has_topic": false,
    "category": "Gears & motion",
@@ -2698,7 +2739,7 @@
     "zip": "https://github.com/jcar01/solidcraft-plugin-iso-sheet/releases/download/v1.1.0/iso-sheet.zip",
     "notes": "1.1.0 adds a native scale dropdown and hardens the form values.\n\n- **Scale** is now a real dropdown: `Auto`, `1:1`, `1:2`, `1:5`, `1:10`, `1:20`, `1:50`, `1:100` (default `Auto`).\n- **Date** is validated as `YYYY-MM-DD`; empty uses today (UTC).\n- **Write SVG to** accepts a file name or a folder ending in `/` or `\\`; `.svg` is added when missing.\n- **Bodies** match case-insensitively; an unknown name reports the available bodies.\n- Auto scale considers up to `1:100`; enlargements display as `2:1`; an overflowing drawing returns `scale_note`.\n- The result now includes `date` and `available_bodies`.\n\nStill host-limited in SolidCraft 0.42.0: a dynamic body list, calendar picker and folder Browse need plugin-form support (tangency-labs/solidcraft#16274). The manifest marks `format: date` and `format: path` for forward compatibility.\n\nInstall: Preferences > Plugins > Install plugin... and pick `iso-sheet.zip`. Restart SolidCraft after a manual folder install.\n\nBuilt with cargo-component against `craft:plugin@0.1.0`, target `wasm32-unknown-unknown` (no WASI imports)."
    },
-   "downloads": 451,
+   "downloads": 453,
    "image": "https://raw.githubusercontent.com/jcar01/solidcraft-plugin-iso-sheet/main/docs/sheet-preview.png",
    "has_topic": false,
    "category": "Workflow",
@@ -2864,7 +2905,7 @@
     "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v0.9.2/EasyPDM_SolidCraft_Companion_linux-x64_v0.9.2.zip",
     "notes": "**In short:** the companion finds SolidCraft however it is installed, so uploads stop failing with \"SolidCraft could not read … .sc\" on a Linux whose Flatpak points to an uninstalled branch.\r\n\r\nUpdate: unpack the new companion zip over the old one and restart `easypdm-companion watch` (or log out and in, with autostart). The plugin is unchanged; no need to reinstall it.\r\n\r\n### Fixed\r\n- **\"app/io.tangencylabs.solidcraft/x86_64/master is not installed\".** On Linux the companion ran SolidCraft's command-line program through a bare `flatpak run`, which takes whatever branch the app's \"current\" points to; on a computer where that was an uninstalled \"master\" every upload failed with \"SolidCraft could not read … .sc\". The companion now uses `solidcraft-cli` on PATH when there is one, and otherwise runs the Flatpak with the branch that is actually installed (preferring \"stable\"). On Windows it also looks in `%LOCALAPPDATA%\\Programs\\SolidCraft` (an install for one user) besides Program Files and PATH, and on every computer it prints which SolidCraft it uses. ([EasyPDM #9](https://github.com/pawelcel/EasyPDM/issues/9))\r\n\r\n### Notes\r\n- **\"Preview: … permission denied\" in the plugin's dialogs is expected.** SolidCraft 0.50 previews a command before it runs, with its **Preview** box ticked when the dialog opens, and a preview gets none of the plugin's folder or command-group grants, so the plugin's request cannot be written there. **Run** still works with the grants given at install; untick **Preview** to hide the message."
    },
-   "downloads": 169,
+   "downloads": 171,
    "image": "https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidCraft-Addon/images/solidcraft-plugins-ribbon.png",
    "has_topic": true,
    "category": "Workflow",
@@ -2916,7 +2957,7 @@
     "zip": "https://github.com/tharje/filament-swatch-solidcraft/releases/download/v0.3.1/filament-swatch-0.3.1.zip",
     "notes": "## New\n\n**Tested with SolidCraft 0.45.** The plugin now comes with its own test cases in `package/filament-swatch/tests/`. `solidcraft-cli plugin test package/filament-swatch` (SolidCraft 0.45 and later) runs them on the real host and checks each result's body count and volume. The tests are not part of the zip.\n\nSwatches come out exactly as before.\n\n## Install\nDownload `filament-swatch-0.3.1.zip` below, then in SolidCraft: **Plugins › Install plugin…** and pick the zip.\n\nTested with SolidCraft 0.43.0, 0.44.1 and 0.45.0 on Linux. On macOS, use SolidCraft 0.43 or newer (0.41 and 0.42 crash there when any plugin runs)."
    },
-   "downloads": 300,
+   "downloads": 301,
    "image": "https://raw.githubusercontent.com/tharje/filament-swatch-solidcraft/main/docs/images/swatch.png",
    "has_topic": true,
    "category": "3D printing",
@@ -2969,7 +3010,7 @@
     "zip": "https://github.com/rob089/solidcraft-gear-kit/releases/download/v1.0.0/gear-kit-1.0.0.zip",
     "notes": "First release.\n\n- Spur, helical and herringbone gears with a mating gear, ring gear or rack\n- Straight bevel gears\n- Worm drives\n- Timing pulleys for GT2, HTD, T, MXL and XL belts\n- Edit Gears: change gears and pulleys after they are built, in place\n\nRequires SolidCraft 0.50.0 or later. Install: **Plugins › Install plugin…** in SolidCraft, then pick `gear-kit-1.0.0.zip`."
    },
-   "downloads": 189,
+   "downloads": 197,
    "image": "https://raw.githubusercontent.com/rob089/solidcraft-gear-kit/master/docs/images/gallery.png",
    "has_topic": true,
    "category": "Gears & motion",
@@ -2984,51 +3025,6 @@
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gear+Kit&plugin=Gear+Kit+%28https%3A%2F%2Fgithub.com%2Frob089%2Fsolidcraft-gear-kit%29",
    "report_author": "https://github.com/rob089/solidcraft-gear-kit/issues/new?title=Gear+Kit%3A+"
-  },
-  {
-   "repo": "bitcldr/solidcraft-gridfinity-generator",
-   "url": "https://github.com/bitcldr/solidcraft-gridfinity-generator",
-   "owner": "bitcldr",
-   "avatar": "https://avatars.githubusercontent.com/u/1039447?v=4",
-   "id": "gridfinity",
-   "name": "Gridfinity Generator",
-   "description": "Generates parametric Gridfinity bins and baseplates.",
-   "note": null,
-   "version": "0.1.1",
-   "entries": [
-    "bin",
-    "baseplate"
-   ],
-   "commands": 31,
-   "permissions": [],
-   "topics": [],
-   "stars": 1,
-   "issues": true,
-   "license": "MIT",
-   "updated": "2026-11-30T01:42:20Z",
-   "created": "2026-11-29T21:46:18Z",
-   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/tag/v0.1.0",
-    "date": "2026-11-29T22:51:47Z",
-    "zip": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/download/v0.1.0/gridfinity-0.1.0.zip",
-    "notes": "**Full Changelog**: https://github.com/bitcldr/solidcraft-gridfinity-generator/commits/v0.1.0"
-   },
-   "downloads": 5,
-   "image": null,
-   "has_topic": false,
-   "category": "Storage & organizing",
-   "slug": "gridfinity-bitcldr",
-   "icon": "icons/gridfinity-bitcldr.svg",
-   "checked": null,
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.52.0",
-    "date": "2026-11-29",
-    "title": "Tested 2026-11-29 on Linux: SolidCraft 0.52.0 loaded this release and ran every command with its default values."
-   },
-   "asks": null,
-   "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
-   "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
   },
   {
    "repo": "patrickiel/solidcraft-inventor-import",
@@ -3058,7 +3054,7 @@
    "stars": 1,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-11-28T20:51:54Z",
+   "updated": "2026-11-30T06:09:28Z",
    "created": "2026-11-28T15:59:17Z",
    "release": {
     "tag": "v0.1.0",
@@ -3067,7 +3063,7 @@
     "zip": "https://github.com/patrickiel/solidcraft-inventor-import/releases/download/v0.1.0/inventor-import.zip",
     "notes": "**Verified for SolidCraft 0.50.0** (design document `solidcraft/69`, plugin interface `craft:plugin@0.2.0`, capabilities `formats@0.2` and `evaluate@0.2`). Install it in that version only: when SolidCraft updates, install the release made for the new version.\n\n## Files\n\n- `inventor-import.zip`: the plugin. SolidCraft > Preferences > Plugins > Install plugin…, then File > Open an `.ipt` or `.iam`.\n- `batch-import.sh` (Linux, macOS) and `batch-import.cmd` (Windows): import every part of a folder with the installed plugin, `NAME.sc` beside each `NAME.ipt`.\n- `inventor-import-mapping.html`: the offline editor of `inventor-import.json`, the iProperties mapping read beside the parts.\n- `inventor2sc-*`: the command-line importer for Linux, Windows and macOS (a part or an assembly to a SolidCraft design and an import report; `inventor2sc --help`).\n\n## Measured on SolidCraft 0.50.0\n\nRun 57 (`8e06014`, 2026-11-28), every file of the test corpus:\n\n- Parts: 17716; exact 7069 (39.9 %), within tolerance 72, import only 4941, differs 3973, no reference 829, no solid 768. A part that is not exact opens as the exact solid stored in the file, with its sketches and parameters.\n- Assemblies: 8304; exact 5562 (67.0 %).\n\nEach version's counts are in `docs/RESULTS.md` of the repository."
    },
-   "downloads": 33,
+   "downloads": 35,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
@@ -3127,7 +3123,7 @@
     "zip": "https://github.com/fpoussin/solidcraft-kicad/releases/download/v0.4.0/solidcraft-kicad-v0.4.0-x86_64-pc-windows-msvc.zip",
     "notes": "- Upgrade SolidCraft crates and kernel patches to `v0.18.3` (native format 29; desktop 0.18.3 or newer).\n- Preserve uncompressed geometry in `--compression fast` across both SolidCraft save paths."
    },
-   "downloads": 122,
+   "downloads": 123,
    "image": "https://raw.githubusercontent.com/fpoussin/solidcraft-kicad/master/docs/images/pcb-assembly.png",
    "has_topic": false,
    "category": "Import & export",
@@ -3176,7 +3172,7 @@
     "zip": "https://github.com/JakeMathews/mesh-solidify/releases/download/v0.2.0/mesh-solidify-plugin.zip",
     "notes": "Rewritten in Rust, primarily as a **SolidCraft plugin**, with a standalone command line that needs no Python.\n\n## Assets\n\n| file | what it is |\n|---|---|\n| `mesh-solidify-plugin.zip` | SolidCraft plugin (0.41+). Preferences › Plugins › Install plugin…, then Plugins › Mesh Solidify. |\n| `mesh-solidify-v0.2.0-<target>.tar.gz` / `.zip` | Command line for macOS (Apple Silicon, Intel), Linux (x86-64, ARM64) and Windows. |\n| `mesh-solidify-skill.zip` | Claude Code skill. Unzip into `.claude/skills/`. |\n| `solidify.py` | The original Python version (0.1.1), for reference. |\n| `SHA256SUMS.txt` | Checksums. |\n\n## Highlights\n\n- **Plugin:** *Solidify Mesh…* rebuilds the selected mesh body as a new watertight body in one undo step. The dialog defaults to 10% scale. *Inspect Mesh…* reports holes, loose parts and size.\n- **CLI:** same flags, `--json` and exit codes as 0.1; about 2× faster with a quarter of the memory (978k-triangle compressor: 35 s instead of 76 s; 650k-triangle toolbox at 400M voxels: 34 s and 2 GB instead of 123 s and 7.8 GB). New `--voxel auto` and `--threads`; reads PLY.\n- Octree winding-number evaluation, marching tetrahedra, manifold-preserving decimation, void filling.\n\n## SolidCraft 0.41.0 limits\n\nThese are the host's limits, not the plugin's:\n- A plugin can read mesh bodies of at most **2,730 triangles**, and send back about 30,000. For larger scans use the CLI and *Insert Mesh*.\n- **macOS:** the signed 0.41.0 build lacks the JIT entitlement Wasmtime needs, so running *any* plugin kills the process (\"Code Signature Invalid\"). Use a build without the hardened runtime until SolidCraft fixes it.\n\nSee [CHANGELOG.md](https://github.com/JakeMathews/mesh-solidify/blob/main/CHANGELOG.md)."
    },
-   "downloads": 442,
+   "downloads": 444,
    "image": "https://raw.githubusercontent.com/JakeMathews/mesh-solidify/main/docs/images/result-top.png",
    "has_topic": false,
    "category": "3D printing",
@@ -3219,7 +3215,7 @@
     "zip": "https://github.com/Stigern/SolidThreadsPlugin/releases/download/v1.8.0/thread-generator-1.8.0.zip",
     "notes": "Thread Generator for [SolidCraft](https://github.com/tangency-labs/solidcraft): 3D-printable threads with clearance, cut into the face you select in SolidCraft.\n\n## New in 1.8.0\n\n- **One Size field.** The separate Diameter and Pitch fields are gone, so the size you see is the size that's cut. Pick from the list or type your own, like `M9x1.5`.\n- **1 mm pitch on every size** from M4 to M50 (M8x1, M10x1, …), next to 2, 2.5, 3.5 and 5 mm.\n- When you use a new face, the **pitch you picked is kept** and the diameter follows the face.\n- **New defaults:** M8x1, tolerance O.15, height 85%.\n\n## Install\n\n1. Download **thread-generator-1.8.0.zip** below.\n2. In SolidCraft open **Preferences → Plugins → Show in folder** and unzip it there, so you get `plugins\\thread-generator\\plugin.json`. Updating? Close Thread Generator first and replace the old folder.\n3. Start **ThreadGenerator.exe** from that folder. Windows may say \"Windows protected your PC\" because the program isn't code-signed: click *More info → Run anyway*.\n\nNeeds Windows 10/11 and SolidCraft 0.22 or later for threading a face. No Python needed.\n\n## What it does\n\n- **Thread a face in SolidCraft:** select a shaft or the inside of a hole, pick a size, tolerance and height, and SolidCraft cuts a modeled thread into it.\n- **3D-printed metric sizes** after [CustomThreads](https://github.com/BalzGuenat/CustomThreads): 1, 2 (experimental), 2.5, 3.5 and 5 mm pitches, plus ISO metric, fine and UNC.\n- **Tolerance classes** O.0, O.1, O.15, O.2, O.4, O.8 and **height** 70–100%: lower teeth with flat tops that still fit a matching nut.\n- A to-scale **drawing** of bolt and nut that explains each setting.\n- **Export repaired 3MF:** exports the selected body and runs Windows' own model repair on it, then opens it in your slicer.\n- **Make parts (STL):** bolts, nuts, threaded rods and thread cutters as watertight STL.\n- Follows SolidCraft's light or dark theme."
    },
-   "downloads": 811,
+   "downloads": 812,
    "image": "https://raw.githubusercontent.com/Stigern/SolidThreadsPlugin/main/docs/screenshot.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -3308,7 +3304,7 @@
     "zip": "https://github.com/dudedagger42/solidcraft-galaxy/releases/download/v3.0.2/galaxy-3.0.2.zip",
     "notes": "Workshop listing: its description no longer has a picture the Workshop can't load; the listing picture comes from the files list. No plugin changes."
    },
-   "downloads": 19,
+   "downloads": 21,
    "image": "https://raw.githubusercontent.com/dudedagger42/solidcraft-galaxy/v3.0.1/screenshots/effect.png",
    "has_topic": false,
    "looks": true,
@@ -3352,7 +3348,7 @@
     "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/aluminum-extrusions.zip",
     "notes": "**Full Changelog**: https://github.com/oxidized-elias/solidcraft-plugins/compare/build-b7197d32899cb3b8dc8fcd26bb636dc449311a92...build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab"
    },
-   "downloads": 99,
+   "downloads": 102,
    "image": null,
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -3400,7 +3396,7 @@
     "zip": "https://github.com/645DF/MakeOrbit-SolidCraft/releases/download/v0.2.0/makeorbit-cnc-studio-0.2.0.zip",
     "notes": "First public release.\n\n- **makeorbit-cnc-studio-0.2.0.zip** – “An MakeOrbit CNC Studio senden / Send to MakeOrbit CNC Studio”: exports the design as STEP; CNC Studio imports it after asking.\n- **makeorbit-0.2.0.zip** – “An MakeOrbit senden / Send to MakeOrbit”: STEP, STL (binary/ASCII), 3MF and the SolidCraft design; MakeOrbit asks which project to archive it in.\n\nRequires SolidCraft 0.43.0 or newer, and on macOS MakeOrbit CNC Studio 0.5.16+ and/or MakeOrbit 2.9.18+. Install via **Plugins › Install plugin…** and grant the folder **austausch** (see README). Check the files against `SHA256SUMS.txt`.\n\nSource-available, not open source – see LICENSE."
    },
-   "downloads": 152,
+   "downloads": 153,
    "image": null,
    "has_topic": false,
    "category": "Workflow",
@@ -3450,7 +3446,7 @@
     "zip": "https://github.com/645DF/MakeOrbit-SolidCraft/releases/download/v0.2.0/makeorbit-0.2.0.zip",
     "notes": "First public release.\n\n- **makeorbit-cnc-studio-0.2.0.zip** – “An MakeOrbit CNC Studio senden / Send to MakeOrbit CNC Studio”: exports the design as STEP; CNC Studio imports it after asking.\n- **makeorbit-0.2.0.zip** – “An MakeOrbit senden / Send to MakeOrbit”: STEP, STL (binary/ASCII), 3MF and the SolidCraft design; MakeOrbit asks which project to archive it in.\n\nRequires SolidCraft 0.43.0 or newer, and on macOS MakeOrbit CNC Studio 0.5.16+ and/or MakeOrbit 2.9.18+. Install via **Plugins › Install plugin…** and grant the folder **austausch** (see README). Check the files against `SHA256SUMS.txt`.\n\nSource-available, not open source – see LICENSE."
    },
-   "downloads": 293,
+   "downloads": 295,
    "image": null,
    "has_topic": false,
    "category": "Workflow",
@@ -3497,7 +3493,7 @@
     "zip": "https://github.com/VCMystic/BeltBuilder/releases/download/v0.4.0/BeltBuilder-0.4.0-install.zip",
     "notes": "BeltBuilder is a SolidCraft add-on that builds a timing belt around the pulleys in your assembly. Select the pulleys, choose a routing mode, and generate the belt as a separate solid.\r\nFeatures\r\n- Timing pulley support for GT2 in 2, 3, and 5 mm pitches, plus HTD 3M and HTD 5M. BeltBuilder reads OmiGears pulleys and can recognize supported tooth geometry on STEP-imported solids.\r\n- Automatic outer loops around matching pulleys selected in any order. BeltBuilder fits the width to the shared contact surfaces and includes the nominal tooth count in the belt name.\r\n- Back-side idler routing through Pick order with idlers. Select at least two matching timing pulleys and any smooth idlers in the order the belt passes them. Each route supports up to 24 pulleys and idlers total.\r\n- Editable idler components from Insert → BeltBuilder → Insert Idler. Set the outside diameter, width, bore, orientation, and center position. Set the bore to 0 for a solid roller.\r\n- Two belt geometry modes with approximate timing teeth for assembly fit and a smooth envelope for lighter layout models.\r\nInstallation\r\nDownload BeltBuilder-0.4.0-install.zip and install it through Preferences → Plugins → Install plugin…. Select your pulleys and open Build Timing Belt.\r\n\r\nRequires SolidCraft 0.51.2 or later. Tested on 0.51.2 with OmiGears pulleys, STEP imports, multi-pulley loops, and smooth back-side idlers."
    },
-   "downloads": 1,
+   "downloads": 5,
    "image": null,
    "has_topic": false,
    "category": "Gears & motion",
@@ -3540,7 +3536,7 @@
     "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/breakaway-supports.zip",
     "notes": "**Full Changelog**: https://github.com/oxidized-elias/solidcraft-plugins/compare/build-b7197d32899cb3b8dc8fcd26bb636dc449311a92...build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab"
    },
-   "downloads": 57,
+   "downloads": 58,
    "image": null,
    "has_topic": false,
    "category": "3D printing",
@@ -3596,7 +3592,7 @@
     "zip": "https://github.com/brendan779/CabinetStudioPlugin/releases/download/v0.12.0/cabinet-studio-0.12.0.zip",
     "notes": "Cut List now adds a paginated whole-job cut list grouped by board and thickness. Choose Part drawings for an A3 sheet per part with an isolated model view, cut and finished sizes, quantity and edging. Everything generates both drawings. Cutting layouts in the SolidCraft drawing still use placement tables."
    },
-   "downloads": 125,
+   "downloads": 126,
    "image": null,
    "has_topic": false,
    "category": "Woodworking",
@@ -3647,7 +3643,7 @@
     "zip": "https://github.com/foah/solidcraft-code-mode/releases/download/v0.1.0/codemode.zip",
     "notes": "First release. Requires SolidCraft 0.50.0 or later.\r\n\r\n### Added\r\n\r\n- Three MCP tools: `codemode.run {code}` runs a JavaScript script in the open design as one undo step,\r\n  `codemode.new {name?}` starts a new, empty design, and `codemode.design {}` lists the bodies and parts.\r\n- The scx v15.1 vocabulary ported to JavaScript: `box`, `cylinder`, `cone`, `sphere`, `hole`, `sketch` (with\r\n  `rect`, `circle`, `slot`, `polygon`, `poly`, `extrude`, `revolve`), `loft`, `fillet`, `chamfer`, `hollow`,\r\n  `shell`, `combine`, `move`, `remove`, `rename`, `color`, `part`, `measure`, `bodies`, `edges`, `faces`, and\r\n  `cmd(id, params)` for 128 SolidCraft commands. The reply lists what changed, in scx's format.\r\n- `help(id)` prints a command's parameters; `help()` lists the command ids a script can run.\r\n- The agent sees the vocabulary as TypeScript declarations, with three examples.\r\n- Error messages give the script line, and any error undoes the whole script.\r\n- `codemode.run` is a long job: a big script may run up to 10 minutes. It shows its progress as a row\r\n  \"Code Mode: Run\" in the operations panel, where it can be cancelled.\r\n- A \"Code Mode\" button on the Model tab.\r\n- A benchmark against SolidCraft's classic MCP tools ([bench/](https://github.com/foah/solidcraft-code-mode/blob/main/bench/README.md)): on the 23 tasks of scx, with\r\n  Claude Haiku 5.5, 72 % fewer tool calls and 78 % lower cost, with every run passing in both arms. Building\r\n  a robot chassis from a photo with Claude Sonnet 5.5 (10 runs per arm): 55 % lower cost, 86 % fewer tool\r\n  calls, parts of the same look.\r\n- The README tells how to make an agent use Code Mode (a paragraph for the prompt or `CLAUDE.md`).\r\n\r\n[0.1.0]: https://github.com/foah/solidcraft-code-mode/releases/tag/v0.1.0"
    },
-   "downloads": 20,
+   "downloads": 21,
    "image": null,
    "has_topic": false,
    "category": "Modeling tools",
@@ -3702,7 +3698,7 @@
     "zip": "https://github.com/ooISHoo/solidcraft-first-gear-maker/releases/download/v0.1.1/first-gear-maker-0.1.1.zip",
     "notes": "Needs SolidCraft 0.50.0 or newer (tested on 0.50.0). No change to the plugin's behaviour.\n\n- New screenshots of the spur dialog with its preview and of a gear placed on a boss, for the README and the Workshop\n  listing."
    },
-   "downloads": 83,
+   "downloads": 88,
    "image": "https://raw.githubusercontent.com/ooISHoo/solidcraft-first-gear-maker/main/doc/workshop/card.png",
    "has_topic": false,
    "category": "Gears & motion",
@@ -3755,7 +3751,7 @@
     "zip": "https://github.com/Energy-Quant/GearsLab/releases/download/v0.6.0/gearlab-configurator-0.6.0.zip",
     "notes": "## GearLab 0.6.0\n\nПервая публичная сборка конфигуратора цилиндрических передач для SolidCraft.\n\n### Что включено\n\n- прямозубая, косозубая, шевронная с канавкой и цельная шевронная внешние цилиндрические пары;\n- компоновка по числам зубьев или по межосевому расстоянию;\n- справочные пресеты материалов и уточнение свойств;\n- эскизная проверка прямозубой пары по Льюису и Герцу;\n- нижняя панель GearLab;\n- измерение межосевого по осям, цилиндрическим граням и круглым кромкам;\n- привязка построения пары к двум параллельным осям в открытой модели.\n\n### Проверено\n\n- 23/23 unit-тестов Rust;\n- `solidcraft-cli plugin check`;\n- регрессии конфигуратора и сопряжения;\n- построение на наклонных осях с сохранением и повторным открытием модели.\n\nSHA256 ZIP: `1d255ba228dab395a16a9c54430339a539a98c3e4a3524f9488d0c19a825baf6`\n\n### Ограничения\n\nЭто экспериментальная инженерная сборка, не сертифицированный расчёт редуктора. Прочность косозубой и шевронной передач пока не оценивается. Подробности — в `configurator/README.md`."
    },
-   "downloads": 14,
+   "downloads": 15,
    "image": null,
    "has_topic": false,
    "category": "Gears & motion",
@@ -3803,7 +3799,7 @@
     "zip": "https://github.com/haashimrehan/solidcraft-gridfinity/releases/download/v0.1.0/solidcraft-gridfinity-0.1.0.zip",
     "notes": "First release: Gridfinity bins and baseplates for SolidCraft 0.41 or newer.\n\n**Install:** download `solidcraft-gridfinity-0.1.0.zip` below, then in SolidCraft choose **Plugins > Install plugin…** and pick the zip. The entries appear under **Plugins > Gridfinity**.\n\n- **Bin:** 1 to 6 grid units a side (at most 25 cells), 2 to 20 height units, wall thickness, stacking lip, magnet holes, compartments along X and Y, scoop and label tab.\n- **Baseplate:** 1 to 6 grid units a side.\n\nEverything is built from ordinary sketches and extrudes, so it stays editable. The plugin needs no files, no network and no clock.\n\nKnown limits: no screw holes, no weighted or magnet baseplates, no half-pitch grids. The stacking lip is 4.15 mm tall (a 0.25 mm flat replaces the knife edge). Fit against printed Gridfinity parts has not been test-printed yet.\n\nThe `.sha256` file checks the download."
    },
-   "downloads": 283,
+   "downloads": 285,
    "image": null,
    "has_topic": false,
    "category": "Storage & organizing",
@@ -3846,7 +3842,7 @@
     "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/heatset-insert.zip",
     "notes": "**Full Changelog**: https://github.com/oxidized-elias/solidcraft-plugins/compare/build-b7197d32899cb3b8dc8fcd26bb636dc449311a92...build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab"
    },
-   "downloads": 61,
+   "downloads": 63,
    "image": null,
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -3896,7 +3892,7 @@
     "zip": "https://github.com/aoka2/solidcraft-jis-screws/releases/download/v0.3.0/jis-hex-bolt.zip",
     "notes": "JISボルト・小ねじプラグインの最初の公開版です。\n\n- 頭の種類10種類（ナベ・皿・トラス・小形皿・六角・フランジ付き・六角穴付き・ボタン・低頭・極低頭）、M3〜M20\n- 頭の種類のプルダウンに形の絵つき\n- ねじ山は実際に彫った形で、終わりはだんだん浅くなります\n\n**インストール**：`jis-hex-bolt.zip` をダウンロードして、SolidCraft の 環境設定 → プラグイン → プラグインをインストール… で選んでください。\n\n寸法の出どころと簡略化しているところは README を見てください。"
    },
-   "downloads": 231,
+   "downloads": 232,
    "image": "https://raw.githubusercontent.com/aoka2/solidcraft-jis-screws/main/docs/all-heads.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -3939,7 +3935,7 @@
     "zip": "https://github.com/timobickert/Laser-joints-for-Solidcraft/releases/download/Plugin/solidcraft-laserjoints.zip",
     "notes": "V 0.1.0\r\nTested with SolidCraft v0.44.1\r\n\r\n<img width=\"1624\" height=\"962\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10c999a1-a635-4f38-b3c4-c36dc3330a88\" />"
    },
-   "downloads": 263,
+   "downloads": 264,
    "image": "https://github.com/user-attachments/assets/b86871d0-faf3-410d-b06a-9951d7fefa1e",
    "has_topic": false,
    "category": "CNC, laser & tubes",
@@ -3982,7 +3978,7 @@
     "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/linear-rails.zip",
     "notes": "**Full Changelog**: https://github.com/oxidized-elias/solidcraft-plugins/compare/build-b7197d32899cb3b8dc8fcd26bb636dc449311a92...build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab"
    },
-   "downloads": 75,
+   "downloads": 77,
    "image": null,
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -4024,7 +4020,7 @@
     "zip": "https://github.com/dudedagger42/solidcraft-liquid-craft/releases/download/v3.0.5/liquid-craft-3.0.5.zip",
     "notes": "Workshop listing: its description no longer has a picture the Workshop can't load; the listing picture comes from the files list. No plugin changes."
    },
-   "downloads": 70,
+   "downloads": 73,
    "image": "https://raw.githubusercontent.com/dudedagger42/solidcraft-liquid-craft/v3.0.4/screenshots/showcase-dark.png",
    "has_topic": false,
    "looks": true,
@@ -4075,7 +4071,7 @@
     "zip": "https://github.com/41Opty41/solidcraft-parasolid/releases/download/v0.3.0/solidcraft-parasolid-export-0.1.0.zip",
     "notes": "**Full Changelog**: https://github.com/41Opty41/solidcraft-parasolid/compare/v0.2.0...v0.3.0"
    },
-   "downloads": 31,
+   "downloads": 32,
    "image": "https://raw.githubusercontent.com/41Opty41/solidcraft-parasolid/main/assets/social-preview.png",
    "has_topic": true,
    "category": "Import & export",
@@ -4123,7 +4119,7 @@
     "zip": "https://github.com/41Opty41/solidcraft-parasolid/releases/download/v0.3.0/solidcraft-parasolid-0.3.0.zip",
     "notes": "**Full Changelog**: https://github.com/41Opty41/solidcraft-parasolid/compare/v0.2.0...v0.3.0"
    },
-   "downloads": 85,
+   "downloads": 87,
    "image": "https://raw.githubusercontent.com/41Opty41/solidcraft-parasolid/main/assets/social-preview.png",
    "has_topic": true,
    "category": "Import & export",
@@ -4166,7 +4162,7 @@
     "zip": "https://github.com/barry941105-ctrl/Solidcraft-planetary-gear-0.1.2/releases/download/planetary-gear-0.1.2/planetary-gear-0.1.2.zip",
     "notes": "planetary-gear-0.1.2"
    },
-   "downloads": 22,
+   "downloads": 23,
    "image": "https://github.com/user-attachments/assets/7d5b66a8-c684-40c7-bbe7-f70107a44941",
    "has_topic": false,
    "category": "Gears & motion",
@@ -4207,7 +4203,7 @@
     "zip": "https://github.com/dudedagger42/solidcraft-rain/releases/download/v4.0.2/rain-4.0.2.zip",
     "notes": "Workshop listing: its description no longer has a picture the Workshop can't load; the listing picture comes from the files list. No plugin changes."
    },
-   "downloads": 18,
+   "downloads": 19,
    "image": "https://raw.githubusercontent.com/dudedagger42/solidcraft-rain/v4.0.1/screenshots/effect.png",
    "has_topic": false,
    "looks": true,
@@ -4249,7 +4245,7 @@
     "zip": "https://github.com/dudedagger42/solidcraft-rgb-wave/releases/download/v2.0.2/rgb-wave-2.0.2.zip",
     "notes": "Workshop listing: its description no longer has a picture the Workshop can't load; the listing picture comes from the files list. No plugin changes."
    },
-   "downloads": 14,
+   "downloads": 15,
    "image": "https://raw.githubusercontent.com/dudedagger42/solidcraft-rgb-wave/v2.0.1/screenshots/effect.png",
    "has_topic": false,
    "looks": true,
@@ -4293,7 +4289,7 @@
     "zip": "https://github.com/VCMystic/SelfFormingThreadsAddon/releases/download/v0.8.2/self-forming-threads-0.8.2.zip",
     "notes": "Self-Forming Threads v0.8.2: Duplicate feature name hotfix\r\n\r\nFixed an error that could block previewing or cutting another hole with the same screw size in one design. New sketches and cuts now get a numbered suffix when a timeline name is already taken, such as M3 pilot profile (2).\r\n\r\nVerified four M3 operations in one design, a 24-hole preview, and one-step undo. All 37 SolidCraft tests passed.\r\n\r\nTo update, install self-forming-threads-0.8.2.zip through Preferences → Plugins → Install plugin… and confirm replacement."
    },
-   "downloads": 14,
+   "downloads": 16,
    "image": "https://raw.githubusercontent.com/VCMystic/SelfFormingThreadsAddon/main/docs/screenshots/Screenshot%25202026-11-29%2520130156.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -4339,7 +4335,7 @@
     "zip": "https://github.com/benoitjadinon/skadis-enabler/releases/download/v1.5.2/skadis-enabler-1.5.2.zip",
     "notes": "### Skådis Enabler v1.5.2\n\n#### Improvements & Fixes\n- **Board Column Count Alignment**: Fixed the Skådis Board generator lattice calculation so column counts match the standard 20 mm pitch rules used in Pegs and Slots. Setting 1 column now produces exactly 1 vertical column of slots.\n- **Board Width & Padding**: Adjusted board width calculation to correctly reflect column span (0\\text{ mm}$ pitch) while maintaining full symmetrical padding ($, $).\n\n#### Installation\nDownload `skadis-enabler-1.5.2.zip` and install via **Plugins › Install plugin…** in SolidCraft."
    },
-   "downloads": 4,
+   "downloads": 6,
    "image": "https://raw.githubusercontent.com/benoitjadinon/skadis-enabler/main/images/hero.jpg",
    "has_topic": true,
    "category": "Other",
@@ -4383,7 +4379,7 @@
     "zip": "https://github.com/Yassine1120/solidcraft-sprockets/releases/download/v0.1.5/solidcraft-sprockets-0.1.5.zip",
     "notes": "## 0.1.5\n\n- Added a full SolidCraft dialog and preview screenshot to the repository and Workshop listing.\n- Added a close-up of the Sprockets ribbon button and plugin icon.\n- No change to the plugin's behaviour.\n\nSHA-256: `15BD0B23F16062D087A38C23D6D10D2F9448158106186ACDECAF7A603873574A`"
    },
-   "downloads": 8,
+   "downloads": 12,
    "image": "https://raw.githubusercontent.com/Yassine1120/solidcraft-sprockets/main/doc/workshop/card.png",
    "has_topic": false,
    "category": "Other",
@@ -4478,7 +4474,7 @@
     "zip": "https://github.com/JPDoesDev/TubeCraft/releases/download/v0.4.0/tubecraft-0.4.0.zip",
     "notes": "First public release.\n\n- Fixed: a perpendicular cope on a tube bent back past its own coped end deleted the tube and\n  kept the off-cut. The larger piece of the split is now kept.\n- Fixed: with the perpendicular cope, a tube that ends on an earlier tube and crosses it again\n  further along was cut back to the far side of the crossing. It is now coped at the end and\n  cut in two at the crossing, with a warning.\n- Fixed: a closed loop with a sharp corner at its seam was accepted.\n- Fixed: a tube named `Cope ...` or `Miter ...` was not found by later runs. Such names are now\n  refused.\n- Fixed: the run could reach SolidCraft's 256-call limit part-way through. It now counts every\n  call and stops with its own message before it changes anything.\n- Fixed: a pipe whose path is not sketch curves stopped the run. It is skipped with a warning.\n- Fixed: the name's 40 limit counted bytes, not characters.\n- Changed: `tube.cut_length_in` is the stock to cut, for flush copes and miters too.\n  `tube.centreline_in` is the centreline as drawn.\n- Added: each `perpendicular_copes` entry says which end it is at (`end_mm`).\n- Changed: the helper sketches are hidden by one call at the end of the run, one host call less\n  per perpendicular cope."
    },
-   "downloads": 81,
+   "downloads": 83,
    "image": "https://raw.githubusercontent.com/JPDoesDev/TubeCraft/main/docs/images/example-node.png",
    "has_topic": true,
    "category": "CNC, laser & tubes",
@@ -4525,7 +4521,7 @@
     "zip": "https://github.com/Colpa1972/zahnrad-gear-generator/releases/download/v1.4.0/zahnrad-1.4.0.zip",
     "notes": "## Zahnrad-Generator 1.4.0\r\n\r\n**English:** Open-source (MIT) plugin for [SolidCraft](https://github.com/tangency-labs/solidcraft) that generates involute gears and gear sets as ordinary, editable solids. Tested with SolidCraft 0.46.2. The user interface is German.\r\n\r\n### New in 1.4.0\r\n- **Joints and motion simulation built in:** every gear is built as its own component. The plugin adds revolute joints (a slider joint for the rack), the gear coupling with the correct ratio and a drive motion study, so you can simulate the motion right away. Can be switched off with the option \"Drehgelenke + Kopplung einbauen\" (build joints + coupling).\r\n- **Crown gear with exact flank** (envelope of the pinion's involute profile); face width 0 = automatic.\r\n- **Body names include tooth count, module and ratio**, e.g. \"Ritzel Z15 m2\" (pinion), \"Rad Z45 m2 (i=3)\" (wheel).\r\n- **Gearbox:** the ratio i accumulates per stage, i = Z2/Z1 · Z4/Z3 · … (pitch circles, not tip circles).\r\n\r\n### Included\r\nSpur gear, internal gear, rack, worm and worm wheel, bevel gear, crown gear, matching gear pairs and multi-stage gearboxes.\r\n\r\n### Installation\r\nDownload `zahnrad-1.4.0.zip`, unpack it and put the folder into SolidCraft's plugin folder (Preferences → Plugins → *Show in folder*), then install and approve the plugin there. A plugin runs Wasm code, so review the source first.\r\n\r\n### Known limits\r\nFor the internal gear, the worm and the gearbox stage Z10/Z50 the collision check still reports 0.03–0.1 mm of contact that SolidCraft could not measure. The bevel gear is a geometric approximation. At most about 64 host calls per run (gearbox: field \"Ab Stufe\" to continue).\r\n\r\n---\r\n\r\n**Deutsch:** Open-Source-Plugin (MIT) für [SolidCraft](https://github.com/tangency-labs/solidcraft): Evolventen-Zahnräder und Getriebe als normale, editierbare Volumenkörper. Getestet mit SolidCraft 0.46.2.\r\n\r\n### Neu in 1.4.0\r\n- **Drehgelenke und Simulation direkt im Plugin:** Jedes Zahnrad wird als eigene Komponente gebaut. Das Plugin legt Drehgelenke (bei der Zahnstange ein Schiebegelenk), die Getriebekopplung mit dem richtigen Übersetzungsverhältnis und eine Antriebsstudie an. Die Bewegung lässt sich sofort simulieren. Abschaltbar über „Drehgelenke + Kopplung einbauen\".\r\n- **Kronenrad mit exakter Flanke** (Hüllkurve des Ritzel-Evolventenprofils), Zahnbreite 0 = automatisch.\r\n- **Körpernamen mit Zähnezahl, Modul und Übersetzung**, z. B. „Ritzel Z15 m2\", „Rad Z45 m2 (i=3)\".\r\n- **Getriebe:** Übersetzung i läuft pro Stufe auf, i = Z2/Z1 · Z4/Z3 · … (Teilkreise, nicht Kopfkreise).\r\n\r\n### Enthalten\r\nStirnrad, Hohlrad, Zahnstange, Schnecke und Schneckenrad, Kegelrad, Kronenrad, Paarungen mit passendem Gegenstück und mehrstufige Getriebe.\r\n\r\n### Installation\r\n`zahnrad-1.4.0.zip` herunterladen, entpacken und den Ordner in den Plugin-Ordner von SolidCraft legen (Einstellungen → Plugins → *Im Ordner zeigen*), dann dort installieren und freigeben. Ein Plugin führt Wasm-Code aus: vorher den Quelltext prüfen.\r\n\r\n### Bekannte Grenzen\r\nBei Hohlrad, Schnecke und der Getriebestufe Z10/Z50 meldet die Kollisionsprüfung noch 0,03–0,1 mm Berührung, die SolidCraft nicht ausmessen konnte. Das Kegelrad ist eine geometrische Näherung. Pro Lauf höchstens etwa 64 Aufrufe (Getriebe: Feld „Ab Stufe\")."
    },
-   "downloads": 81,
+   "downloads": 82,
    "image": null,
    "has_topic": false,
    "category": "Gears & motion",
@@ -4580,7 +4576,7 @@
     "zip": "https://github.com/Dizory/solidcraft-gears-ru/releases/download/v0.10.11/gears-0.10.11.zip",
     "notes": "# Зубчатые передачи 0.10.11\n\nВо всех 13 формах сверху есть постоянная строка «Сообщение». Она показывает «Нет замечаний», «Внимание» или «Ошибка ввода». Наведите указатель на название строки или на её значение, чтобы увидеть полный текст. При ошибке в параметрах плагин приостанавливает предпросмотр и даёт закончить ввод. После исправления геометрия снова появляется. При нажатии «Запустить» параметры проверяются ещё раз.\n\nЧервяк теперь строится из цилиндрической заготовки. SolidCraft вырезает винтовую канавку трапецеидального профиля для каждого захода. Предпросмотр и окончательная модель используют одну геометрию. Отверстие задаётся в эскизе заготовки. Для второго червяка в том же документе плагин подбирает свободное имя.\n\nНа однозаходном правом червяке с осевым модулем 2 мм, коэффициентом диаметра 10, углом профиля 20° и длиной 37,699 мм построение с измерением тела заняло около 4–6 с. В предыдущей версии тот же замер занимал около 20 с. Предпросмотр исходной формы в SolidCraft 0.51.2 появился примерно за 4 с, ранее — за 12 с. Время зависит от компьютера и параметров.\n\nПроверены пять вариантов, включая 1, 2, 3 и 6 заходов, обе руки, все три плоскости, сквозное отверстие и короткую нарезанную часть. Во всех случаях получено одно замкнутое тело. Для 658 точек вблизи торцов, на витках, во впадинах и на оси результат проверки принадлежности телу совпал с расчётом."
    },
-   "downloads": 27,
+   "downloads": 29,
    "image": "https://raw.githubusercontent.com/Dizory/solidcraft-gears-ru/main/preview.png",
    "has_topic": false,
    "category": "Gears & motion",
@@ -5230,7 +5226,7 @@
    "name": "GM Gear Suite",
    "description": "Parametric gears, trains, planetary, rack, bevel, worm, cycloidal, knurl & Geneva.",
    "note": null,
-   "version": "0.8.2",
+   "version": "0.8.5",
    "entries": [
     "GM Cylindrical Gear...",
     "GM Parallel Gear Pair...",
@@ -5243,13 +5239,13 @@
     "GM Knurl Maker...",
     "GM Geneva Mechanism..."
    ],
-   "commands": 27,
+   "commands": 28,
    "permissions": [],
    "topics": [],
    "stars": 0,
    "issues": true,
    "license": null,
-   "updated": "2026-11-25T08:37:10Z",
+   "updated": "2026-11-30T06:40:50Z",
    "created": "2026-11-25T03:59:55Z",
    "release": null,
    "downloads": 0,
