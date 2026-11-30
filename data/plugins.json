@@ -3503,7 +3503,11 @@
    "category": "Gears & motion",
    "slug": "belt-builder",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.52.0",
+    "date": "2026-11-30",
+    "title": "Tested 2026-11-30 on Linux: SolidCraft 0.52.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BeltBuilder&plugin=BeltBuilder+%28https%3A%2F%2Fgithub.com%2FVCMystic%2FBeltBuilder%29",
    "report_author": "https://github.com/VCMystic/BeltBuilder/issues/new?title=BeltBuilder%3A+"

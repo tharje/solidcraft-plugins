@@ -8,6 +8,16 @@
    "solidcraft": "0.52.0",
    "tested": "2026-11-29"
   },
+  "belt-builder": {
+   "entries": 2,
+   "loads": true,
+   "ran": [
+    "idler"
+   ],
+   "release": "v0.4.0",
+   "solidcraft": "0.52.0",
+   "tested": "2026-11-30"
+  },
   "breakaway-supports": {
    "entries": 1,
    "loads": true,
