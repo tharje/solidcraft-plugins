@@ -615,13 +615,13 @@
    "tested": "2026-12-01"
   },
   "wood-joinery": {
-   "entries": 16,
+   "entries": 18,
    "loads": true,
    "ran": [
     "update-joints",
     "panel-refresh"
    ],
-   "release": "v0.16.0",
+   "release": "v0.17.0",
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
