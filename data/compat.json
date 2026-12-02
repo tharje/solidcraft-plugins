@@ -26,6 +26,14 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "button-generator": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "cabinet-studio": {
    "entries": 11,
    "loads": true,
@@ -34,6 +42,14 @@
    "skipped": "asks for permissions",
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
+  },
+  "christmas-snow": {
+   "entries": 0,
+   "loads": true,
+   "ran": [],
+   "release": "v1.1.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
   },
   "code-maker": {
    "entries": 1,
@@ -52,6 +68,15 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "configuration-batch-exporter": {
+   "entries": 5,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.4",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "custom-threads": {
    "entries": 4,
    "loads": true,
@@ -63,6 +88,14 @@
    "release": "v0.3.0",
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
+  },
+  "digital-rain": {
+   "entries": 0,
+   "loads": true,
+   "ran": [],
+   "release": "v1.1.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
   },
   "dutchman": {
    "entries": 0,
@@ -78,9 +111,9 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.9.3",
+   "release": "v26.12.1",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "filament-swatch": {
    "entries": 1,
@@ -238,6 +271,19 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "gridfinity-stuartforsyth": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "bin",
+    "baseplate",
+    "lid",
+    "shelf"
+   ],
+   "release": "v0.8.1",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "heatset-insert": {
    "entries": 1,
    "loads": true,
@@ -252,10 +298,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.2.1",
+   "release": "v0.2.4",
    "skipped": "asks for permissions",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "iso-sheet": {
    "entries": 1,
@@ -318,6 +364,15 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "milestone": {
+   "entries": 3,
+   "loads": true,
+   "ran": [],
+   "release": "v0.7.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "mould-maker": {
    "entries": 3,
    "loads": true,
@@ -330,9 +385,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
+   "release": "v0.2.1",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "opengrid": {
    "entries": 1,
@@ -343,6 +398,17 @@
    "release": "v0.3.1",
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
+  },
+  "oprp": {
+   "entries": 3,
+   "loads": true,
+   "ran": [
+    "find",
+    "select"
+   ],
+   "release": "v0.6.7",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
   },
   "planetary-gear": {
    "entries": 1,
@@ -364,17 +430,21 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.5.0",
+   "release": "v0.6.0",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "revmesh-convert": {
-   "entries": 1,
+   "entries": 5,
    "loads": true,
-   "ran": [],
-   "release": "v0.5.0",
+   "ran": [
+    "mesh-bodies",
+    "refresh",
+    "select"
+   ],
+   "release": "v0.6.0",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "rgb-wave": {
    "entries": 0,
@@ -512,6 +582,14 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "stacked-bridges": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "sw2sc": {
    "entries": 1,
    "loads": true,
@@ -519,6 +597,14 @@
    "release": "v0.18.0",
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
+  },
+  "teardrop-holes": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v1.1.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
   },
   "techsquid-bearings": {
    "entries": 4,
@@ -616,25 +702,40 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
-  "wood-joinery": {
-   "entries": 18,
+  "versions-panel": {
+   "entries": 10,
    "loads": true,
-   "ran": [
-    "update-joints",
-    "panel-refresh"
-   ],
-   "release": "v0.17.0",
+   "ran": [],
+   "release": "v0.5.3",
+   "skipped": "asks for permissions",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
+  },
+  "wave-lattice-perforated-tube": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "plugin-v0.1.0",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
+  "wood-joinery": {
+   "entries": 0,
+   "error": "ValueError: no plugin.json in the zip",
+   "loads": false,
+   "ran": [],
+   "release": "v0.18.1",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
   },
   "woodwork": {
    "entries": 17,
    "loads": true,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.7.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "zahnrad": {
    "entries": 1,

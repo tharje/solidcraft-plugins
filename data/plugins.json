@@ -207,7 +207,11 @@
     "label": "✓ Quality checked (v0.6.0) · 23/23",
     "title": "Version 0.6.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 23 of 23 runs passed. The newer version has not been checked yet."
    },
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -672,7 +676,11 @@
    "slug": "inventor-import",
    "icon": "icons/inventor-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1549,7 +1557,11 @@
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%2Ftree%2Fmain%2Fplugin%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1597,7 +1609,11 @@
    "slug": "revmesh-convert",
    "icon": "icons/revmesh-convert.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh-convert&plugin=revmesh-convert+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%2Ftree%2Fmain%2Fplugin%2Frevmesh-convert%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh-convert%3A+"
@@ -2626,7 +2642,11 @@
    "category": "Storage & organizing",
    "slug": "gridfinity-stuartforsyth",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Fstuartforsyth%2Fsolidcraft-gridfinity%29",
    "report_author": "https://github.com/stuartforsyth/solidcraft-gridfinity/issues/new?title=Gridfinity%3A+"
@@ -3716,7 +3736,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mistermaker/christmas-snow",
    "slug": "christmas-snow",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Christmas+Snow&plugin=Christmas+Snow+%28https%3A%2F%2Fgithub.com%2FMisterMakerNL%2Fsc-christmas-snow%29",
    "report_author": "https://github.com/MisterMakerNL/sc-christmas-snow/issues/new?title=Christmas+Snow%3A+"
@@ -3764,7 +3788,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/3forzing/configuration-batch-exporter",
    "slug": "configuration-batch-exporter",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -3806,7 +3834,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/raykholo/digital-rain",
    "slug": "digital-rain",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Digital+Rain&plugin=Digital+Rain+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsc-digital-rain%29",
    "report_author": "https://github.com/raykholo/sc-digital-rain/issues/new?title=Digital+Rain%3A+"
@@ -4237,7 +4269,11 @@
    "slug": "milestone",
    "icon": "icons/milestone.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4279,7 +4315,11 @@
    "category": "Import & export",
    "slug": "obj-cage-importer",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OBJ+Cage+Importer&plugin=OBJ+Cage+Importer+%28https%3A%2F%2Fgithub.com%2FAlpDmr%2Fobj-cage-importer%29",
    "report_author": "https://github.com/AlpDmr/obj-cage-importer/issues/new?title=OBJ+Cage+Importer%3A+"
@@ -4321,7 +4361,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mistermaker/oprp",
    "slug": "oprp",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OpensourceCad.nl+Pattern+recognition+Plugin+%28OPRP%29&plugin=OpensourceCad.nl+Pattern+recognition+Plugin+%28OPRP%29+%28https%3A%2F%2Fgithub.com%2FMisterMakerNL%2FOpenSourceCAD.nl-Pattern-Finder%29",
    "report_author": "https://github.com/MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder/issues/new?title=OpensourceCad.nl+Pattern+recognition+Plugin+%28OPRP%29%3A+"
@@ -4720,7 +4764,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/markusreichart/stacked-bridges",
    "slug": "stacked-bridges",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Stacked+Bridges&plugin=Stacked+Bridges+%28https%3A%2F%2Fgithub.com%2FMarkusReichart%2Fsolidcraft-stacked-bridges%29",
    "report_author": "https://github.com/MarkusReichart/solidcraft-stacked-bridges/issues/new?title=Stacked+Bridges%3A+"
@@ -4760,7 +4808,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/markusreichart/teardrop-holes",
    "slug": "teardrop-holes",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Teardrop+Holes&plugin=Teardrop+Holes+%28https%3A%2F%2Fgithub.com%2FMarkusReichart%2Fsolidcraft-teardrop-holes%29",
    "report_author": "https://github.com/MarkusReichart/solidcraft-teardrop-holes/issues/new?title=Teardrop+Holes%3A+"
@@ -4858,7 +4910,11 @@
    "category": "Other",
    "slug": "versions-panel",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4900,7 +4956,11 @@
    "category": "CNC, laser & tubes",
    "slug": "wave-lattice-perforated-tube",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Wave-Lattice+Perforated+Tube&plugin=Wave-Lattice+Perforated+Tube+%28https%3A%2F%2Fgithub.com%2FDthgrnds%2Fwave-wall-tool%29",
    "report_author": "https://github.com/Dthgrnds/wave-wall-tool/issues/new?title=Wave-Lattice+Perforated+Tube%3A+"
@@ -4986,7 +5046,11 @@
    "category": "Other",
    "slug": "button-generator",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86&plugin=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-button%29",
    "report_author": "https://github.com/pro-d-e-v/solidcraft-plugin-button/issues/new?title=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%3A+"
