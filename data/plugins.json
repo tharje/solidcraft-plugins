@@ -4354,7 +4354,11 @@
    "slug": "mesh-to-panels",
    "icon": "icons/mesh-to-panels.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4544,7 +4548,11 @@
    "category": "Import & export",
    "slug": "solidcraft-parasolid-export",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Parasolid+XT+Exporter&plugin=Parasolid+XT+Exporter+%28https%3A%2F%2Fgithub.com%2F41Opty41%2Fsolidcraft-parasolid%2Ftree%2Fmain%2Fsolidcraft-parasolid-export%29",
    "report_author": "https://github.com/41Opty41/solidcraft-parasolid/issues/new?title=Parasolid+XT+Exporter%3A+"
@@ -4588,7 +4596,11 @@
    "category": "Import & export",
    "slug": "solidcraft-parasolid",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Parasolid+XT+Importer&plugin=Parasolid+XT+Importer+%28https%3A%2F%2Fgithub.com%2F41Opty41%2Fsolidcraft-parasolid%2Ftree%2Fmain%2Fsolidcraft-parasolid%29",
    "report_author": "https://github.com/41Opty41/solidcraft-parasolid/issues/new?title=Parasolid+XT+Importer%3A+"
@@ -4800,7 +4812,11 @@
    "slug": "shaper-origin-svg",
    "icon": "icons/shaper-origin-svg.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Shaper+Origin+SVG&plugin=Shaper+Origin+SVG+%28https%3A%2F%2Fgithub.com%2FLamassafa%2Fsolidcraft-shaper-origin-plugin%29",
    "report_author": "https://github.com/Lamassafa/solidcraft-shaper-origin-plugin/issues/new?title=Shaper+Origin+SVG%3A+"

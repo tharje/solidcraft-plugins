@@ -364,6 +364,15 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "mesh-to-panels": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "milestone": {
    "entries": 3,
    "loads": true,
@@ -462,6 +471,14 @@
    "solidcraft": "0.53.0",
    "tested": "2026-12-01"
   },
+  "shaper-origin-svg": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.1",
+   "solidcraft": "0.53.0",
+   "tested": "2026-12-02"
+  },
   "skadis-enabler": {
    "entries": 3,
    "loads": true,
@@ -554,17 +571,17 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "solidcraft-parasolid-export": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "solidcraft-sprockets": {
    "entries": 1,
