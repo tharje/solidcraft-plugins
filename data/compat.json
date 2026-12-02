@@ -30,7 +30,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.53.0",
    "tested": "2026-12-02"
   },
@@ -102,9 +102,9 @@
    "error": "ValueError: download too large",
    "loads": false,
    "ran": [],
-   "release": "v0.4.0",
+   "release": "v0.4.1",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "easypdm": {
    "entries": 0,
@@ -195,9 +195,9 @@
     "list",
     "manual"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "gears-dizory": {
    "entries": 13,
@@ -255,9 +255,9 @@
     "layout-remove",
     "layout-restore"
    ],
-   "release": "v1.7.3",
+   "release": "v1.7.4",
    "solidcraft": "0.53.0",
-   "tested": "2026-12-01"
+   "tested": "2026-12-02"
   },
   "gridfinity-bitcldr": {
    "entries": 4,
