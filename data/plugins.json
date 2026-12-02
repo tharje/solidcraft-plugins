@@ -546,7 +546,11 @@
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -598,7 +602,11 @@
    "slug": "autodesk-import-patrickiel",
    "icon": "icons/autodesk-import-patrickiel.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2798,7 +2806,11 @@
    "slug": "opengrid",
    "icon": "icons/opengrid.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+openGrid&plugin=openGrid+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fopengrid-solidcraft%29",
    "report_author": "https://github.com/tharje/opengrid-solidcraft/issues/new?title=openGrid%3A+"
@@ -3638,7 +3650,11 @@
    "category": "CNC, laser & tubes",
    "slug": "tubecraft",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+TubeCraft&plugin=TubeCraft+%28https%3A%2F%2Fgithub.com%2FJPDoesDev%2FTubeCraft%29",
    "report_author": "https://github.com/JPDoesDev/TubeCraft/issues/new?title=TubeCraft%3A+"
@@ -4073,7 +4089,11 @@
    "slug": "first-gear-maker",
    "icon": "icons/first-gear-maker.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+First+Gear+Maker&plugin=First+Gear+Maker+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Ffirst-gear-maker%29",
    "report_author": "https://github.com/ooISHoo/solidcraft-first-gear-maker/issues/new?title=First+Gear+Maker%3A+"
@@ -4346,7 +4366,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/liquid-craft",
    "slug": "liquid-craft",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Liquid+Craft&plugin=Liquid+Craft+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-liquid-craft%29",
    "report_author": "https://github.com/dudedagger42/solidcraft-liquid-craft/issues/new?title=Liquid+Craft%3A+"
@@ -4716,7 +4740,11 @@
    "category": "Themes & looks",
    "slug": "rain",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.53.0",
+    "date": "2026-12-02",
+    "title": "Tested 2026-12-02 on Linux: SolidCraft 0.53.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Rain+on+the+Window&plugin=Rain+on+the+Window+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-rain%29",
    "report_author": "https://github.com/dudedagger42/solidcraft-rain/issues/new?title=Rain+on+the+Window%3A+"
