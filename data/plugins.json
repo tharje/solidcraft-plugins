@@ -1623,7 +1623,11 @@
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-03",
+    "title": "Tested 2026-12-03 on Linux: SolidCraft 0.54.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%2Ftree%2Fmain%2Fplugin%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1671,7 +1675,11 @@
    "slug": "revmesh-convert",
    "icon": "icons/revmesh-convert.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-03",
+    "title": "Tested 2026-12-03 on Linux: SolidCraft 0.54.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh-convert&plugin=revmesh-convert+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%2Ftree%2Fmain%2Fplugin%2Frevmesh-convert%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh-convert%3A+"
@@ -5045,7 +5053,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/luwi8011/sendcutsend",
    "slug": "sendcutsend",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-03",
+    "title": "Tested 2026-12-03 on Linux: SolidCraft 0.54.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."

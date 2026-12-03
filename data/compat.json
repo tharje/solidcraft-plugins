@@ -468,7 +468,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.8.0",
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
   },
@@ -480,7 +480,7 @@
     "refresh",
     "select"
    ],
-   "release": "v0.6.0",
+   "release": "v0.8.0",
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
   },
@@ -504,7 +504,7 @@
    "entries": 11,
    "loads": true,
    "ran": [],
-   "release": "v0.3.2",
+   "release": "v0.3.3",
    "skipped": "asks for permissions",
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
