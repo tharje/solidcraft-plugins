@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>McMaster-Carr</title>
+  <path d="M54 32L43 51L21 51L10 32L21 13L43 13Z" fill="none" stroke="currentColor" stroke-width="5.6" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="8.5" fill="none" stroke="currentColor" stroke-width="5.6"/>
+</svg>
