@@ -95,6 +95,19 @@
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
   },
+  "curve-generator": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "raindrops",
+    "ocean-waves",
+    "wind-on-sand",
+    "show-textures"
+   ],
+   "release": "v0.4.10",
+   "solidcraft": "0.54.1",
+   "tested": "2026-12-04"
+  },
   "custom-threads": {
    "entries": 4,
    "loads": true,
@@ -132,6 +145,15 @@
    "release": "v26.12.1",
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
+  },
+  "fcam": {
+   "entries": 32,
+   "loads": true,
+   "ran": [],
+   "release": "v0.49.8",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.54.1",
+   "tested": "2026-12-04"
   },
   "filament-swatch": {
    "entries": 1,
