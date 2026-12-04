@@ -320,6 +320,14 @@
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
   },
+  "igus-bearings": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.3",
+   "solidcraft": "0.54.1",
+   "tested": "2026-12-04"
+  },
   "iso-sheet": {
    "entries": 1,
    "loads": true,
@@ -416,6 +424,22 @@
    "solidcraft": "0.54.1",
    "tested": "2026-12-03"
   },
+  "nc1-exporter": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.54.1",
+   "tested": "2026-12-04"
+  },
+  "nc1-importer": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.54.1",
+   "tested": "2026-12-04"
+  },
   "obj-cage-importer": {
    "entries": 1,
    "loads": true,
@@ -504,10 +528,10 @@
    "entries": 11,
    "loads": true,
    "ran": [],
-   "release": "v0.3.3",
+   "release": "v0.3.4",
    "skipped": "asks for permissions",
    "solidcraft": "0.54.1",
-   "tested": "2026-12-03"
+   "tested": "2026-12-04"
   },
   "shaper-origin-svg": {
    "entries": 1,

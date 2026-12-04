@@ -4387,7 +4387,11 @@
    "slug": "igus-bearings",
    "icon": "icons/igus-bearings.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-04",
+    "title": "Tested 2026-12-04 on Linux: SolidCraft 0.54.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+igus+Plain+Bearings&plugin=igus+Plain+Bearings+%28https%3A%2F%2Fgithub.com%2F80think%2Fsolidcraft-igus-bearings%29",
    "report_author": "https://github.com/80think/solidcraft-igus-bearings/issues/new?title=igus+Plain+Bearings%3A+"
@@ -4762,7 +4766,11 @@
    "category": "Import & export",
    "slug": "nc1-exporter",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-04",
+    "title": "Tested 2026-12-04 on Linux: SolidCraft 0.54.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+NC1+%28DSTV%29+Exporter&plugin=NC1+%28DSTV%29+Exporter+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fnc1-export-plugin%29",
    "report_author": "https://github.com/DraftCraft-DEV/nc1-export-plugin/issues/new?title=NC1+%28DSTV%29+Exporter%3A+"
@@ -4801,7 +4809,11 @@
    "category": "Import & export",
    "slug": "nc1-importer",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-04",
+    "title": "Tested 2026-12-04 on Linux: SolidCraft 0.54.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+NC1+%28DSTV%29+Importer&plugin=NC1+%28DSTV%29+Importer+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fnc1-import-plugin%29",
    "report_author": "https://github.com/DraftCraft-DEV/nc1-import-plugin/issues/new?title=NC1+%28DSTV%29+Importer%3A+"
@@ -5215,7 +5227,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/luwi8011/sendcutsend",
    "slug": "sendcutsend",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.54.1",
+    "date": "2026-12-04",
+    "title": "Tested 2026-12-04 on Linux: SolidCraft 0.54.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
