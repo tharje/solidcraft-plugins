@@ -552,7 +552,11 @@
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.55.0",
+    "date": "2026-12-05",
+    "title": "Tested 2026-12-05 on Linux: SolidCraft 0.55.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -609,7 +613,11 @@
    "slug": "autodesk-import-patrickiel",
    "icon": "icons/autodesk-import-patrickiel.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.55.0",
+    "date": "2026-12-05",
+    "title": "Tested 2026-12-05 on Linux: SolidCraft 0.55.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1718,7 +1726,11 @@
     "label": "✓ Quality checked (v0.15.0) · 39/39",
     "title": "Version 0.15.0 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 39 of 39 runs passed. The newer version has not been checked yet."
    },
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.55.0",
+    "date": "2026-12-05",
+    "title": "Tested 2026-12-05 on Linux: SolidCraft 0.55.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -5135,7 +5147,11 @@
    "category": "Import & export",
    "slug": "obj-cage-importer",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.55.0",
+    "date": "2026-12-05",
+    "title": "Tested 2026-12-05 on Linux: SolidCraft 0.55.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OBJ+Cage+Importer&plugin=OBJ+Cage+Importer+%28https%3A%2F%2Fgithub.com%2FAlpDmr%2Fobj-cage-importer%29",
    "report_author": "https://github.com/AlpDmr/obj-cage-importer/issues/new?title=OBJ+Cage+Importer%3A+"

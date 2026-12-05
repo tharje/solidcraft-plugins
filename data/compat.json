@@ -12,19 +12,19 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.55.0",
-   "tested": "2026-12-04"
+   "tested": "2026-12-05"
   },
   "autodesk-import-patrickiel": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.55.0",
-   "tested": "2026-12-04"
+   "tested": "2026-12-05"
   },
   "belt-builder": {
    "entries": 2,
@@ -280,9 +280,9 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.17.0",
+   "release": "v0.17.1",
    "solidcraft": "0.55.0",
-   "tested": "2026-12-04"
+   "tested": "2026-12-05"
   },
   "gridfinity": {
    "entries": 17,
@@ -475,9 +475,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.2.1",
+   "release": "v0.3.0",
    "solidcraft": "0.55.0",
-   "tested": "2026-12-04"
+   "tested": "2026-12-05"
   },
   "opengrid": {
    "entries": 4,
