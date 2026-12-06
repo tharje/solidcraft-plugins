@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Notes Manager</title>
+  <path d="M21 40L11 53" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25 7L54 7Q58 7 58 11L58 36Q58 40 54 40L25 40Q21 40 21 36L21 11Q21 7 25 7Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M28 16L51 16M28 24L51 24M28 32L42 32" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="10" cy="54" r="5.8" fill="#ffffff"/>
+  <circle cx="10" cy="54" r="3.4" fill="#236ead"/>
+</svg>
