@@ -65,10 +65,10 @@
    "entries": 30,
    "loads": true,
    "ran": [],
-   "release": "v0.2.4",
+   "release": "v0.2.6",
    "skipped": "asks for permissions",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "casewright": {
    "entries": 6,
@@ -326,18 +326,19 @@
    "tested": "2026-12-06"
   },
   "gen-design-engine": {
-   "entries": 7,
+   "entries": 8,
    "loads": true,
    "ran": [
+    "quick-design",
     "material-report",
     "materials",
     "optimise-plate",
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.17.1",
+   "release": "v0.18.0",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "gridfinity": {
    "entries": 17,
@@ -790,6 +791,14 @@
    "release": "v1.3.1",
    "solidcraft": "0.57.0",
    "tested": "2026-12-06"
+  },
+  "spline": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.0",
+   "solidcraft": "0.57.0",
+   "tested": "2026-12-07"
   },
   "stacked-bridges": {
    "entries": 1,
