@@ -792,7 +792,11 @@
    "category": "Gears & motion",
    "slug": "gears",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.57.0",
+    "date": "2026-12-07",
+    "title": "Tested 2026-12-07 on Linux: SolidCraft 0.57.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gears&plugin=Gears+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftGearsPlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftGearsPlugin/issues/new?title=Gears%3A+"
@@ -2726,7 +2730,11 @@
    "slug": "propellers",
    "icon": "icons/propellers.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.57.0",
+    "date": "2026-12-07",
+    "title": "Tested 2026-12-07 on Linux: SolidCraft 0.57.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Propellers&plugin=Propellers+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftPropellerPlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftPropellerPlugin/issues/new?title=Propellers%3A+"
@@ -4176,7 +4184,11 @@
    "category": "Other",
    "slug": "button-generator",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.57.0",
+    "date": "2026-12-07",
+    "title": "Tested 2026-12-07 on Linux: SolidCraft 0.57.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86&plugin=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-button%29",
    "report_author": "https://github.com/pro-d-e-v/solidcraft-plugin-button/issues/new?title=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%3A+"
@@ -4635,7 +4647,11 @@
    "slug": "curve-generator",
    "icon": "icons/curve-generator.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.57.0",
+    "date": "2026-12-07",
+    "title": "Tested 2026-12-07 on Linux: SolidCraft 0.57.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Curve+Generator&plugin=Curve+Generator+%28https%3A%2F%2Fgithub.com%2Ftrentster%2Fcurve-generator%29",
    "report_author": "https://github.com/trentster/curve-generator/issues/new?title=Curve+Generator%3A+"

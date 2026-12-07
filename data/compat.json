@@ -48,9 +48,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.1",
+   "release": "v0.1.2",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "cabinet-studio": {
    "entries": 11,
@@ -117,17 +117,22 @@
    "tested": "2026-12-06"
   },
   "curve-generator": {
-   "entries": 5,
+   "entries": 9,
    "loads": true,
    "ran": [
     "raindrops",
     "ocean-waves",
     "wind-on-sand",
+    "wood-grain",
+    "hammered",
+    "hills-and-valleys",
+    "voronoi-cells",
+    "edit",
     "show-textures"
    ],
-   "release": "v0.4.10",
+   "release": "v0.8.13",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "custom-threads": {
    "entries": 4,
@@ -287,9 +292,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.13.0",
+   "release": "v0.14.0",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "gears-dizory": {
    "entries": 13,
@@ -588,9 +593,9 @@
    "ran": [
     "propeller"
    ],
-   "release": "v0.3.0",
+   "release": "v0.5.0",
    "solidcraft": "0.57.0",
-   "tested": "2026-12-06"
+   "tested": "2026-12-07"
   },
   "rain": {
    "entries": 0,
