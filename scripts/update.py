@@ -323,6 +323,16 @@ def english(m, r):
     return english_name, r["description"], note
 
 
+def named_zip(zips, plugin_id, tag):
+    """The release zip named for the plugin itself: <id>.zip or <id>-plugin.zip, with or without the
+    release's version. A project that also ships other zips (an app, a source archive) lists them
+    beside it, and the first zip is not always the plugin."""
+    version = (tag or "").lstrip("vV")
+    names = {f"{plugin_id}{plugin}{suffix}.zip".lower()
+             for plugin in ("", "-plugin") for suffix in ("", f"-{version}", f"-v{version}")}
+    return next((a for a in zips if a["name"].lower() in names), None)
+
+
 def plugins(repo):
     """The repository's plugins, as cards. A collection of several gets a card per plugin, each with
     its own folder, zip (the release asset named after its id) and picture."""
@@ -357,7 +367,8 @@ def plugins(repo):
         if os.path.basename(folder) in ("plugin", "package"):  # EasyPDM.SolidCraft/plugin: its README is one up
             folder = os.path.dirname(folder)
         mine = lambda a: a["name"].lower().startswith(m["id"].lower())
-        zip_ = next((a for a in zips if mine(a)), None) if several else (zips[0] if zips else None)
+        zip_ = (named_zip(zips, m["id"], rel and rel.get("tag_name"))
+                or (next((a for a in zips if mine(a)), None) if several else (zips[0] if zips else None)))
         # A plugin in a folder of a bigger project (EasyPDM): the repository's topics and downloads
         # are the project's, not the plugin's.
         part = (not several and folder and not zip_ and not any("solidcraft" in t for t in r.get("topics", [])))
