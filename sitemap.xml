@@ -70,7 +70,7 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/casewright/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/christmas-snow/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/configuration-batch-exporter/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/curve-generator/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/curve-generator/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/digital-rain/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/doom/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/embedded-hex-nut/</loc><lastmod>2026-12-06</lastmod></url>
@@ -118,7 +118,6 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/part-numbers/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/pannello-vincoli/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/stl-rebuild/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/stl-to-step-import/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/acis-exporter/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/acis-importer/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/airfoil-sketch/</loc><lastmod>2026-12-08</lastmod></url>
@@ -127,6 +126,7 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/box-importer/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/dogbones/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/drawer-organizer/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/drawing-importer/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/dutchman-bluechetti/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/edit-probe/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/custom-gears/</loc><lastmod>2026-11-20</lastmod></url>
