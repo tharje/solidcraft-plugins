@@ -4900,7 +4900,11 @@
    "slug": "curve-generator",
    "icon": "icons/curve-generator.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.59.0",
+    "date": "2026-12-09",
+    "title": "Tested 2026-12-09 on Linux: SolidCraft 0.59.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Curve+Generator&plugin=Curve+Generator+%28https%3A%2F%2Fgithub.com%2Ftrentster%2Fcurve-generator%29",
    "report_author": "https://github.com/trentster/curve-generator/issues/new?title=Curve+Generator%3A+"
