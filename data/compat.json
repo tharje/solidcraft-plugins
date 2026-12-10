@@ -5,24 +5,24 @@
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "arcweave": {
    "entries": 3,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "arcweave-export": {
    "entries": 4,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "autodesk-import": {
    "entries": 2,
@@ -30,8 +30,8 @@
    "ran": [],
    "release": "v0.3.2",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "autodesk-import-patrickiel": {
    "entries": 2,
@@ -39,8 +39,8 @@
    "ran": [],
    "release": "v0.3.2",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "belt-builder": {
    "entries": 2,
@@ -49,24 +49,24 @@
     "idler"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "breakaway-supports": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "button-generator": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "cabinet-studio": {
    "entries": 11,
@@ -74,17 +74,17 @@
    "ran": [],
    "release": "v0.12.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "carvepath": {
-   "entries": 30,
+   "entries": 31,
    "loads": true,
    "ran": [],
-   "release": "v0.2.7",
+   "release": "v0.3.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "casewright": {
    "entries": 6,
@@ -95,24 +95,24 @@
     "manual"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "christmas-snow": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "code-maker": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.7.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "codemode": {
    "entries": 3,
@@ -120,8 +120,8 @@
    "ran": [],
    "release": "v0.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "configuration-batch-exporter": {
    "entries": 5,
@@ -129,8 +129,8 @@
    "ran": [],
    "release": "v0.2.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "curve-generator": {
    "entries": 9,
@@ -147,8 +147,8 @@
     "show-textures"
    ],
    "release": "v1.0.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "custom-threads": {
    "entries": 4,
@@ -158,33 +158,43 @@
     "custom-thread"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "digital-rain": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "doom": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
+  },
+  "drawer-bin-planner": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "drawer-bins"
+   ],
+   "release": "v1.1.0",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "dutchman": {
-   "entries": 0,
-   "error": "ValueError: download too large",
-   "loads": false,
+   "entries": 1,
+   "loads": true,
    "ran": [],
    "release": "v0.5.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "skipped": "asks for permissions",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "easypdm": {
    "entries": 0,
@@ -192,16 +202,16 @@
    "loads": false,
    "ran": [],
    "release": "v26.12.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "embedded-hex-nut": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "fcam": {
    "entries": 32,
@@ -209,8 +219,22 @@
    "ran": [],
    "release": "v0.50.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
+  },
+  "fdm-toolkit": {
+   "entries": 7,
+   "loads": true,
+   "ran": [
+    "reset-sizes",
+    "preflight",
+    "preflight-refresh",
+    "preflight-changed",
+    "printer-profile"
+   ],
+   "release": "v0.4.0",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "filament-swatch": {
    "entries": 1,
@@ -219,8 +243,8 @@
     "swatch"
    ],
    "release": "v0.3.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "first-gear-maker": {
    "entries": 10,
@@ -237,8 +261,8 @@
     "center-distance"
    ],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "foil-forge": {
    "entries": 4,
@@ -250,24 +274,24 @@
     "analyze"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "fusion-import": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "galaxy": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v3.0.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gear-generator": {
    "entries": 1,
@@ -276,8 +300,8 @@
     "gear"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gear-kit": {
    "entries": 5,
@@ -289,8 +313,8 @@
     "timing-pulleys"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gearlab-configurator": {
    "entries": 26,
@@ -314,16 +338,16 @@
     "rack-pinion"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gears": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.15.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gears-dizory": {
    "entries": 13,
@@ -344,8 +368,8 @@
     "cycloidal-drive"
    ],
    "release": "v0.10.11",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gears-starkhammar": {
    "entries": 5,
@@ -356,8 +380,8 @@
     "manual"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gen-design-engine": {
    "entries": 8,
@@ -370,9 +394,9 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.18.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "release": "v0.18.1",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gridfinity": {
    "entries": 17,
@@ -395,8 +419,8 @@
     "layout-restore"
    ],
    "release": "v1.7.4",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gridfinity-bitcldr": {
    "entries": 12,
@@ -415,8 +439,8 @@
     "cells-restore"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "gridfinity-stuartforsyth": {
    "entries": 4,
@@ -428,8 +452,8 @@
     "shelf"
    ],
    "release": "v0.8.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "heatset-insert": {
    "entries": 1,
@@ -438,16 +462,16 @@
     "insert"
    ],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "igus-bearings": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.3",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "iso-sheet": {
    "entries": 1,
@@ -455,8 +479,8 @@
    "ran": [],
    "release": "v1.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "jis-hex-bolt": {
    "entries": 1,
@@ -465,24 +489,24 @@
     "make"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "linear-rails": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "liquid-craft": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v3.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "makeorbit": {
    "entries": 1,
@@ -490,8 +514,8 @@
    "ran": [],
    "release": "v0.2.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "makeorbit-cnc-studio": {
    "entries": 1,
@@ -499,8 +523,8 @@
    "ran": [],
    "release": "v0.2.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "mcmaster": {
    "entries": 1,
@@ -508,16 +532,16 @@
    "ran": [],
    "release": "v0.3.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "mesh-solidify": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "mesh-to-panels": {
    "entries": 1,
@@ -525,8 +549,8 @@
    "ran": [],
    "release": "v1.0.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "milestone": {
    "entries": 3,
@@ -534,32 +558,32 @@
    "ran": [],
    "release": "v0.7.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "mould-maker": {
    "entries": 3,
    "loads": true,
    "ran": [],
    "release": "v0.5.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "nc1-exporter": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "nc1-importer": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "notes-panel": {
    "entries": 9,
@@ -573,16 +597,16 @@
     "add"
    ],
    "release": "v0.2.6",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "obj-cage-importer": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "opengrid": {
    "entries": 4,
@@ -594,8 +618,8 @@
     "snap"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "oprp": {
    "entries": 3,
@@ -605,16 +629,16 @@
     "select"
    ],
    "release": "v0.6.7",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "planetary-gear": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "planetary-gear-0.1.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "propellers": {
    "entries": 1,
@@ -623,52 +647,40 @@
     "propeller"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "rain": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v4.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "revmesh": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.9.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
-  },
-  "revmesh-convert": {
-   "entries": 5,
-   "loads": true,
-   "ran": [
-    "mesh-bodies",
-    "refresh",
-    "select"
-   ],
-   "release": "v0.9.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "release": "v0.10.0",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "rgb-wave": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v2.0.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "self-forming-threads": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.8.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "sendcutsend": {
    "entries": 11,
@@ -676,16 +688,16 @@
    "ran": [],
    "release": "v0.3.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "shaper-origin-svg": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "skadis-enabler": {
    "entries": 3,
@@ -696,8 +708,8 @@
     "skadis-slots"
    ],
    "release": "v1.5.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-3d-printing-holes": {
    "entries": 2,
@@ -707,8 +719,8 @@
     "sacrificial-bridges"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-airfoil": {
    "entries": 1,
@@ -717,8 +729,8 @@
     "design"
    ],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-aprilcube": {
    "entries": 3,
@@ -728,16 +740,16 @@
     "preview-target"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-bumpmesh": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.6.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-gears": {
    "entries": 1,
@@ -746,8 +758,8 @@
     "make-gear"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-gridfinity": {
    "entries": 2,
@@ -757,8 +769,8 @@
     "make-baseplate"
    ],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-honeycomb": {
    "entries": 0,
@@ -766,16 +778,16 @@
    "loads": false,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-ipt-native": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-kicad": {
    "entries": 0,
@@ -783,89 +795,89 @@
    "loads": false,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-laserjoints": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "Plugin",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-parasolid": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.3.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-parasolid-export": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.3.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidcraft-sprockets": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "solidinserts": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v1.3.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "spline": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "stacked-bridges": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v1.0.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "studio-showcase": {
-   "entries": 0,
-   "error": "error: plugin: No such file or directory (os error 2)",
-   "loads": false,
+   "entries": 1,
+   "loads": true,
    "ran": [],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "skipped": "asks for permissions",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "sw2sc": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.18.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "teardrop-holes": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-bearings": {
    "entries": 4,
@@ -875,8 +887,8 @@
     "make-csk"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-extrusions": {
    "entries": 2,
@@ -886,8 +898,8 @@
     "make-t-nut"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-inserts": {
    "entries": 1,
@@ -896,16 +908,16 @@
     "make-insert"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-nuts": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-screws": {
    "entries": 1,
@@ -914,8 +926,8 @@
     "make-screw"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "techsquid-v-wheels": {
    "entries": 1,
@@ -924,25 +936,34 @@
     "make-v-wheel"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "thread-generator": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v1.8.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
+  },
+  "threemf-color": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.1",
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "timber": {
-   "entries": 0,
-   "error": "error: plugin: No such file or directory (os error 2)",
-   "loads": false,
-   "ran": [],
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "timber"
+   ],
    "release": "0.1.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "topopt": {
    "entries": 11,
@@ -950,16 +971,16 @@
    "ran": [],
    "release": "v0.12.2",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "tubecraft": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.4.1",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "versions-panel": {
    "entries": 10,
@@ -967,16 +988,16 @@
    "ran": [],
    "release": "v0.5.3",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "wave-lattice-perforated-tube": {
    "entries": 3,
    "loads": true,
    "ran": [],
    "release": "plugin-v0.3.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "wood-joinery": {
    "entries": 0,
@@ -984,17 +1005,17 @@
    "loads": false,
    "ran": [],
    "release": "v0.18.2",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "woodwork": {
-   "entries": 17,
+   "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.7.0",
+   "release": "v0.8.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   },
   "zahnrad": {
    "entries": 1,
@@ -1003,9 +1024,9 @@
     "gear"
    ],
    "release": "v1.4.0",
-   "solidcraft": "0.59.0",
-   "tested": "2026-12-09"
+   "solidcraft": "0.60.0",
+   "tested": "2026-12-10"
   }
  },
- "solidcraft": "0.59.0"
+ "solidcraft": "0.60.0"
 }
