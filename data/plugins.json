@@ -557,7 +557,11 @@
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.60.2",
+    "date": "2026-12-11",
+    "title": "Tested 2026-12-11 on Linux: SolidCraft 0.60.2 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -615,7 +619,11 @@
    "slug": "autodesk-import-patrickiel",
    "icon": "icons/autodesk-import-patrickiel.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.60.2",
+    "date": "2026-12-11",
+    "title": "Tested 2026-12-11 on Linux: SolidCraft 0.60.2 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1700,7 +1708,11 @@
    "slug": "carvepath",
    "icon": "icons/carvepath.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.60.2",
+    "date": "2026-12-11",
+    "title": "Tested 2026-12-11 on Linux: SolidCraft 0.60.2 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -5394,7 +5406,11 @@
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.60.2",
+    "date": "2026-12-11",
+    "title": "Tested 2026-12-11 on Linux: SolidCraft 0.60.2 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"

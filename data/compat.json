@@ -31,19 +31,19 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.3",
+   "release": "v0.3.4",
    "skipped": "asks for permissions",
    "solidcraft": "0.60.2",
-   "tested": "2026-12-10"
+   "tested": "2026-12-11"
   },
   "autodesk-import-patrickiel": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.3",
+   "release": "v0.3.4",
    "skipped": "asks for permissions",
    "solidcraft": "0.60.2",
-   "tested": "2026-12-10"
+   "tested": "2026-12-11"
   },
   "belt-builder": {
    "entries": 2,
@@ -84,10 +84,10 @@
    "entries": 31,
    "loads": true,
    "ran": [],
-   "release": "v0.4.0",
+   "release": "v0.4.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.60.2",
-   "tested": "2026-12-10"
+   "tested": "2026-12-11"
   },
   "casewright": {
    "entries": 6,
@@ -100,6 +100,15 @@
    "release": "v0.1.1",
    "solidcraft": "0.60.2",
    "tested": "2026-12-10"
+  },
+  "cat-chases-mouse": {
+   "entries": 0,
+   "error": "error: plugin: needs shaders 0.3; update SolidCraft or the plugin",
+   "loads": false,
+   "ran": [],
+   "release": "v0.4.0",
+   "solidcraft": "0.60.2",
+   "tested": "2026-12-11"
   },
   "christmas-snow": {
    "entries": 0,
@@ -471,9 +480,9 @@
    "ran": [
     "part"
    ],
-   "release": "v0.4.2",
+   "release": "v0.4.6",
    "solidcraft": "0.60.2",
-   "tested": "2026-12-10"
+   "tested": "2026-12-11"
   },
   "heatset-insert": {
    "entries": 1,
