@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolidCraft Trivariate: SolidCraft plugin by jeffwitz</title>
-<meta name="description" content="Constructs solids in the trivariate kernel and displays their boundary in SolidCraft. A free plugin for SolidCraft CAD: download the zip and install it…">
+<meta name="description" content="Construction volumique native et simulation élastique des corps NURBS. A free plugin for SolidCraft CAD: download the zip and install it from Plugins ›…">
 <link rel="canonical" href="https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SolidCraft Plugins">
 <meta property="og:title" content="SolidCraft Trivariate: SolidCraft plugin by jeffwitz">
-<meta property="og:description" content="Constructs solids in the trivariate kernel and displays their boundary in SolidCraft. A free plugin for SolidCraft CAD: download the zip and install it…">
+<meta property="og:description" content="Construction volumique native et simulation élastique des corps NURBS. A free plugin for SolidCraft CAD: download the zip and install it from Plugins ›…">
 <meta property="og:url" content="https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/">
 <meta property="og:image" content="https://tharje.github.io/solidcraft-plugins/social.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SolidCraft Trivariate", "description": "Constructs solids in the trivariate kernel and displays their boundary in SolidCraft.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "jeffwitz", "url": "https://github.com/jeffwitz"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/jeffwitz/SolidCraftTrivariate/tree/main/plugins/solidcraft-trivariate", "softwareVersion": "0.5.0", "dateModified": "2026-12-10T20:26:37Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SolidCraft Trivariate", "description": "Construction volumique native et simulation élastique des corps NURBS.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "jeffwitz", "url": "https://github.com/jeffwitz"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/jeffwitz/SolidCraftTrivariate/tree/main/plugins/solidcraft-trivariate", "softwareVersion": "0.6.0", "dateModified": "2026-12-11T01:12:08Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "SolidCraft Trivariate", "item": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/"}]}</script>
 </head>
 <body>
@@ -37,9 +37,9 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › SolidCraft Trivariate</p>
-  <h1><img class="icon" src="../../icons/solidcraft-trivariate.svg" alt="">SolidCraft Trivariate <span class="ver">v0.5.0</span></h1>
+  <h1><img class="icon" src="../../icons/solidcraft-trivariate.svg" alt="">SolidCraft Trivariate <span class="ver">v0.6.0</span></h1>
   
-  <p class="lead">Constructs solids in the trivariate kernel and displays their boundary in SolidCraft.</p>
+  <p class="lead">Construction volumique native et simulation élastique des corps NURBS.</p>
   <p class="note">Part of the bigger SolidCraftTrivariate project: see its README for what else it needs.</p>
   <div class="actions">
     <a class="btn primary disabled">No release yet</a>
@@ -49,7 +49,7 @@
   <div class="cols">
     <section>
       <h2>What it adds to SolidCraft</h2>
-      <ul><li>extrude-active-sketch</li><li>extrude-active-timeline</li><li>build-recipe</li><li>insert-result</li><li>snapshot-timeline</li><li>show-sketch-stage</li><li>hide-sketch-stage</li><li>drill</li><li>boolean</li><li>chamfer</li><li>fillet</li><li>extrude</li><li>fieldcraft-iga-solve-display</li><li>fieldcraft-iga-status</li></ul>
+      <ul><li>extrude-active-sketch</li><li>extrude-active-timeline</li><li>build-recipe</li><li>insert-result</li><li>snapshot-timeline</li><li>show-sketch-stage</li><li>hide-sketch-stage</li><li>drill</li><li>boolean</li><li>chamfer</li><li>fillet</li><li>extrude</li><li>fieldcraft-iga-solve-display</li><li>fieldcraft-iga-status</li><li>simulation-material</li><li>simulation-support</li><li>simulation-load</li><li>simulation-solve</li><li>simulation-status</li><li>simulation-open</li><li>simulation-clear</li></ul>
       <h2>Install SolidCraft Trivariate</h2>
       <ol>
         <li>Build or download the plugin as described in its README on GitHub.</li>
@@ -61,7 +61,7 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+SolidCraft+Trivariate&amp;plugin=SolidCraft+Trivariate+%28https%3A%2F%2Fgithub.com%2Fjeffwitz%2FSolidCraftTrivariate%2Ftree%2Fmain%2Fplugins%2Fsolidcraft-trivariate%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/jeffwitz">jeffwitz</a></dd><dt>Category</dt><dd><a href="../../?category=Modeling%20tools">Modeling tools</a></dd><dt>Version</dt><dd>0.5.0</dd><dt>GitHub</dt><dd>★ 0 stars · ⬇ 0 downloads</dd><dt>Asks for</dt><dd title="SolidCraft asks you to allow this when you install the plugin.">files, extra SolidCraft commands</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/jeffwitz">jeffwitz</a></dd><dt>Category</dt><dd><a href="../../?category=Analysis%20%26%20simulation">Analysis &amp; simulation</a></dd><dt>Version</dt><dd>0.6.0</dd><dt>GitHub</dt><dd>★ 0 stars · ⬇ 0 downloads</dd><dt>Asks for</dt><dd title="SolidCraft asks you to allow this when you install the plugin.">files, extra SolidCraft commands</dd></dl>
       
     </aside>
   </div>
@@ -69,7 +69,7 @@
   
   <section class="more">
     <h2>Similar SolidCraft plugins</h2>
-    <ul><li><a href="../codemode/">Code Mode</a> <span>Build and edit models with short JavaScript scripts in SolidCraft&#x27;s own words (box,…</span></li><li><a href="../edge-path-sweep/">Edge Path &amp; Sweep</a> <span>Create an open or closed 3D sketch path from selected edges and optionally sweep a…</span></li><li><a href="../dutchman/">Dutchman</a> <span>Open Fusion, Inventor, SolidWorks, Solid Edge and FreeCAD files, and designs exported…</span></li><li><a href="../woodwork/">Woodwork</a> <span>Cabinets and furniture in sheet goods: carcass generator and cut list.</span></li><li><a href="../gridfinity/">Gridfinity</a> <span>Gridfinity bins (hollow, eco or solid), baseplates, and drawer baseplates split to fit…</span></li><li><a href="../solidcraft-gears/">Gears</a> <span>Involute spur gear generator: module, teeth, pressure angle, face width, bore and…</span></li></ul>
+    <ul><li><a href="../topopt/">TopOpt</a> <span>Topology optimization: pick a design body, supports and loads; get a lightweight, stiff…</span></li><li><a href="../gen-design-engine/">Generative Design Engine</a> <span>Quick bracket from weight + material, material library (sourced cards), material report,…</span></li><li><a href="../dutchman/">Dutchman</a> <span>Open Fusion, Inventor, SolidWorks, Solid Edge and FreeCAD files, and designs exported…</span></li><li><a href="../woodwork/">Woodwork</a> <span>Cabinets and furniture in sheet goods: carcass generator and cut list.</span></li><li><a href="../gridfinity/">Gridfinity</a> <span>Gridfinity bins (hollow, eco or solid), baseplates, and drawer baseplates split to fit…</span></li><li><a href="../solidcraft-gears/">Gears</a> <span>Involute spur gear generator: module, teeth, pressure angle, face width, bore and…</span></li></ul>
     <p><a href="../../">All SolidCraft plugins ›</a></p>
   </section>
 </main>
