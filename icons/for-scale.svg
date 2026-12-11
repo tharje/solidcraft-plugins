@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>For scale</title>
+  <path d="M 6.00 43.00 A 30 30 0 0 0 47.00 9.00 A 90 90 0 0 1 6.00 43.00 Z" fill="#e5d99b"/>
+  <path d="M 6.00 43.00 A 30 30 0 0 0 47.00 9.00 A 36 36 0 0 1 6.00 43.00 Z" fill="#a28200"/>
+  <path d="M 6.00 43.00 A 30 30 0 0 0 47.00 9.00 A 90 90 0 0 1 6.00 43.00 Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 47.00 9.00 L 50.50 4.00" fill="none" stroke="#a45000" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="6" cy="43" r="2.2" fill="#34465b"/>
+</svg>
