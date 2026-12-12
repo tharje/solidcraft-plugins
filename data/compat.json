@@ -505,7 +505,7 @@
    "ran": [
     "part"
    ],
-   "release": "v0.5.0",
+   "release": "v0.6.2",
    "solidcraft": "0.62.0",
    "tested": "2026-12-12"
   },
@@ -561,10 +561,10 @@
    "tested": "2026-12-12"
   },
   "ks-asme-piping": {
-   "entries": 6,
+   "entries": 7,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.5.2",
    "skipped": "asks for permissions",
    "solidcraft": "0.62.0",
    "tested": "2026-12-12"
@@ -685,7 +685,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.3.1",
+   "release": "v0.3.2",
    "solidcraft": "0.62.0",
    "tested": "2026-12-12"
   },
@@ -968,7 +968,7 @@
    "entries": 3,
    "loads": true,
    "ran": [],
-   "release": "v0.4.0",
+   "release": "v0.5.0",
    "solidcraft": "0.62.0",
    "tested": "2026-12-12"
   },
@@ -1042,7 +1042,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.18.0",
+   "release": "v0.19.0",
    "solidcraft": "0.62.0",
    "tested": "2026-12-12"
   },

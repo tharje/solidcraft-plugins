@@ -2374,7 +2374,11 @@
    "category": "Import & export",
    "slug": "sw2sc",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.62.0",
+    "date": "2026-12-12",
+    "title": "Tested 2026-12-12 on Linux: SolidCraft 0.62.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidWorks+Parts+%28sw2sc%29&plugin=SolidWorks+Parts+%28sw2sc%29+%28https%3A%2F%2Fgithub.com%2Fbobthecooldad%2Fsw2sc%29",
    "report_author": "https://github.com/bobthecooldad/sw2sc/issues/new?title=SolidWorks+Parts+%28sw2sc%29%3A+"
@@ -5596,7 +5600,11 @@
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.62.0",
+    "date": "2026-12-12",
+    "title": "Tested 2026-12-12 on Linux: SolidCraft 0.62.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -5791,7 +5799,11 @@
    "slug": "ks-asme-piping",
    "icon": "icons/ks-asme-piping.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.62.0",
+    "date": "2026-12-12",
+    "title": "Tested 2026-12-12 on Linux: SolidCraft 0.62.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -6370,7 +6382,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/kjkroeker/model-importer",
    "slug": "model-importer",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.62.0",
+    "date": "2026-12-12",
+    "title": "Tested 2026-12-12 on Linux: SolidCraft 0.62.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Model+Importer&plugin=Model+Importer+%28https%3A%2F%2Fgithub.com%2Ff3d-soft%2Fmodel-importer%29",
    "report_author": "https://github.com/f3d-soft/model-importer/issues/new?title=Model+Importer%3A+"
@@ -6411,7 +6427,11 @@
    "category": "Hardware & fasteners",
    "slug": "solidcraft-mold",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.62.0",
+    "date": "2026-12-12",
+    "title": "Tested 2026-12-12 on Linux: SolidCraft 0.62.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mold+Maker&plugin=Mold+Maker+%28https%3A%2F%2Fgithub.com%2FCyber-Tec-3D%2Fsolidcraft-mold%29",
    "report_author": "https://github.com/Cyber-Tec-3D/solidcraft-mold/issues/new?title=Mold+Maker%3A+"
