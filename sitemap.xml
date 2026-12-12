@@ -19,13 +19,13 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/gridfinity-bitcldr/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/carvepath/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/topopt/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/revmesh/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/custom-threads/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/gen-design-engine/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/revmesh/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/wood-joinery/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/wave-lattice-perforated-tube/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/gridfinity-stuartforsyth/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/sw2sc/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/sw2sc/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-bumpmesh/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-honeycomb/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/mould-maker/</loc><lastmod>2026-11-20</lastmod></url>
@@ -84,7 +84,7 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/gearlab-configurator/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/geometry-selector/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-gridfinity/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/hackbricks/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/hackbricks/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/inlay-fit/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-ipt-native/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/jis-hex-bolt/</loc><lastmod>2026-11-23</lastmod></url>
@@ -99,7 +99,7 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/mcmaster/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/mesh-to-panels/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/milestone/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/model-importer/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/model-importer/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-mold/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/nc1-exporter/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/nc1-importer/</loc><lastmod>2026-12-04</lastmod></url>
@@ -165,7 +165,9 @@
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/plate-maker/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/sheet-metal-tools/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/sketch-print/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/skadis-hooks/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/snap-fit-pins/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-trivariate/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-dstv/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://tharje.github.io/solidcraft-plugins/plugins/subd-cage/</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>
