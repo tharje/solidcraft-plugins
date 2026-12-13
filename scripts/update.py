@@ -333,6 +333,22 @@ def named_zip(zips, plugin_id, tag):
     return next((a for a in zips if a["name"].lower() in names), None)
 
 
+def zip_assets(rel):
+    return [a for a in (rel or {}).get("assets", []) if a["name"].lower().endswith(".zip")]
+
+
+def plugin_release(releases, plugin_id):
+    """The newest published release that holds this plugin's own zip. In a repository with several
+    plugins, each can be released on its own, so the latest release is only one plugin's."""
+    for x in sorted(releases, key=lambda x: x.get("published_at") or "", reverse=True):
+        if x.get("draft") or x.get("prerelease"):
+            continue
+        zips = zip_assets(x)
+        if named_zip(zips, plugin_id, x.get("tag_name")) or any(a["name"].lower().startswith(plugin_id.lower()) for a in zips):
+            return x
+    return None
+
+
 def plugins(repo):
     """The repository's plugins, as cards. A collection of several gets a card per plugin, each with
     its own folder, zip (the release asset named after its id) and picture."""
@@ -345,21 +361,24 @@ def plugins(repo):
         print(f"  {repo}: no SolidCraft plugin manifest, skipped", file=sys.stderr)
         return []
     rel = get(f"/repos/{r['full_name']}/releases/latest")
-    zips = [a for a in (rel or {}).get("assets", []) if a["name"].lower().endswith(".zip")]
+    zips = zip_assets(rel)
+    releases = []
+    for page in range(1, 4):
+        rels = get(f"/repos/{r['full_name']}/releases?per_page=100&page={page}") or []
+        releases += rels
+        if len(rels) < 100:
+            break
+    assets = [a for x in releases for a in x.get("assets", [])]
+    # a collection of plugins may release each plugin on its own, so any release can hold the zip
+    pool = [a for a in assets if a["name"].lower().endswith(".zip")] if len(found) > 1 else zips
     # a theme or shader plugin (no runtime) only with its own zip in a release: SolidCraft's own
     # examples and the forks of the app hold such manifests too
     found = [(p, m) for p, m in found
-             if isinstance(m.get("runtime"), dict) or any(a["name"].lower().startswith(m["id"].lower()) for a in zips)]
+             if isinstance(m.get("runtime"), dict) or any(a["name"].lower().startswith(m["id"].lower()) for a in pool)]
     if r["full_name"].lower() not in EXAMPLE_REPOS:
         found = [(p, m) for p, m in found if m["id"] not in EXAMPLE_IDS]
     if not found:
         return []
-    assets = []
-    for page in range(1, 4):
-        rels = get(f"/repos/{r['full_name']}/releases?per_page=100&page={page}") or []
-        assets += [a for x in rels for a in x.get("assets", [])]
-        if len(rels) < 100:
-            break
     several = len(found) > 1
     out = []
     for path, m in found:
@@ -367,8 +386,12 @@ def plugins(repo):
         if os.path.basename(folder) in ("plugin", "package"):  # EasyPDM.SolidCraft/plugin: its README is one up
             folder = os.path.dirname(folder)
         mine = lambda a: a["name"].lower().startswith(m["id"].lower())
-        zip_ = (named_zip(zips, m["id"], rel and rel.get("tag_name"))
-                or (next((a for a in zips if mine(a)), None) if several else (zips[0] if zips else None)))
+        own = rel
+        if several:
+            own = plugin_release(releases, m["id"]) or rel
+        own_zips = zip_assets(own)
+        zip_ = (named_zip(own_zips, m["id"], own and own.get("tag_name"))
+                or (next((a for a in own_zips if mine(a)), None) if several else (own_zips[0] if own_zips else None)))
         # A plugin in a folder of a bigger project (EasyPDM): the repository's topics and downloads
         # are the project's, not the plugin's.
         part = (not several and folder and not zip_ and not any("solidcraft" in t for t in r.get("topics", [])))
@@ -396,12 +419,12 @@ def plugins(repo):
             "license": (r.get("license") or {}).get("spdx_id"),
             "updated": r.get("pushed_at"),
             "created": r.get("created_at"),
-            "release": rel and {
-                "tag": rel["tag_name"],
-                "url": rel["html_url"],
-                "date": rel.get("published_at"),
+            "release": own and {
+                "tag": own["tag_name"],
+                "url": own["html_url"],
+                "date": own.get("published_at"),
                 "zip": zip_["browser_download_url"] if zip_ else None,
-                "notes": (rel.get("body") or "").strip()[:NOTES_MAX],
+                "notes": (own.get("body") or "").strip()[:NOTES_MAX],
             },
             "downloads": 0 if part else sum(a.get("download_count", 0) for a in assets if not several or mine(a)),
             "image": readme_image(r["full_name"], branch, folder if several or part else ""),
