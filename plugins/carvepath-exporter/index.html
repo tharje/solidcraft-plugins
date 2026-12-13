@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Export G-code", "description": "Write this design's Carvepath toolpaths as G-code for your CNC router, into a folder: a file per toolpath, per tool, or one for the whole job.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/carvepath-exporter/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "CAMCarve", "url": "https://github.com/CAMCarve"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/CAMCarve/Carvepath/tree/main/packaging/exporter", "softwareVersion": "0.4.1", "license": "https://spdx.org/licenses/Apache-2.0", "dateModified": "2026-12-10T23:12:42Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Export G-code", "description": "Write this design's Carvepath toolpaths as G-code for your CNC router, into a folder: a file per toolpath, per tool, or one for the whole job.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/carvepath-exporter/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "CAMCarve", "url": "https://github.com/CAMCarve"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/CAMCarve/Carvepath/tree/main/packaging/exporter", "softwareVersion": "0.5.0", "license": "https://spdx.org/licenses/Apache-2.0", "dateModified": "2026-12-13T04:09:19Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "Export G-code", "item": "https://tharje.github.io/solidcraft-plugins/plugins/carvepath-exporter/"}]}</script>
 </head>
 <body>
@@ -37,7 +37,7 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Export G-code</p>
-  <h1><img class="icon" src="../../icons/carvepath-exporter.svg" alt="">Export G-code <span class="ver">v0.4.1</span></h1>
+  <h1><img class="icon" src="../../icons/carvepath-exporter.svg" alt="">Export G-code <span class="ver">v0.5.0</span></h1>
   
   <p class="lead">Write this design&#x27;s Carvepath toolpaths as G-code for your CNC router, into a folder: a file per toolpath, per tool, or one for the whole job.</p>
   <div class="actions">
@@ -60,15 +60,16 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Export+G-code&amp;plugin=Export+G-code+%28https%3A%2F%2Fgithub.com%2FCAMCarve%2FCarvepath%2Ftree%2Fmain%2Fpackaging%2Fexporter%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/CAMCarve">CAMCarve</a></dd><dt>Category</dt><dd><a href="../../?category=Gears%20%26%20motion">Gears &amp; motion</a></dd><dt>Version</dt><dd>0.4.1</dd><dt>Latest release</dt><dd><a href="https://github.com/CAMCarve/Carvepath/releases/tag/v0.4.1">v0.4.1</a> (2026-12-10)</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>GitHub</dt><dd>★ 9 stars · ⬇ 0 downloads</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/CAMCarve">CAMCarve</a></dd><dt>Category</dt><dd><a href="../../?category=Gears%20%26%20motion">Gears &amp; motion</a></dd><dt>Version</dt><dd>0.5.0</dd><dt>Latest release</dt><dd><a href="https://github.com/CAMCarve/Carvepath/releases/tag/v0.5.0">v0.5.0</a> (2026-12-13)</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>GitHub</dt><dd>★ 9 stars · ⬇ 0 downloads</dd></dl>
       <div class="chips"><span>cam</span><span>cnc</span><span>cnc-router</span><span>gcode</span><span>grbl</span></div>
     </aside>
   </div>
   
   <section class="notes">
-    <h2>What's new in v0.4.1 (2026-12-10)</h2>
-    <ul><li>Changed: the source is formatted with rustfmt in SolidCraft&#x27;s settings, and CI checks it. The plugins work exactly as in 0.4.0.</li></ul>
-    <p><a href="https://github.com/CAMCarve/Carvepath/releases/tag/v0.4.1">The release on GitHub ›</a></p>
+    <h2>What's new in v0.5.0 (2026-12-13)</h2>
+    <p>Carvepath now needs <b>SolidCraft 0.62.0</b> or newer (it needed 0.59.0); older releases refuse to install it. Export G-code is unchanged apart from its version and still runs on 0.59.0.</p>
+<ul><li>Changed: a toolpath form&#x27;s <b>Tool</b> dropdown lists each tool by number and name (&quot;T2 - 1/4 in end mill&quot;) instead of bare tool numbers. Any tool number is offered, not only T1 to T99. The dropdown still lists only the tools this toolpath can use, and <b>None</b> still uses the form&#x27;s own settings. Scripts and other plugins send the tool as before (&quot;T5&quot;, or &quot;none&quot;).</li><li>Changed: the ribbon&#x27;s <b>Toolpaths</b> button and its menu item show the Toolpaths panel straight away, without a dialog that only says &quot;This entry has no settings&quot;. Every Carvepath command without settings is marked the same way, so any later button for one runs at once too.</li></ul>
+    <p><a href="https://github.com/CAMCarve/Carvepath/releases/tag/v0.5.0">The release on GitHub ›</a></p>
   </section>
   <section class="more">
     <h2>Similar SolidCraft plugins</h2>
