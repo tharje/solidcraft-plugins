@@ -32,7 +32,7 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.4",
+   "release": "v0.4.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
@@ -41,7 +41,7 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.3.4",
+   "release": "v0.4.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
@@ -134,6 +134,16 @@
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
+   "solidcraft": "0.63.0",
+   "tested": "2026-12-13"
+  },
+  "christmas-tree": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "tree"
+   ],
+   "release": "v0.1.1",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -480,7 +490,7 @@
     "layout-remove",
     "layout-restore"
    ],
-   "release": "v1.7.5",
+   "release": "v1.7.6",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -500,7 +510,7 @@
     "cells-remove",
     "cells-restore"
    ],
-   "release": "v0.5.0",
+   "release": "v0.6.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -524,7 +534,7 @@
     "part",
     "clip"
    ],
-   "release": "v0.6.6",
+   "release": "v0.6.9",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -550,7 +560,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -588,10 +598,10 @@
    "tested": "2026-12-13"
   },
   "ks-asme-piping": {
-   "entries": 7,
+   "entries": 8,
    "loads": true,
    "ran": [],
-   "release": "v0.5.2",
+   "release": "v0.8.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
@@ -1243,7 +1253,7 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.19.0",
+   "release": "v0.19.1",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },

@@ -378,7 +378,11 @@
     "label": "✓ Quality checked (v1.7.1) · 30/30",
     "title": "Version 1.7.1 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 30 of 30 runs passed. The newer version has not been checked yet."
    },
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fgridfinity-solidcraft%29",
    "report_author": "https://github.com/tharje/gridfinity-solidcraft/issues/new?title=Gridfinity%3A+"
@@ -553,7 +557,11 @@
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -611,7 +619,11 @@
    "slug": "autodesk-import-patrickiel",
    "icon": "icons/autodesk-import-patrickiel.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1633,7 +1645,11 @@
    "slug": "gridfinity-bitcldr",
    "icon": "icons/gridfinity-bitcldr.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
    "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
@@ -5108,7 +5124,11 @@
    "category": "Other",
    "slug": "christmas-tree",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Christmas+Tree&plugin=Christmas+Tree+%28https%3A%2F%2Fgithub.com%2Fbnegt%2Fsolidcraft-christmas-tree%29",
    "report_author": "https://github.com/bnegt/solidcraft-christmas-tree/issues/new?title=Christmas+Tree%3A+"
@@ -5717,7 +5737,11 @@
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -5757,7 +5781,11 @@
    "slug": "infill",
    "icon": "icons/infill.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Infill&plugin=Infill+%28https%3A%2F%2Fgithub.com%2FCP304%2Fsolidcraft-infill%29",
    "report_author": "https://github.com/CP304/solidcraft-infill/issues/new?title=Infill%3A+"
@@ -5953,7 +5981,11 @@
    "slug": "ks-asme-piping",
    "icon": "icons/ks-asme-piping.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
