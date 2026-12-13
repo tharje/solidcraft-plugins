@@ -46,6 +46,16 @@
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
+  "bearing-generator": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "deep-groove"
+   ],
+   "release": "v0.3.4",
+   "solidcraft": "0.63.0",
+   "tested": "2026-12-13"
+  },
   "belt-builder": {
    "entries": 2,
    "loads": true,
@@ -78,6 +88,14 @@
    "ran": [],
    "release": "v0.12.0",
    "skipped": "asks for permissions",
+   "solidcraft": "0.63.0",
+   "tested": "2026-12-13"
+  },
+  "cartouche": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "V0.4.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -500,12 +518,13 @@
    "tested": "2026-12-13"
   },
   "hackbricks": {
-   "entries": 1,
+   "entries": 2,
    "loads": true,
    "ran": [
-    "part"
+    "part",
+    "clip"
    ],
-   "release": "v0.6.2",
+   "release": "v0.6.6",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -728,7 +747,7 @@
     "include-all",
     "exclude-all"
    ],
-   "release": "V0.4.3",
+   "release": "V0.5.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -893,6 +912,14 @@
    "loads": true,
    "ran": [],
    "release": "v1.4.1",
+   "solidcraft": "0.63.0",
+   "tested": "2026-12-13"
+  },
+  "snap-fit-pins": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "snap-fit-pins-v0.2.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
@@ -1195,6 +1222,14 @@
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },
+  "voronoi-holes": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "voronoi-holes-v0.2.0",
+   "solidcraft": "0.63.0",
+   "tested": "2026-12-13"
+  },
   "wave-lattice-perforated-tube": {
    "entries": 3,
    "loads": true,
@@ -1208,7 +1243,7 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.18.3",
+   "release": "v0.19.0",
    "solidcraft": "0.63.0",
    "tested": "2026-12-13"
   },

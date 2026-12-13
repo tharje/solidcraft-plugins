@@ -4932,7 +4932,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/imkaustubhgupta/bearing-generator",
    "slug": "bearing-generator",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Bearing+Generator&plugin=Bearing+Generator+%28https%3A%2F%2Fgithub.com%2Fkaustubhg1%2Fbearing-generator%29",
    "report_author": "https://github.com/kaustubhg1/bearing-generator/issues/new?title=Bearing+Generator%3A+"
@@ -5034,7 +5038,11 @@
    "category": "Woodworking",
    "slug": "cartouche",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Cartouche&plugin=Cartouche+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Cartouche%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Cartouche/issues/new?title=Cartouche%3A+"
@@ -5685,7 +5693,11 @@
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -6695,7 +6707,11 @@
    "category": "Hardware & fasteners",
    "slug": "nomenclature",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Nomenclature&plugin=Nomenclature+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Nomenclature%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/issues/new?title=Nomenclature%3A+"
@@ -7344,7 +7360,11 @@
    "slug": "snap-fit-pins",
    "icon": "icons/snap-fit-pins.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Snap+Fit+Pins&plugin=Snap+Fit+Pins+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FSnap%2520fits%2Fsnap-fit-pins%29",
    "report_author": "https://github.com/nldroid/Solidcraft-plugins/issues/new?title=Snap+Fit+Pins%3A+"
@@ -7675,7 +7695,11 @@
    "slug": "voronoi-holes",
    "icon": "icons/voronoi-holes.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.63.0",
+    "date": "2026-12-13",
+    "title": "Tested 2026-12-13 on Linux: SolidCraft 0.63.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Voronoi+Holes&plugin=Voronoi+Holes+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FVoronoi%2Fvoronoi-holes%29",
    "report_author": "https://github.com/nldroid/Solidcraft-plugins/issues/new?title=Voronoi+Holes%3A+"
