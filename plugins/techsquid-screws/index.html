@@ -28,7 +28,6 @@
     </a>
     <nav>
       <a href="../../">All plugins</a>
-      <a href="../../quality/">Quality checks</a>
       <a href="../../#install">Install</a>
       <a href="https://github.com/tangency-labs/solidcraft">SolidCraft</a>
     </nav>
@@ -38,7 +37,6 @@
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Screws</p>
   <h1><img class="icon" src="../../icons/techsquid-screws.svg" alt="">Screws <span class="ver">v0.3.0</span></h1>
-  <a class="qc big" href="#quality" title="Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 18 of 18 runs passed.">✓ Quality checked · 18/18</a>
   <p class="lead">Based on the ISO metric screw standards. Pick an existing bore to seat a screw, or pick sketch points and circles for screws and optional holes. With nothing picked, one screw sits on the origin.</p>
   <div class="actions">
     <a class="btn primary" href="https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-screws-0.3.0.zip">Download .zip</a>
@@ -60,21 +58,10 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Screws&amp;plugin=Screws+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-screws%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/TechSquidTV">TechSquidTV</a></dd><dt>Category</dt><dd><a href="../../?category=Hardware%20%26%20fasteners">Hardware &amp; fasteners</a></dd><dt>Version</dt><dd>0.3.0</dd><dt>Latest release</dt><dd><a href="https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.3.0">v0.3.0</a> (2026-11-19)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 13 stars · ⬇ 1542 downloads</dd><dt>Quality check</dt><dd title="Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 18 of 18 runs passed."><a href="#quality">Passed, v0.3.0 (2026-11-30)</a><br>18 of 18 runs passed</dd><dt>Tested</dt><dd title="Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values.">✓ Runs in SolidCraft 0.65.0 (2026-12-15)</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/TechSquidTV">TechSquidTV</a></dd><dt>Category</dt><dd><a href="../../?category=Hardware%20%26%20fasteners">Hardware &amp; fasteners</a></dd><dt>Version</dt><dd>0.3.0</dd><dt>Latest release</dt><dd><a href="https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.3.0">v0.3.0</a> (2026-11-19)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 13 stars · ⬇ 1542 downloads</dd><dt>Tested</dt><dd title="Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values.">✓ Runs in SolidCraft 0.65.0 (2026-12-15)</dd></dl>
       
     </aside>
   </div>
-  <section class="quality" id="quality">
-    <h2>Quality check: passed · 18 of 18 runs passed</h2>
-    <p class="meta-line">Version 0.3.0, checked 2026-11-30 by tharje in SolidCraft 0.52.0 on a 4-core Intel i7-4770K with 6 GB, Linux.
-      <a href="../../quality/">What a quality check is ›</a></p>
-    
-    
-    <ul class="criteria"><li class="yes"><b>✓</b> Installs and loads in the newest SolidCraft <span class="why"><code>plugin check</code>: no problems.</span></li><li class="yes"><b>✓</b> Every command runs, with its defaults and with real settings <span class="why">18 of 18 runs passed; one refused a hole with nowhere to go, with a clear message.</span></li><li class="yes"><b>✓</b> Makes whole, valid bodies that can be edited <span class="why">What was made was closed (0 open bodies).</span></li><li class="yes"><b>✓</b> Asks for no more than it needs, and never for the network <span class="why">Only modelling commands. No files, no network.</span></li><li class="yes"><b>✓</b> Open source licence, a README, and a release with its zip <span class="why">MIT, README, a zip for each plugin on the release.</span></li><li class="yes"><b>✓</b> Takes issues, for questions and bugs</li></ul>
-    <p>Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft&#x27;s own work no longer counts against it.</p>
-    <table class="runs"><thead><tr><th>Command</th><th>Settings</th><th>Time</th><th>Result</th></tr></thead><tbody><tr class="yes"><td>Make screw</td><td><b>Defaults: M3×12, socket head, thread modelled</b></td><td>14.2 s</td><td>passed</td></tr><tr class="yes"><td>Make screw</td><td>Every head: button, countersunk, hex, pan, cheese, set screw</td><td>12.7–16.5 s</td><td>passed</td></tr><tr class="yes"><td>Make screw</td><td>Every drive: hex socket, Phillips, slotted, Torx, none; flipped</td><td>12.4–14.2 s</td><td>passed</td></tr><tr class="yes"><td>Make screw</td><td>Screw and hole; clearance hole with recessed head; tapped; 36 mm long</td><td>12.6–18.4 s</td><td>passed</td></tr><tr class="na"><td>Make screw</td><td>Hole only, with no placement picked</td><td>0.2 s</td><td>refused: pick the sketch points or circles where the holes go. Right, and clear</td></tr></tbody></table>
-    
-  </section>
   <section class="notes">
     <h2>What's new in v0.3.0 (2026-11-19)</h2>
     <p>All six plugins now share internal part definitions and verified component reuse. Bearings and V-wheels add supplier products with visible exterior detail. The Bearing dialog also offers a supplier-neutral sealed 105. CSK clutches add customizable exterior geometry with reference sources recorded separately.</p>

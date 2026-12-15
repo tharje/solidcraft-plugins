@@ -34,25 +34,6 @@ commands and so isn't run). Nothing is shown when it doesn't load: that may be t
 A plugin is tested again when its release or SolidCraft's changes. The results are in
 `data/compat.json`. The plugins run in a job that can't push to this repository.
 
-## Quality checked
-A plugin with the green **✓ Quality checked** badge has been tested by hand, one version at a time.
-It passed when:
-
-1. it installs and loads in the newest SolidCraft;
-2. every command runs without errors, with its default values and with real settings;
-3. it makes whole, valid bodies that can be edited in SolidCraft;
-4. it asks for no more than it needs, and never for the network;
-5. it has an open source licence, a README that says how to use it, and a release with its zip;
-6. its repository takes issues, for questions and bugs.
-
-Anyone can ask for a check with the [Request a quality check](../../issues/new?template=quality-check.yml)
-form. The plugin is tested and the check is added to [verified.json](verified.json): the version,
-the date, who tested it, in which SolidCraft, each criterion and every run. Checks that did not pass
-are shown too. The plugin's page shows the result, and the [Quality checks](https://tharje.github.io/solidcraft-plugins/quality/)
-page lists them all. After a newer release the badge turns grey and names the version that was checked,
-until the new one is checked too. The **✓ Quality checked** button above the list shows only these
-plugins.
-
 ## Report a problem
 Each card has a **Report a problem** link to an issue form here, for a plugin that crashes
 SolidCraft, harms designs, won't install or looks unsafe. Ordinary bugs go to the plugin's author.

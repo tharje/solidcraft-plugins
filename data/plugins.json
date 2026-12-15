@@ -38,7 +38,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/raykholo/dutchman",
    "slug": "dutchman",
    "icon": "icons/dutchman.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -109,109 +108,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/tomasdjo/woodwork",
    "slug": "woodwork",
    "icon": "icons/woodwork.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/woodwork/#quality",
-    "date": "2026-11-30",
-    "version": "0.6.0",
-    "result": "passed",
-    "data": {
-     "repo": "TomasDJo/solidcraft-woodwork",
-     "id": "woodwork",
-     "version": "0.6.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every cabinet, the tall ones with doors included (12–28 s), and Edit in a design with ten cabinets (13 s) ran well. In 0.5.0 on SolidCraft 0.50 those went over the 30 s limit.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "23 of 23 runs passed."
-      },
-      "valid": {
-       "ok": true,
-       "note": "Every body closed (0 open bodies after every run). Cabinets are components with ordinary features."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Writes to one folder (cut lists) and reads the clock. No network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, a detailed README with an example kitchen, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Cabinet",
-       "settings": "Defaults (new)",
-       "time": "3.8 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "Base with 3 drawers and pulls; 2 doors, 2 shelves and knobs; sink 800 matched; L-shaped corner; wall cabinet with cleat; diagonal wall corner; inset fronts, legs, oak, divider; inch units",
-       "time": "4.4–8.1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "**Tall 2100 mm: 5 shelves with labels, without labels; 1 door, 4 shelves; 2 doors, 2 shelves; no doors**",
-       "time": "11.6–27.9 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "1200 mm high, 2 doors, 3 shelves",
-       "time": "6.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Cabinet",
-       "settings": "**Edit: 3 → 4 drawers, in a design with ten cabinets (204 bodies)**; and on its own",
-       "time": "13.1 s; 6.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Material, Panel, Worktop",
-       "settings": "Doors to melamine; end panel; worktop over 3 cabinets with a sink cutout",
-       "time": "0.4–0.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Rebuild",
-       "settings": "Rebuild with settings",
-       "time": "0.4–0.5 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "runs_passed": 23,
-     "runs_total": 23,
-     "notes": [
-      "0.5.0 did not pass in SolidCraft 0.50.0 (2026-11-27): tall cabinets with doors and Edit in a big design went over the 30 s limit. 0.6.0 in SolidCraft 0.52.0 passes."
-     ]
-    },
-    "runs": "23 of 23 runs passed",
-    "label": "✓ Quality checked (v0.6.0) · 23/23",
-    "title": "Version 0.6.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 23 of 23 runs passed. The newer version has not been checked yet."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -289,95 +185,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/tharje/gridfinity",
    "slug": "gridfinity",
    "icon": "icons/gridfinity.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/gridfinity/#quality",
-    "date": "2026-11-27",
-    "version": "1.7.1",
-    "result": "passed",
-    "data": {
-     "repo": "tharje/gridfinity-solidcraft",
-     "id": "gridfinity",
-     "version": "1.7.1",
-     "date": "2026-11-27",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every command ran, 30 of 30 test cases.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems. Needs SolidCraft 0.50."
-      },
-      "runs": {
-       "ok": true,
-       "note": "30 of 30 test cases in `solidcraft-cli plugin test`."
-      },
-      "valid": {
-       "ok": true,
-       "note": "Every case checks the body count and volume. Bins and plates are ordinary sketches and features in a timeline folder, with the height and labels as parameters."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Modelling commands, its own storage and a panel. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README with install and use, a zip on every release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Bin",
-       "settings": "Defaults; 3×2×6 with dividers, scoop, label tab and text (raised and flush), magnet and screw holes; eco and solid bins; half and custom grids; filler; a flat lid and a stackable lid with a grid on top",
-       "time": "under 16 s each",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Base plate",
-       "settings": "4×3, half cells, magnets and screws, cells left out",
-       "time": "under 12 s each",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Drawer plate",
-       "settings": "400×300 and 800×600 (as a long job), with magnets",
-       "time": "up to 76 s as a job",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Edit bin",
-       "settings": "A picked bin with its settings filled in, changed and made again",
-       "time": "under 10 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Panel",
-       "settings": "Parts list, Quick buttons, Layout, Settings",
-       "time": "under 1 s each",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "notes": [
-      "Also checked by hand in the desktop app: the dialogs, Edit bin filling in a picked bin's settings, and a lid sitting in a bin's stacking lip (no overlap, resting on the lip)."
-     ],
-     "runs_passed": 30,
-     "runs_total": 30
-    },
-    "runs": "30 of 30 runs passed",
-    "label": "✓ Quality checked (v1.7.1) · 30/30",
-    "title": "Version 1.7.1 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 30 of 30 runs passed. The newer version has not been checked yet."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -423,81 +230,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "solidcraft-gears",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-gears/#quality",
-    "date": "2026-11-30",
-    "version": "0.1.1",
-    "result": "passed",
-    "data": {
-     "repo": "bherbruck/solidcraft-gears",
-     "id": "solidcraft-gears",
-     "version": "0.1.1",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every setting made its gear, up to 80 teeth (40 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which is what stopped big gears in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "7 of 7 runs passed, 80 teeth included."
-      },
-      "valid": {
-       "ok": true,
-       "note": "One closed body per gear, made of a sketch and an extrude."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only sketch and solid commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make gear",
-       "settings": "Defaults: module 2, 20 teeth",
-       "time": "7.5 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "Module 6; face 30 mm; pressure angle 30°; bore 3 mm; profile shift 1",
-       "time": "6.3–7.0 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make gear",
-       "settings": "**80 teeth**",
-       "time": "39.8 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "runs_passed": 7,
-     "runs_total": 7,
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ]
-    },
-    "runs": "7 of 7 runs passed",
-    "label": "✓ Quality checked · 7/7",
-    "title": "Version 0.1.1 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -556,7 +288,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -618,7 +349,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import-patrickiel",
    "icon": "icons/autodesk-import-patrickiel.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -672,85 +402,6 @@
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "solidinserts",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/solidinserts/#quality",
-    "date": "2026-11-28",
-    "version": "1.3.1",
-    "result": "passed",
-    "data": {
-     "repo": "NoOneExceptEnderk/SolidInserts",
-     "id": "solidinserts",
-     "version": "1.3.1",
-     "date": "2026-11-28",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Insert seats and captive nut pockets were made in a picked hole in under a second; sizes that don't fit the hole are refused with a clear reason.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "21 runs on an 8 mm hole: every one either made the seat or pocket, or refused a size that can't fit it."
-      },
-      "valid": {
-       "ok": true,
-       "note": "0 open bodies; the seats and pockets are cut into the picked body."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Apply (insert seats)",
-       "settings": "Automatic size on an 8 mm hole; M6; ±1 mm compensation",
-       "time": "0.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Apply (insert seats)",
-       "settings": "M2–M5 inserts, and series without M8, on an 8 mm hole",
-       "time": "0.2–0.4 s",
-       "result": "refused: the seat would be narrower than the hole. Right, and clear",
-       "ok": null
-      },
-      {
-       "entry": "Captive nut pockets",
-       "settings": "Automatic, M5, M6; inset, clearances, layer heights changed",
-       "time": "0.6–0.8 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Captive nut pockets",
-       "settings": "M2–M4 nuts on an 8 mm hole",
-       "time": "0.4–0.6 s",
-       "result": "refused: the hole doesn't fit that screw. Right, and clear",
-       "ok": null
-      }
-     ],
-     "runs_passed": 22,
-     "runs_total": 22
-    },
-    "runs": "22 of 22 runs passed",
-    "label": "✓ Quality checked · 22/22",
-    "title": "Version 1.3.1 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 22 of 22 runs passed."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -797,93 +448,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-bearings",
    "icon": "icons/techsquid-bearings.svg",
-   "checked": {
-    "current": true,
-    "passed": false,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-bearings/#quality",
-    "date": "2026-11-30",
-    "version": "0.3.0",
-    "result": "not passed",
-    "data": {
-     "repo": "TechSquidTV/SolidCraft-Plugins",
-     "id": "techsquid-bearings",
-     "version": "0.3.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "not passed",
-     "summary": "Bearings and clutches are made in 1–2 s, but each one's shields or covers are still not closed solids (checked again in SolidCraft 0.52.0).",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "Every size, closure and keyway ran; sizes it doesn't have are refused with a clear message."
-      },
-      "valid": {
-       "ok": false,
-       "note": "Every bearing and clutch has 2 open bodies: the front and back Shield (bearings) or Cover (CSK clutches). The rings and balls are closed."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip for each plugin on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make bearing",
-       "settings": "Defaults (608ZZ); sealed; 105, 625, 626, 6000–6002",
-       "time": "1.2–3.0 s",
-       "result": "made, with 2 open bodies (the shields)",
-       "ok": false
-      },
-      {
-       "entry": "Make bearing",
-       "settings": "Open closure on a size without it",
-       "time": "0.2 s",
-       "result": "refused: only for 626. Clear",
-       "ok": null
-      },
-      {
-       "entry": "Make CSK clutch",
-       "settings": "Defaults (CSK12P); every closure; keyways; CSK8; from scratch 10/30/9; outer keyway 4 mm",
-       "time": "1.6–2.3 s",
-       "result": "made, with 2 open bodies (the covers)",
-       "ok": false
-      },
-      {
-       "entry": "Make bearing by dimensions",
-       "settings": "Bore 8; 8 × 22 × 7",
-       "time": "2.4–2.6 s",
-       "result": "made 608ZZ, with 2 open bodies",
-       "ok": false
-      },
-      {
-       "entry": "Make CSK by dimensions",
-       "settings": "Bore 12",
-       "time": "0.3 s",
-       "result": "refused: lists the three that match. Clear",
-       "ok": null
-      }
-     ],
-     "fix": "Making the shields and covers closed solids (they are probably surfaces or thin open shapes now) would pass it; the rest is fine.",
-     "runs_passed": 14,
-     "runs_total": 30
-    },
-    "runs": "14 of 30 runs passed",
-    "label": "Quality check: not passed (v0.3.0) · 14/30",
-    "title": "Version 0.3.0, checked 2026-11-30 in SolidCraft 0.52.0: 14 of 30 runs passed. Bearings and clutches are made in 1–2 s, but each one's shields or covers are still not closed solids (checked again in SolidCraft 0.52.0). Click for what was tested."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -928,88 +492,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-extrusions",
    "icon": "icons/techsquid-extrusions.svg",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-extrusions/#quality",
-    "date": "2026-11-30",
-    "version": "0.3.0",
-    "result": "passed",
-    "data": {
-     "repo": "TechSquidTV/SolidCraft-Plugins",
-     "id": "techsquid-extrusions",
-     "version": "0.3.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every rail and T-nut was made, tapped ends included (20–56 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped tapped ends in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "21 of 21 runs passed; one refused a sketch-driven rail with no lines picked, with a clear message."
-      },
-      "valid": {
-       "ok": true,
-       "note": "0 open bodies."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip for each plugin on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make extrusion",
-       "settings": "Defaults: 2020 × 500 mm; 2040, 2060, 2080, 4040; 1500 mm; holes on each face, from the end",
-       "time": "1.1–3.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make extrusion",
-       "settings": "**Tapped ends: start, end, both**",
-       "time": "20–56 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make extrusion",
-       "settings": "Sketch driven, with only a point picked",
-       "time": "0.2 s",
-       "result": "refused: pick 1 to 16 straight lines. Right, and clear",
-       "ok": null
-      },
-      {
-       "entry": "Make T-nut",
-       "settings": "Defaults; along sketch Y; M3, M4; V-slot; post-assembly; thread not modelled",
-       "time": "0.7–8.9 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "runs_passed": 21,
-     "runs_total": 21,
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ]
-    },
-    "runs": "21 of 21 runs passed",
-    "label": "✓ Quality checked · 21/21",
-    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 21 of 21 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1054,7 +536,6 @@
    "has_topic": true,
    "category": "Gears & motion",
    "slug": "gears",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1098,88 +579,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-inserts",
    "icon": "icons/techsquid-inserts.svg",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-inserts/#quality",
-    "date": "2026-11-30",
-    "version": "0.3.0",
-    "result": "passed",
-    "data": {
-     "repo": "TechSquidTV/SolidCraft-Plugins",
-     "id": "techsquid-inserts",
-     "version": "0.3.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every insert size and type was made with its modelled thread in 15–20 s. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped threaded inserts in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "13 of 13 runs passed; two refused impossible settings with clear messages."
-      },
-      "valid": {
-       "ok": true,
-       "note": "What was made was closed (0 open bodies)."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip for each plugin on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make insert",
-       "settings": "**Defaults: M3 × 5.7, heat-set, hole and insert, thread modelled**",
-       "time": "19.9 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make insert",
-       "settings": "Insert only; hole only; glue-in (stepped); M1.6, M2, M2.5, M3 × 3 short, M3 × 4 Voron, M4 × 8.1",
-       "time": "0.3–18.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make insert",
-       "settings": "Thread not modelled",
-       "time": "6.8 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make insert",
-       "settings": "Hole adjustment 1 mm; a through hole across two bodies",
-       "time": "0.2–0.5 s",
-       "result": "refused: the hole would be wider than the insert; a through hole would drill two bodies. Right, and clear",
-       "ok": null
-      }
-     ],
-     "runs_passed": 13,
-     "runs_total": 13,
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ]
-    },
-    "runs": "13 of 13 runs passed",
-    "label": "✓ Quality checked · 13/13",
-    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 13 of 13 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1223,109 +622,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-nuts",
    "icon": "icons/techsquid-nuts.svg",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-nuts/#quality",
-    "date": "2026-11-27",
-    "version": "0.3.0",
-    "result": "passed",
-    "data": {
-     "repo": "TechSquidTV/SolidCraft-Plugins",
-     "id": "techsquid-nuts",
-     "version": "0.3.0",
-     "date": "2026-11-27",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every nut and pocket ran. With a modelled thread a nut takes 18–29 s, close to the 30 s limit.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "11 of 11 runs, from M1.6 to M30, the nylon lock nut, and pockets in a block."
-      },
-      "valid": {
-       "ok": true,
-       "note": "Closed bodies (0 open); the nut is a component of its own, the pocket is cut into the picked body."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip for each plugin on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make nut",
-       "settings": "Defaults: M3 plain hex, thread modelled",
-       "time": "22.3 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "Nylon-insert lock nut",
-       "time": "20.9 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "M1.6, M5, M8, M12",
-       "time": "18–25 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "M20, M30",
-       "time": "28.2 s, 28.9 s",
-       "result": "passed, close to the limit",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "M10, thread not modelled",
-       "time": "2.9 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "Nut and pocket, at a sketch point in a block",
-       "time": "26.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make nut",
-       "settings": "Pocket only, thread not modelled, at a sketch point in a block",
-       "time": "0.9 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "notes": [
-      "The big nuts are close to the 30 s limit on this computer; a slower one could go over it."
-     ],
-     "runs_passed": 11,
-     "runs_total": 11
-    },
-    "runs": "11 of 11 runs passed",
-    "label": "✓ Quality checked · 11/11",
-    "title": "Version 0.3.0 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 11 of 11 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1369,95 +665,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-screws",
    "icon": "icons/techsquid-screws.svg",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/techsquid-screws/#quality",
-    "date": "2026-11-30",
-    "version": "0.3.0",
-    "result": "passed",
-    "data": {
-     "repo": "TechSquidTV/SolidCraft-Plugins",
-     "id": "techsquid-screws",
-     "version": "0.3.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every head, drive and hole made its screw with the modelled thread in 12–18 s. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped every threaded screw in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "18 of 18 runs passed; one refused a hole with nowhere to go, with a clear message."
-      },
-      "valid": {
-       "ok": true,
-       "note": "What was made was closed (0 open bodies)."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip for each plugin on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Make screw",
-       "settings": "**Defaults: M3×12, socket head, thread modelled**",
-       "time": "14.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make screw",
-       "settings": "Every head: button, countersunk, hex, pan, cheese, set screw",
-       "time": "12.7–16.5 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make screw",
-       "settings": "Every drive: hex socket, Phillips, slotted, Torx, none; flipped",
-       "time": "12.4–14.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make screw",
-       "settings": "Screw and hole; clearance hole with recessed head; tapped; 36 mm long",
-       "time": "12.6–18.4 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Make screw",
-       "settings": "Hole only, with no placement picked",
-       "time": "0.2 s",
-       "result": "refused: pick the sketch points or circles where the holes go. Right, and clear",
-       "ok": null
-      }
-     ],
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ],
-     "runs_passed": 18,
-     "runs_total": 18
-    },
-    "runs": "18 of 18 runs passed",
-    "label": "✓ Quality checked · 18/18",
-    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 18 of 18 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1501,7 +708,6 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-v-wheels",
    "icon": "icons/techsquid-v-wheels.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1583,7 +789,6 @@
    "category": "Gears & motion",
    "slug": "carvepath",
    "icon": "icons/carvepath.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1644,7 +849,6 @@
    "category": "Storage & organizing",
    "slug": "gridfinity-generator",
    "icon": "icons/gridfinity-generator.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1692,7 +896,6 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1755,7 +958,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/0ndrec/topopt",
    "slug": "topopt",
    "icon": "icons/topopt.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1810,109 +1012,6 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/gen-design-engine/#quality",
-    "date": "2026-11-28",
-    "version": "0.15.0",
-    "result": "passed",
-    "data": {
-     "repo": "LudaLunizz/Generative-design-plugin-for-SolidCraft",
-     "id": "gen-design-engine",
-     "version": "0.15.0",
-     "date": "2026-11-28",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every command ran: materials, reports, the stress check, the plate optimiser and the bar bracket, most in a second or two.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "About 40 runs. A bracket with too long a reach is refused (\"no stable truss found\") with what to change."
-      },
-      "valid": {
-       "ok": true,
-       "note": "0 open bodies, also for brackets of up to 69 bodies."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Modelling and material commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "Apache-2.0, a long README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Apply material",
-       "settings": "Six metals on a body",
-       "time": "0.2–0.5 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Material report; materials",
-       "settings": "Defaults, a body, safety factor 10, metal and polymer families",
-       "time": "0.2–0.5 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Stress check",
-       "settings": "A block fixed at one end, 100 N and 1000 N at the other, aluminium",
-       "time": "1.1–1.3 s",
-       "result": "passed (safety factor reported; verify says when the mesh is too coarse)",
-       "ok": true
-      },
-      {
-       "entry": "Optimise plate",
-       "settings": "Defaults; 600 wide; 300 high; 30 thick; three aluminiums",
-       "time": "1.5–3.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Bar bracket",
-       "settings": "Defaults; wider and taller plate; thicker; bigger pad",
-       "time": "9–25 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Bar bracket",
-       "settings": "Reach 450 mm",
-       "time": "1.0 s",
-       "result": "refused: no stable truss found, with what to change. Clear",
-       "ok": null
-      },
-      {
-       "entry": "Solver benchmark",
-       "settings": "Defaults, finer grids, 150 iterations, MBB load, volume share 0.95",
-       "time": "0.8–2.5 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "notes": [
-      "Its commands have no ribbon slots; they are in the Plugins menu."
-     ],
-     "runs_passed": 39,
-     "runs_total": 39
-    },
-    "runs": "39 of 39 runs passed",
-    "label": "✓ Quality checked (v0.15.0) · 39/39",
-    "title": "Version 0.15.0 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 39 of 39 runs passed. The newer version has not been checked yet."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -1973,141 +1072,6 @@
    "category": "Woodworking",
    "slug": "wood-joinery",
    "icon": "icons/wood-joinery.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/wood-joinery/#quality",
-    "date": "2026-11-28",
-    "version": "0.15.0",
-    "result": "passed",
-    "data": {
-     "repo": "WilliamHJKL/solidcraft-wood-joinery",
-     "id": "wood-joinery",
-     "version": "0.15.0",
-     "date": "2026-11-28",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every joint ran, in under 3 s each, on boards laid out for it; a joint that doesn't fit the boards is refused with a clear reason.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "About 60 runs: every joint and its options. Edit joint opens the joint's own form, so it was checked to refuse running from a script, as it should."
-      },
-      "valid": {
-       "ok": true,
-       "note": "0 open bodies after every run. Each joint is a folder of ordinary features, kept up to date by Update joints."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Modelling commands, its own storage, a panel and forms. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "Apache-2.0, a long README, a zip (English and French) on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Mortise and tenon",
-       "settings": "Defaults, haunched, through, double",
-       "time": "0.7–1.3 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Mortise and tenon",
-       "settings": "Bridle on a rail away from the stile's end; low and high positions on a thin stile",
-       "time": "0.4–0.5 s",
-       "result": "refused with a clear reason (the bridle needs the rail at the end; no cheek left)",
-       "ok": null
-      },
-      {
-       "entry": "Loose tenon",
-       "settings": "Defaults and every Domino size, 4×20 to 10×50",
-       "time": "0.4–2.4 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Groove",
-       "settings": "On each of the six faces",
-       "time": "0.3–0.4 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Tongue and groove; housing; mitre",
-       "settings": "Defaults, spline, keys, align",
-       "time": "0.4–0.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Half lap",
-       "settings": "Crossing boards: defaults, flip, align",
-       "time": "0.4–0.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Scarf",
-       "settings": "Boards end to end: defaults, flip, key, align",
-       "time": "0.4–0.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Box joint; dovetail",
-       "settings": "Boards meeting on edge at a corner",
-       "time": "0.9–1.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Dowels",
-       "settings": "Defaults, without dowel bodies, align",
-       "time": "0.9–1.1 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Biscuits",
-       "settings": "A 150 mm wide board: sizes 0, 10, 20, without biscuit bodies",
-       "time": "0.8–1.8 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Screws",
-       "settings": "One board laid on the other: with and without countersink",
-       "time": "1.2–2.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Update joints",
-       "settings": "After a mortise and tenon",
-       "time": "under 1 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "runs_passed": 83,
-     "runs_total": 83
-    },
-    "runs": "83 of 83 runs passed",
-    "label": "✓ Quality checked (v0.15.0) · 83/83",
-    "title": "Version 0.15.0 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 83 of 83 runs passed. The newer version has not been checked yet."
-   },
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Wood+joinery&plugin=Wood+joinery+%28https%3A%2F%2Fgithub.com%2FWilliamHJKL%2Fsolidcraft-wood-joinery%29",
@@ -2150,95 +1114,6 @@
    "category": "Hardware & fasteners",
    "slug": "custom-threads",
    "icon": "icons/custom-threads.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/custom-threads/#quality",
-    "date": "2026-11-30",
-    "version": "0.3.0",
-    "result": "passed",
-    "data": {
-     "repo": "Sooner4500/solidcraft-custom-threads",
-     "id": "custom-threads",
-     "version": "0.3.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every thread on the 10 × 25 mm shaft was made in about 20 s, and the 8 mm shaft as before. SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which stopped the longer threads in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "46 of 46 runs passed; the refusals name what to change."
-      },
-      "valid": {
-       "ok": true,
-       "note": "What was made was closed (0 open bodies)."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only modelling commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Custom thread",
-       "settings": "**Defaults on a 10 × 25 mm shaft; fit tight, wide, none; metal; chamfers; left-hand**",
-       "time": "up to 22 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Advanced thread",
-       "settings": "**Defaults on a 10 × 25 mm shaft; left-hand; metal; chamfers; external; internal**",
-       "time": "up to 22 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Preset thread",
-       "settings": "A preset far from the picked shaft's size (garden hose, bottle, jar, broom on 10 mm)",
-       "time": "0.2–0.4 s",
-       "result": "refused: the picked cylinder is far from the preset's size. Right, and clear",
-       "ok": null
-      },
-      {
-       "entry": "Edit thread",
-       "settings": "In a design with no thread yet",
-       "time": "0.2–0.5 s",
-       "result": "refused: run a thread first. Clear",
-       "ok": null
-      },
-      {
-       "entry": "Custom / Advanced thread",
-       "settings": "Output bolt, nut or pair with a face picked",
-       "time": "0.2 s",
-       "result": "refused: clear the face, or choose Auto, External or Internal. Clear",
-       "ok": null
-      }
-     ],
-     "runs_passed": 46,
-     "runs_total": 46,
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ]
-    },
-    "runs": "46 of 46 runs passed",
-    "label": "✓ Quality checked (v0.3.0) · 46/46",
-    "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 46 of 46 runs passed. The newer version has not been checked yet."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2283,7 +1158,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "sw2sc",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2332,7 +1206,6 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "mould-maker",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2377,7 +1250,6 @@
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "wave-lattice-perforated-tube",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2420,7 +1292,6 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "solidcraft-bumpmesh",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2466,7 +1337,6 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "gridfinity-stuartforsyth",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2519,7 +1389,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/trentster/curve-generator",
    "slug": "curve-generator",
    "icon": "icons/curve-generator.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2564,92 +1433,6 @@
    "category": "Shapes & patterns",
    "slug": "solidcraft-honeycomb",
    "icon": "icons/solidcraft-honeycomb.svg",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-honeycomb/#quality",
-    "date": "2026-11-28",
-    "version": "0.1.0",
-    "result": "passed",
-    "data": {
-     "repo": "Xusr404/solidcraft-honeycomb-plugin",
-     "id": "solidcraft-honeycomb",
-     "version": "0.1.0",
-     "date": "2026-11-28",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every option filled a picked sketch region with hexagons in under a second.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "14 runs in an open sketch with a rectangle picked. It needs straight lines for the boundary and the sketch open, as its description says; it tells you so if not."
-      },
-      "valid": {
-       "ok": true,
-       "note": "It draws sketch geometry; no bodies are made."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only sketch commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Generate",
-       "settings": "Defaults: 10 mm across flats, 0.5 mm gap, flat top",
-       "time": "0.6 s",
-       "result": "passed (17 hexagons and the clipped edges)",
-       "ok": true
-      },
-      {
-       "entry": "Generate",
-       "settings": "Pointy top; 30 mm; 1.5 mm gap; rotated 3°; not trimmed",
-       "time": "0.3–0.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Generate",
-       "settings": "Anchor at each corner; offsets in X and Y; 3 mm inset",
-       "time": "0.5–0.7 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Generate",
-       "settings": "Anchor at a selected sketch point, without one selected",
-       "time": "0.3 s",
-       "result": "refused: select exactly one sketch point. Right, and clear",
-       "ok": null
-      },
-      {
-       "entry": "Generate",
-       "settings": "A circle as the boundary, or the sketch not open",
-       "time": "0.2–0.5 s",
-       "result": "refused: only straight lines; open the sketch. Clear",
-       "ok": null
-      }
-     ],
-     "runs_passed": 14,
-     "runs_total": 14
-    },
-    "runs": "14 of 14 runs passed",
-    "label": "✓ Quality checked (v0.1.0) · 14/14",
-    "title": "Version 0.1.0 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 14 of 14 runs passed. The newer version has not been checked yet."
-   },
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Honeycomb+%26+Hexagon+Generator&plugin=Honeycomb+%26+Hexagon+Generator+%28https%3A%2F%2Fgithub.com%2FXusr404%2Fsolidcraft-honeycomb-plugin%29",
@@ -2690,7 +1473,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mmmatth/code-maker",
    "slug": "code-maker",
    "icon": "icons/code-maker.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2767,7 +1549,6 @@
    "category": "Gears & motion",
    "slug": "fcam",
    "icon": "icons/fcam.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2826,7 +1607,6 @@
    "category": "Gears & motion",
    "slug": "gears-starkhammar",
    "icon": "icons/gears-starkhammar.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2872,7 +1652,6 @@
    "category": "Hardware & fasteners",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2918,7 +1697,6 @@
    "category": "Aero & marine",
    "slug": "propellers",
    "icon": "icons/propellers.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -2964,78 +1742,6 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "solidcraft-3d-printing-holes",
-   "checked": {
-    "current": false,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/solidcraft-3d-printing-holes/#quality",
-    "date": "2026-11-28",
-    "version": "0.2.2",
-    "result": "passed",
-    "data": {
-     "repo": "SB97/solidcraft-3d-printing-holes",
-     "id": "solidcraft-3d-printing-holes",
-     "version": "0.2.2",
-     "date": "2026-11-28",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Teardrop ran with every option in under half a second, with clear warnings where a setting has no effect.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "7 runs on a picked sketch circle. Apply to all needs the sketch open, and says so."
-      },
-      "valid": {
-       "ok": true,
-       "note": "It changes sketch circles; no bodies are made."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only sketch commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Teardrop",
-       "settings": "Defaults on a horizontal sketch (warns that world +Z gives no direction there)",
-       "time": "0.4 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Teardrop",
-       "settings": "Up: sketch +X, −X, +Y, −Y; horizontal warning off",
-       "time": "0.2–0.3 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Teardrop",
-       "settings": "Apply to all, with the sketch closed",
-       "time": "0.4 s",
-       "result": "refused: open a sketch, or select circles in one. Clear",
-       "ok": null
-      }
-     ],
-     "runs_passed": 7,
-     "runs_total": 7
-    },
-    "runs": "7 of 7 runs passed",
-    "label": "✓ Quality checked (v0.2.2) · 7/7",
-    "title": "Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed. The newer version has not been checked yet."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3079,7 +1785,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/imkaustubhgupta/bearing-generator",
    "slug": "bearing-generator",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3122,88 +1827,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "gear-generator",
-   "checked": {
-    "current": true,
-    "passed": true,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/gear-generator/#quality",
-    "date": "2026-11-30",
-    "version": "0.4.0",
-    "result": "passed",
-    "data": {
-     "repo": "pro-d-e-v/solidcraft-plugin-gear",
-     "id": "gear-generator",
-     "version": "0.4.0",
-     "date": "2026-11-30",
-     "by": "tharje",
-     "solidcraft": "0.52.0",
-     "machine": "a 4-core Intel i7-4770K with 6 GB, Linux",
-     "result": "passed",
-     "summary": "Every setting made its gear, 200 teeth included (40 s). SolidCraft 0.51 and later no longer count their own modelling time against the plugin's 30 s, which is what stopped 200 teeth in 0.50.",
-     "criteria": {
-      "installs": {
-       "ok": true,
-       "note": "`plugin check`: no problems."
-      },
-      "runs": {
-       "ok": true,
-       "note": "10 of 10 runs passed, 200 teeth included."
-      },
-      "valid": {
-       "ok": true,
-       "note": "One closed body per gear."
-      },
-      "permissions": {
-       "ok": true,
-       "note": "Only sketch and solid commands. No files, no network."
-      },
-      "release": {
-       "ok": true,
-       "note": "MIT, README, a zip on the release."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "runs": [
-      {
-       "entry": "Gear",
-       "settings": "Defaults: 20 teeth, module 2, bore 8",
-       "time": "3.0 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Gear",
-       "settings": "Module 20; pressure angle 30°; thickness 24; bore 24",
-       "time": "2.4–2.6 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Gear",
-       "settings": "Keyway on, its width, depth and angle changed",
-       "time": "1.9–3.2 s",
-       "result": "passed",
-       "ok": true
-      },
-      {
-       "entry": "Gear",
-       "settings": "**200 teeth (the largest allowed)**",
-       "time": "39.9 s",
-       "result": "passed",
-       "ok": true
-      }
-     ],
-     "runs_passed": 10,
-     "runs_total": 10,
-     "notes": [
-      "Not passed in SolidCraft 0.50.0 (2026-11-27/28) because of the 30 s limit; checked again in 0.52.0, where SolidCraft's own work no longer counts against it."
-     ]
-    },
-    "runs": "10 of 10 runs passed",
-    "label": "✓ Quality checked · 10/10",
-    "title": "Version 0.4.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 10 of 10 runs passed."
-   },
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3249,7 +1872,6 @@
    "has_topic": false,
    "category": "Workflow",
    "slug": "iso-sheet",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3313,7 +1935,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/tharje/opengrid",
    "slug": "opengrid",
    "icon": "icons/opengrid.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3357,7 +1978,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/markusreichart/stacked-bridges",
    "slug": "stacked-bridges",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3400,55 +2020,6 @@
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "thread-generator",
-   "checked": {
-    "current": false,
-    "passed": false,
-    "report": "https://tharje.github.io/solidcraft-plugins/plugins/thread-generator/#quality",
-    "date": "2026-11-27",
-    "version": "1.8.0",
-    "result": "not checkable",
-    "data": {
-     "repo": "Stigern/SolidThreadsPlugin",
-     "id": "thread-generator",
-     "version": "1.8.0",
-     "date": "2026-11-27",
-     "by": "tharje",
-     "solidcraft": "0.50.0",
-     "result": "not checkable",
-     "summary": "The latest release holds the standalone Windows program, not the SolidCraft plugin, so there is nothing to run in SolidCraft yet.",
-     "criteria": {
-      "installs": {
-       "ok": false,
-       "note": "It installs, but adds no commands: `plugin check` says \"the plugin has no runtime\"."
-      },
-      "runs": {
-       "ok": null,
-       "note": "Nothing to run."
-      },
-      "valid": {
-       "ok": null
-      },
-      "permissions": {
-       "ok": null
-      },
-      "release": {
-       "ok": false,
-       "note": "MIT and a README, but the release zip (`thread-generator-1.8.0.zip`) holds `ThreadGenerator.exe`, not the plugin the README describes."
-      },
-      "issues": {
-       "ok": true
-      }
-     },
-     "notes": [
-      "The README describes a WebAssembly plugin (**Plugins › Add thread…**, version 2.0.6 in the repository's `plugin/` folder), but no release holds it yet. When one does, it can be checked."
-     ],
-     "runs_passed": 0,
-     "runs_total": 0
-    },
-    "runs": "no runs",
-    "label": "Quality check: could not be checked (v1.8.0)",
-    "title": "Version 1.8.0, checked 2026-11-27 in SolidCraft 0.50.0: no runs. The latest release holds the standalone Windows program, not the SolidCraft plugin, so there is nothing to run in SolidCraft yet. Click for what was tested."
-   },
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3494,7 +2065,6 @@
    "category": "Aero & marine",
    "slug": "solidcraft-airfoil",
    "icon": "icons/solidcraft-airfoil.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3538,7 +2108,6 @@
    "category": "Hardware & fasteners",
    "slug": "aluminum-extrusions",
    "icon": "icons/aluminum-extrusions.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3588,7 +2157,6 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "solidcraft-aprilcube",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3648,7 +2216,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "belt-builder",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3692,7 +2259,6 @@
    "category": "3D printing",
    "slug": "breakaway-supports",
    "icon": "icons/breakaway-supports.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3748,7 +2314,6 @@
    "category": "Hardware & fasteners",
    "slug": "casewright",
    "icon": "icons/casewright.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3796,7 +2361,6 @@
    "category": "Modeling tools",
    "slug": "codemode",
    "icon": "icons/codemode.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3843,7 +2407,6 @@
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/mrhansen7692/drawer-bin-planner",
    "slug": "drawer-bin-planner",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -3901,7 +2464,6 @@
    "category": "Workflow",
    "slug": "easypdm",
    "icon": "icons/easypdm.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -3954,7 +2516,6 @@
    "category": "3D printing",
    "slug": "filament-swatch",
    "icon": "icons/filament-swatch.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4007,7 +2568,6 @@
    "category": "Gears & motion",
    "slug": "gear-kit",
    "icon": "icons/gear-kit.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4051,7 +2611,6 @@
    "category": "Hardware & fasteners",
    "slug": "heatset-insert",
    "icon": "icons/heatset-insert.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4095,7 +2654,6 @@
    "category": "Hardware & fasteners",
    "slug": "igus-bearings",
    "icon": "icons/igus-bearings.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4139,7 +2697,6 @@
    "category": "Shapes & patterns",
    "slug": "infill",
    "icon": "icons/infill.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4195,7 +2752,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "solidcraft-kicad",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -4238,7 +2794,6 @@
    "category": "Hardware & fasteners",
    "slug": "linear-rails",
    "icon": "icons/linear-rails.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4288,7 +2843,6 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "mesh-solidify",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4337,7 +2891,6 @@
    "has_topic": true,
    "category": "Import & export",
    "slug": "solidcraft-parasolid-export",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4385,7 +2938,6 @@
    "has_topic": true,
    "category": "Import & export",
    "slug": "solidcraft-parasolid",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4430,7 +2982,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/lamassafa/shaper-origin-svg",
    "slug": "shaper-origin-svg",
    "icon": "icons/shaper-origin-svg.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4478,7 +3029,6 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "slablabs",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4527,7 +3077,6 @@
    "category": "Other",
    "slug": "spline",
    "icon": "icons/spline.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4575,7 +3124,6 @@
    "has_topic": true,
    "category": "Woodworking",
    "slug": "timber",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4624,7 +3172,6 @@
    "has_topic": true,
    "category": "CNC, laser & tubes",
    "slug": "tubecraft",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4667,7 +3214,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "button-generator",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4723,7 +3269,6 @@
    "category": "Gears & motion",
    "slug": "gears-dizory",
    "icon": "icons/gears-dizory.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4766,7 +3311,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/galaxy",
    "slug": "galaxy",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4810,7 +3354,6 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/reztierk/threemf-color",
    "slug": "threemf-color",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4857,7 +3400,6 @@
    "has_topic": false,
    "category": "Workflow",
    "slug": "makeorbit-cnc-studio",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4907,7 +3449,6 @@
    "has_topic": false,
    "category": "Workflow",
    "slug": "makeorbit",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -4965,7 +3506,6 @@
    "category": "3D printing",
    "slug": "arcweave",
    "icon": "icons/arcweave.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5020,7 +3560,6 @@
    "category": "3D printing",
    "slug": "arcweave-export",
    "icon": "icons/arcweave-export.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5076,7 +3615,6 @@
    "category": "Woodworking",
    "slug": "cabinet-studio",
    "icon": "icons/cabinet-studio.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5126,7 +3664,6 @@
    "has_topic": true,
    "category": "Woodworking",
    "slug": "cartouche",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5173,7 +3710,6 @@
    "category": "Gears & motion",
    "slug": "chipcam",
    "icon": "icons/chipcam.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5219,7 +3755,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/mistermaker/christmas-snow",
    "slug": "christmas-snow",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5262,7 +3797,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "christmas-tree",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5314,7 +3848,6 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/3forzing/configuration-batch-exporter",
    "slug": "configuration-batch-exporter",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5362,7 +3895,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/raykholo/digital-rain",
    "slug": "digital-rain",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5403,7 +3935,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "doom",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5447,7 +3978,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/imkaustubhgupta/embedded-hex-nut",
    "slug": "embedded-hex-nut",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5517,7 +4047,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5563,7 +4092,6 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/kjkroeker/model-importer",
    "slug": "model-importer",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5617,7 +4145,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ooishoo/first-gear-maker",
    "slug": "first-gear-maker",
    "icon": "icons/first-gear-maker.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5663,7 +4190,6 @@
    "has_topic": false,
    "category": "Aero & marine",
    "slug": "foil-forge",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5707,7 +4233,6 @@
    "category": "Import & export",
    "slug": "fusion-import",
    "icon": "icons/fusion-import.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5786,7 +4311,6 @@
    "category": "Gears & motion",
    "slug": "gearlab-configurator",
    "icon": "icons/gearlab-configurator.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5831,7 +4355,6 @@
    "category": "Other",
    "slug": "geometry-selector",
    "icon": "icons/geometry-selector.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5879,7 +4402,6 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "solidcraft-gridfinity",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5924,7 +4446,6 @@
    "category": "Hardware & fasteners",
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -5974,7 +4495,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/trentster/inlay-fit",
    "slug": "inlay-fit",
    "icon": "icons/inlay-fit.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6017,7 +4537,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "solidcraft-ipt-native",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6066,7 +4585,6 @@
    "has_topic": true,
    "category": "Hardware & fasteners",
    "slug": "jis-hex-bolt",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6124,7 +4642,6 @@
    "category": "Other",
    "slug": "ks-asme-piping",
    "icon": "icons/ks-asme-piping.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6181,7 +4698,6 @@
    "category": "Hardware & fasteners",
    "slug": "ks-jis-ifx",
    "icon": "icons/ks-jis-ifx.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6227,7 +4743,6 @@
    "has_topic": false,
    "category": "CNC, laser & tubes",
    "slug": "solidcraft-laserjoints",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6293,7 +4808,6 @@
    "category": "Gears & motion",
    "slug": "laser-box",
    "icon": "icons/laser-box.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6361,7 +4875,6 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "laser-box-en",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6412,7 +4925,6 @@
    "has_topic": false,
    "category": "CNC, laser & tubes",
    "slug": "laser-box-export",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6460,7 +4972,6 @@
    "has_topic": false,
    "category": "CNC, laser & tubes",
    "slug": "laser-box-export-en",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6503,7 +5014,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/liquid-craft",
    "slug": "liquid-craft",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6555,7 +5065,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/luwi8011/mcmaster",
    "slug": "mcmaster",
    "icon": "icons/mcmaster.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6603,7 +5112,6 @@
    "category": "Modeling tools",
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/mcp-plus",
    "slug": "mcp-plus",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6650,7 +5158,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/lamassafa/mesh-to-panels",
    "slug": "mesh-to-panels",
    "icon": "icons/mesh-to-panels.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6703,7 +5210,6 @@
    "category": "Import & export",
    "slug": "milestone",
    "icon": "icons/milestone.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6750,7 +5256,6 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/withshalom/nc1-exporter",
    "slug": "nc1-exporter",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6794,7 +5299,6 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/withshalom/nc1-importer",
    "slug": "nc1-importer",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6850,7 +5354,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/nomenclature",
    "slug": "nomenclature",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6902,7 +5405,6 @@
    "category": "Other",
    "slug": "notes-panel",
    "icon": "icons/notes-panel.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6945,7 +5447,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "obj-cage-importer",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -6990,7 +5491,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mistermaker/for-scale",
    "slug": "for-scale",
    "icon": "icons/for-scale.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7037,7 +5537,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mistermaker/oprp",
    "slug": "oprp",
    "icon": "icons/oprp.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7080,7 +5579,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "planetary-gear",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7127,7 +5625,6 @@
    "category": "Other",
    "workshop": "https://workshop.solidcraft.io/plugin/kjkroeker/print-sketch",
    "slug": "print-sketch",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7173,7 +5670,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/rain",
    "slug": "rain",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7216,7 +5712,6 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/rgb-wave",
    "slug": "rgb-wave",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7260,7 +5755,6 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/vcmystic/self-forming-threads",
    "slug": "self-forming-threads",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7321,7 +5815,6 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/luwi8011/sendcutsend",
    "slug": "sendcutsend",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7371,7 +5864,6 @@
    "category": "Other",
    "workshop": "https://workshop.solidcraft.io/plugin/depixel8/skadis",
    "slug": "skadis-board",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7417,7 +5909,6 @@
    "category": "Other",
    "slug": "skadis-enabler",
    "icon": "icons/skadis-enabler.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7461,7 +5952,6 @@
    "category": "Other",
    "slug": "skadis-hooks",
    "icon": "icons/skadis-hooks.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7505,7 +5995,6 @@
    "category": "Other",
    "slug": "snap-fit-pins",
    "icon": "icons/snap-fit-pins.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7554,7 +6043,6 @@
    "category": "Hardware & fasteners",
    "slug": "snap-fit-generator",
    "icon": "icons/snap-fit-generator.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7600,7 +6088,6 @@
    "looks": true,
    "category": "Themes & looks",
    "slug": "cat-chases-mouse",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCat&plugin=SolidCat+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsc-cat%29",
@@ -7641,7 +6128,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/yassine/solidcraft-sprockets",
    "slug": "solidcraft-sprockets",
    "icon": "icons/solidcraft-sprockets.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7689,7 +6175,6 @@
    "category": "Other",
    "workshop": "https://workshop.solidcraft.io/plugin/3forzing/studio-showcase",
    "slug": "studio-showcase",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7736,7 +6221,6 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/markusreichart/teardrop-holes",
    "slug": "teardrop-holes",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7794,7 +6278,6 @@
    "has_topic": true,
    "category": "Other",
    "slug": "versions-panel",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7841,7 +6324,6 @@
    "category": "Shapes & patterns",
    "slug": "voronoi-holes",
    "icon": "icons/voronoi-holes.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7888,7 +6370,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "zahnrad",
-   "checked": null,
    "tested": {
     "label": "✓ Runs in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7933,7 +6414,6 @@
    "category": "Import & export",
    "slug": "solidcraft-osd-import",
    "icon": "icons/solidcraft-osd-import.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -7976,7 +6456,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "solidcraft-frame",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -8021,7 +6500,6 @@
    "category": "Other",
    "slug": "solidcraft-osd",
    "icon": "icons/solidcraft-osd.svg",
-   "checked": null,
    "tested": {
     "label": "✓ Loads in SolidCraft 0.65.0",
     "date": "2026-12-15",
@@ -8071,7 +6549,6 @@
    "category": "Gears & motion",
    "slug": "carvepath-exporter",
    "icon": "icons/carvepath-exporter.svg",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Export+G-code&plugin=Export+G-code+%28https%3A%2F%2Fgithub.com%2FCAMCarve%2FCarvepath%2Ftree%2Fmain%2Fpackaging%2Fexporter%29",
@@ -8114,7 +6591,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "lattice",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Lattice+Generator&plugin=Lattice+Generator+%28https%3A%2F%2Fgithub.com%2FFrosty-Eldin%2FSolidcraft-lattice%29",
@@ -8170,7 +6646,6 @@
    "category": "Workflow",
    "slug": "atelier-pdm",
    "icon": "icons/atelier-pdm.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -8209,7 +6684,6 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "solidcraft-gridfinity-generator",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Builder&plugin=Gridfinity+Builder+%28https%3A%2F%2Fgithub.com%2FXusr404%2Fsolidcraft-gridfinity-generator%29",
@@ -8262,7 +6736,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "mechvane-checks",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Design+checks&plugin=Mechvane%3A+Design+checks+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%29",
@@ -8295,7 +6768,6 @@
    "has_topic": false,
    "category": "Aero & marine",
    "slug": "solidcraft-views",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Model+from+Views&plugin=Model+from+Views+%28https%3A%2F%2Fgithub.com%2FCyber-Tec-3D%2Fsolidcraft-views%29",
@@ -8338,7 +6810,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "pannello-vincoli",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+PropertyManager&plugin=PropertyManager+%28https%3A%2F%2Fgithub.com%2FAngelinooo%2Fsolidcraft-propertymanager-plugin%2Ftree%2Fmain%2Fsource%29",
@@ -8374,7 +6845,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "solidworks-file-import",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: a folder",
@@ -8411,7 +6881,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "attractor-pattern",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Attractor+pattern&plugin=Attractor+pattern+%28https%3A%2F%2Fgithub.com%2Fjamescarruthers%2Fattractor_pattern_solidcraft%29",
@@ -8444,7 +6913,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "probe",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Command+probe&plugin=Command+probe+%28https%3A%2F%2Fgithub.com%2Fglitchau%2Fstl-rebuild-solidcraft%2Ftree%2Fmaster%2Ftools%2Fprobe%29",
@@ -8477,7 +6945,6 @@
    "has_topic": false,
    "category": "Modeling tools",
    "slug": "edge-path-sweep",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Edge+Path+%26+Sweep&plugin=Edge+Path+%26+Sweep+%28https%3A%2F%2Fgithub.com%2FGaryMoFS%2Fsolidcraft-edge-path-sweep%29",
@@ -8511,7 +6978,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "helical-sketch",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Helical+Sketch+Generator&plugin=Helical+Sketch+Generator+%28https%3A%2F%2Fgithub.com%2FGaryMoFS%2Fsolidcraft-helical-sketch%29",
@@ -8544,7 +7010,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "kelvin-voronoi-lattice",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Kelvin+%2F+Voronoi+Lattice&plugin=Kelvin+%2F+Voronoi+Lattice+%28https%3A%2F%2Fgithub.com%2Froharspp-ux%2Fkelvin-voronoi-lattice%29",
@@ -8577,7 +7042,6 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "osvac-generator",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+osVAC+Adapter+Generator&plugin=osVAC+Adapter+Generator+%28https%3A%2F%2Fgithub.com%2Fansgarhimmel%2Fsolidcraft-osvac-generator%2Ftree%2Fmain%2Fosvac-generator%29",
@@ -8643,7 +7107,6 @@
    "category": "Aero & marine",
    "slug": "part-numbers",
    "icon": "icons/part-numbers.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -8686,7 +7149,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "stl-rebuild",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -8723,7 +7185,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "acis-exporter",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ACIS+Exporter&plugin=ACIS+Exporter+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Facis-export-plugin%2Ftree%2Fmain%2Facis-exporter%29",
@@ -8756,7 +7217,6 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "acis-importer",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ACIS+Importer&plugin=ACIS+Importer+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Facis-import-plugin%2Ftree%2Fmain%2Facis-importer%29",
@@ -8795,7 +7255,6 @@
    "workshop": "https://workshop.solidcraft.io/plugin/dduniverse/airfoil-sketch",
    "slug": "airfoil-sketch",
    "icon": "icons/airfoil-sketch.svg",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Airfoil+Sketch&plugin=Airfoil+Sketch+%28https%3A%2F%2Fgithub.com%2FVasileAmbreaj%2FSolidcraft_Airfoil_Sketch%2Ftree%2Fmain%2Fairfoil-sketch%29",
@@ -8838,7 +7297,6 @@
    "category": "Import & export",
    "slug": "autodesk-import-3detalki",
    "icon": "icons/autodesk-import-3detalki.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: a folder",
@@ -8877,7 +7335,6 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "solidcraft-stl-export",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -8914,7 +7371,6 @@
    "example": "https://docs.solidcraft.io/dev/plugins.html",
    "category": "Examples",
    "slug": "box-importer",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Box+Importer&plugin=Box+Importer+%28https%3A%2F%2Fgithub.com%2Ftangency-labs%2Fsolidcraft%2Ftree%2Fmain%2Fdocs%2Fbook%2Fplugin-examples%2Fbox-importer%29",
@@ -8949,7 +7405,6 @@
    "category": "CNC, laser & tubes",
    "slug": "dogbones",
    "icon": "icons/dogbones.svg",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Dogbones&plugin=Dogbones+%28https%3A%2F%2Fgithub.com%2FGaryMoFS%2Fsolidcraft-dogbones%29",
@@ -8992,7 +7447,6 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "drawer-organizer",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Drawer+Organizer&plugin=Drawer+Organizer+%28https%3A%2F%2Fgithub.com%2Fgyurko%2Fsolidcraft_storageBin_plugin%2Ftree%2Fmain%2Fpkg%2Fdrawer-organizer%29",
@@ -9026,7 +7480,6 @@
    "has_topic": false,
    "category": "Aero & marine",
    "slug": "drawing-exporter",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Drawing+Exporter&plugin=Drawing+Exporter+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fdrawing-export-plugin%2Ftree%2Fmain%2Fdrawing-exporter%29",
@@ -9059,7 +7512,6 @@
    "has_topic": false,
    "category": "Aero & marine",
    "slug": "drawing-importer",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Drawing+Importer&plugin=Drawing+Importer+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fdrawing-import-plugin%2Ftree%2Fmain%2Fdrawing-importer%29",
@@ -9095,7 +7547,6 @@
    "category": "Import & export",
    "slug": "dutchman-bluechetti",
    "icon": "icons/dutchman-bluechetti.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: a folder",
@@ -9140,7 +7591,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "edit-probe",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Edit+Probe&plugin=Edit+Probe+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Fexperiments%2Fedit-probe%2Fedit-probe%29",
@@ -9174,7 +7624,6 @@
    "category": "Gears & motion",
    "slug": "custom-gears",
    "icon": "icons/custom-gears.svg",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gear&plugin=Gear+%28https%3A%2F%2Fgithub.com%2FLevLobanov%2FSolidcraft-gears-plugin%29",
@@ -9220,7 +7669,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "gearlab-spike",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -9265,7 +7713,6 @@
    "has_topic": false,
    "category": "Gears & motion",
    "slug": "solidcraft-gear-suite",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+GM+Gear+Suite&plugin=GM+Gear+Suite+%28https%3A%2F%2Fgithub.com%2FGaryMoFS%2Fsolidcraft-gear-suite%29",
@@ -9303,7 +7750,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "go-no-go",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Go%2FNo-Go&plugin=Go%2FNo-Go+%28https%3A%2F%2Fgithub.com%2Fqsmits%2Fgo-no-go%2Ftree%2Fmaster%2Fgo-no-go%29",
@@ -9337,7 +7783,6 @@
    "category": "Gears & motion",
    "slug": "helical-gears",
    "icon": "icons/helical-gears.svg",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Helical+Gears&plugin=Helical+Gears+%28https%3A%2F%2Fgithub.com%2Ftaylorzane%2Fsolidcraft-plugins%2Ftree%2Fmain%2Fhelical-gears%2Fpackaging%29",
@@ -9370,7 +7815,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "ipt-importer",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Inventor+Part+Importer&plugin=Inventor+Part+Importer+%28https%3A%2F%2Fgithub.com%2Fslughot%2Fsolidcraft-ipt-importer%29",
@@ -9409,7 +7853,6 @@
    "example": "https://docs.solidcraft.io/dev/plugins.html",
    "category": "Examples",
    "slug": "job-list",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Job+List&plugin=Job+List+%28https%3A%2F%2Fgithub.com%2Ftangency-labs%2Fsolidcraft%2Ftree%2Fmain%2Fdocs%2Fbook%2Fplugin-examples%2Fjob-list%29",
@@ -9442,7 +7885,6 @@
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "solidcraft-luer-fitting",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Luer+Fitting&plugin=Luer+Fitting+%28https%3A%2F%2Fgithub.com%2FGaryMoFS%2Fsolidcraft-luer-fitting%29",
@@ -9477,7 +7919,6 @@
    "has_topic": true,
    "category": "Examples",
    "slug": "my-plugin",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+My+Plugin&plugin=My+Plugin+%28https%3A%2F%2Fgithub.com%2FAlpDmr%2Fsolidcraft-plugin-template%29",
@@ -9510,7 +7951,6 @@
    "has_topic": false,
    "category": "Examples",
    "slug": "my-plugin-armyofevilrobots",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+My+Plugin&plugin=My+Plugin+%28https%3A%2F%2Fgithub.com%2Farmyofevilrobots%2Fsolidcraft-plugin-test%29",
@@ -9549,7 +7989,6 @@
    "has_topic": false,
    "category": "Examples",
    "slug": "pick-probe",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Pick+Probe&plugin=Pick+Probe+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Fexperiments%2Fpick-probe%2Fpick-probe%29",
@@ -9593,7 +8032,6 @@
    "has_topic": false,
    "category": "Examples",
    "slug": "pick-probe-b",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Pick+Probe+B&plugin=Pick+Probe+B+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Fexperiments%2Fpick-probe%2Fpick-probe-b%29",
@@ -9627,7 +8065,6 @@
    "example": "https://docs.solidcraft.io/dev/plugins.html",
    "category": "Examples",
    "slug": "plate-maker",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Plate+Maker&plugin=Plate+Maker+%28https%3A%2F%2Fgithub.com%2Ftangency-labs%2Fsolidcraft%2Ftree%2Fmain%2Fdocs%2Fbook%2Fplugin-examples%2Fplate-maker%29",
@@ -9668,7 +8105,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "routecraft",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files",
@@ -9712,7 +8148,6 @@
    "category": "Shapes & patterns",
    "slug": "sheet-metal-tools",
    "icon": "icons/sheet-metal-tools.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -9754,7 +8189,6 @@
    "has_topic": false,
    "category": "Other",
    "slug": "sketch-print",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sketch+Print&plugin=Sketch+Print+%28https%3A%2F%2Fgithub.com%2Ff3d-soft%2Fprint-sketch%29",
@@ -9814,7 +8248,6 @@
    "category": "Analysis & simulation",
    "slug": "solidcraft-trivariate",
    "icon": "icons/solidcraft-trivariate.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -9861,7 +8294,6 @@
    "category": "Import & export",
    "slug": "solidcraft-dstv",
    "icon": "icons/solidcraft-dstv.svg",
-   "checked": null,
    "tested": null,
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -9897,7 +8329,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "subd-cage",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SubD+Cage+Importer&plugin=SubD+Cage+Importer+%28https%3A%2F%2Fgithub.com%2Fmbeadell%2Fsubd-modeller%2Ftree%2Fmain%2Fsolidcraft-importer%29",
@@ -9936,7 +8367,6 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "solidcraft-frame-export",
-   "checked": null,
    "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82+%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D0%B8+%D0%BA%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%B0&plugin=%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82+%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D0%B8+%D0%BA%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%B0+%28https%3A%2F%2Fgithub.com%2FArtemU1453%2FSolidCraft-Frame%2Ftree%2Fmain%2Fframe-export%29",
