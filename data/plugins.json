@@ -40,9 +40,9 @@
    "icon": "icons/dutchman.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: a folder",
@@ -213,9 +213,9 @@
     "title": "Version 0.6.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 23 of 23 runs passed. The newer version has not been checked yet."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -379,9 +379,9 @@
     "title": "Version 1.7.1 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 30 of 30 runs passed. The newer version has not been checked yet."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fgridfinity-solidcraft%29",
@@ -499,9 +499,9 @@
     "title": "Version 0.1.1 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gears&plugin=Gears+%28https%3A%2F%2Fgithub.com%2Fbherbruck%2Fsolidcraft-gears%29",
@@ -558,9 +558,9 @@
    "icon": "icons/autodesk-import.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: a folder",
@@ -620,9 +620,9 @@
    "icon": "icons/autodesk-import-patrickiel.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: a folder",
@@ -752,9 +752,9 @@
     "title": "Version 1.3.1 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 22 of 22 runs passed."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidInserts&plugin=SolidInserts+%28https%3A%2F%2Fgithub.com%2FNoOneExceptEnderk%2FSolidInserts%29",
@@ -885,9 +885,9 @@
     "title": "Version 0.3.0, checked 2026-11-30 in SolidCraft 0.52.0: 14 of 30 runs passed. Bearings and clutches are made in 1–2 s, but each one's shields or covers are still not closed solids (checked again in SolidCraft 0.52.0). Click for what was tested."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Bearings&plugin=Bearings+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-bearings%29",
@@ -1011,9 +1011,9 @@
     "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 21 of 21 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusions&plugin=Extrusions+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-extrusions%29",
@@ -1056,9 +1056,9 @@
    "slug": "gears",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gears&plugin=Gears+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftGearsPlugin%29",
@@ -1181,9 +1181,9 @@
     "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 13 of 13 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Heat-set+inserts&plugin=Heat-set+inserts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-inserts%29",
@@ -1327,9 +1327,9 @@
     "title": "Version 0.3.0 was checked 2026-11-27 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 11 of 11 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Hex+nuts&plugin=Hex+nuts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-nuts%29",
@@ -1459,9 +1459,9 @@
     "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 18 of 18 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Screws&plugin=Screws+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-screws%29",
@@ -1503,9 +1503,9 @@
    "icon": "icons/techsquid-v-wheels.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+V-wheels&plugin=V-wheels+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-v-wheels%29",
@@ -1585,9 +1585,9 @@
    "icon": "icons/carvepath.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -1645,7 +1645,11 @@
    "slug": "gridfinity-generator",
    "icon": "icons/gridfinity-generator.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
    "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
@@ -1690,9 +1694,9 @@
    "icon": "icons/revmesh.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
@@ -1753,9 +1757,9 @@
    "icon": "icons/topopt.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -1910,9 +1914,9 @@
     "title": "Version 0.15.0 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 39 of 39 runs passed. The newer version has not been checked yet."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
@@ -2236,9 +2240,9 @@
     "title": "Version 0.3.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 46 of 46 runs passed. The newer version has not been checked yet."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Custom+Threads&plugin=Custom+Threads+%28https%3A%2F%2Fgithub.com%2FSooner4500%2Fsolidcraft-custom-threads%29",
@@ -2281,9 +2285,9 @@
    "slug": "sw2sc",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidWorks+Parts+%28sw2sc%29&plugin=SolidWorks+Parts+%28sw2sc%29+%28https%3A%2F%2Fgithub.com%2Fbobthecooldad%2Fsw2sc%29",
@@ -2330,9 +2334,9 @@
    "slug": "mould-maker",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mould+Maker&plugin=Mould+Maker+%28https%3A%2F%2Fgithub.com%2FMechmoth%2Fsolidcraft-mould-maker%29",
@@ -2375,9 +2379,9 @@
    "slug": "wave-lattice-perforated-tube",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Wave-Lattice+Perforated+Tube&plugin=Wave-Lattice+Perforated+Tube+%28https%3A%2F%2Fgithub.com%2FDthgrnds%2Fwave-wall-tool%29",
@@ -2418,9 +2422,9 @@
    "slug": "solidcraft-bumpmesh",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BumpMesh+Surface+Texturing&plugin=BumpMesh+Surface+Texturing+%28https%3A%2F%2Fgithub.com%2Fzeekens%2Fsolidcraft-plugin-bumpmesh%29",
@@ -2464,9 +2468,9 @@
    "slug": "gridfinity-stuartforsyth",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Fstuartforsyth%2Fsolidcraft-gridfinity%29",
@@ -2517,9 +2521,9 @@
    "icon": "icons/curve-generator.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Curve+Generator&plugin=Curve+Generator+%28https%3A%2F%2Fgithub.com%2Ftrentster%2Fcurve-generator%29",
@@ -2688,9 +2692,9 @@
    "icon": "icons/code-maker.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Code+Maker&plugin=Code+Maker+%28https%3A%2F%2Fgithub.com%2FMMMatth%2Fsolidcraft-code-maker%29",
@@ -2765,9 +2769,9 @@
    "icon": "icons/fcam.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -2824,9 +2828,9 @@
    "icon": "icons/gears-starkhammar.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gearwright&plugin=Gearwright+%28https%3A%2F%2Fgithub.com%2FStarkhammar%2Fsolidcraft-gearwright%29",
@@ -2869,7 +2873,11 @@
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MoldCraft&plugin=MoldCraft+%28https%3A%2F%2Fgithub.com%2FCyber-Tec-3D%2Fsolidcraft-mold%29",
    "report_author": "https://github.com/Cyber-Tec-3D/solidcraft-mold/issues/new?title=MoldCraft%3A+"
@@ -2912,9 +2920,9 @@
    "icon": "icons/propellers.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Propellers&plugin=Propellers+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftPropellerPlugin%29",
@@ -3029,9 +3037,9 @@
     "title": "Version 0.2.2 was checked 2026-11-28 by tharje in SolidCraft 0.50.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 7 of 7 runs passed. The newer version has not been checked yet."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+3D+Printing+Holes&plugin=3D+Printing+Holes+%28https%3A%2F%2Fgithub.com%2FSB97%2Fsolidcraft-3d-printing-holes%29",
@@ -3073,9 +3081,9 @@
    "slug": "bearing-generator",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Bearing+Generator&plugin=Bearing+Generator+%28https%3A%2F%2Fgithub.com%2Fkaustubhg1%2Fbearing-generator%29",
@@ -3197,9 +3205,9 @@
     "title": "Version 0.4.0 was checked 2026-11-30 by tharje in SolidCraft 0.52.0: it installs, every command runs with its defaults and with real settings, it makes valid bodies you can edit, and it asks for no more than it needs. 10 of 10 runs passed."
    },
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gear+generator&plugin=Gear+generator+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-gear%29",
@@ -3243,9 +3251,9 @@
    "slug": "iso-sheet",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -3307,9 +3315,9 @@
    "icon": "icons/opengrid.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+openGrid&plugin=openGrid+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fopengrid-solidcraft%29",
@@ -3351,9 +3359,9 @@
    "slug": "stacked-bridges",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Stacked+Bridges&plugin=Stacked+Bridges+%28https%3A%2F%2Fgithub.com%2FMarkusReichart%2Fsolidcraft-stacked-bridges%29",
@@ -3442,9 +3450,9 @@
     "title": "Version 1.8.0, checked 2026-11-27 in SolidCraft 0.50.0: no runs. The latest release holds the standalone Windows program, not the SolidCraft plugin, so there is nothing to run in SolidCraft yet. Click for what was tested."
    },
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Thread+Generator&plugin=Thread+Generator+%28https%3A%2F%2Fgithub.com%2FStigern%2FSolidThreadsPlugin%29",
@@ -3488,9 +3496,9 @@
    "icon": "icons/solidcraft-airfoil.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Airfoils+%26+Wings&plugin=Airfoils+%26+Wings+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftAirfoilPlugin%29",
@@ -3532,9 +3540,9 @@
    "icon": "icons/aluminum-extrusions.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Aluminum+Extrusions&plugin=Aluminum+Extrusions+%28https%3A%2F%2Fgithub.com%2Foxidized-elias%2Fsolidcraft-plugins%2Ftree%2Fmain%2Fplugins%2Faluminum-extrusions%29",
@@ -3582,9 +3590,9 @@
    "slug": "solidcraft-aprilcube",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+AprilCube&plugin=AprilCube+%28https%3A%2F%2Fgithub.com%2Ftakuto-NA%2Fsolidcraft-aprilcube%29",
@@ -3642,9 +3650,9 @@
    "slug": "belt-builder",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BeltBuilder&plugin=BeltBuilder+%28https%3A%2F%2Fgithub.com%2FVCMystic%2FBeltBuilder%29",
@@ -3686,9 +3694,9 @@
    "icon": "icons/breakaway-supports.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Breakaway+Supports&plugin=Breakaway+Supports+%28https%3A%2F%2Fgithub.com%2Foxidized-elias%2Fsolidcraft-plugins%2Ftree%2Fmain%2Fplugins%2Fbreakaway-supports%29",
@@ -3742,9 +3750,9 @@
    "icon": "icons/casewright.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Casewright&plugin=Casewright+%28https%3A%2F%2Fgithub.com%2FStarkhammar%2Fsolidcraft-casewright%29",
@@ -3790,9 +3798,9 @@
    "icon": "icons/codemode.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
@@ -3837,9 +3845,9 @@
    "slug": "drawer-bin-planner",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Drawer+Bin+Planner&plugin=Drawer+Bin+Planner+%28https%3A%2F%2Fgithub.com%2Fmrhansen7692%2Fdrawer-bin-planner%29",
@@ -3948,9 +3956,9 @@
    "icon": "icons/filament-swatch.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Filament+Swatch&plugin=Filament+Swatch+%28https%3A%2F%2Fgithub.com%2Ftharje%2Ffilament-swatch-solidcraft%29",
@@ -4001,9 +4009,9 @@
    "icon": "icons/gear-kit.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gear+Kit&plugin=Gear+Kit+%28https%3A%2F%2Fgithub.com%2Frob089%2Fsolidcraft-gear-kit%29",
@@ -4045,9 +4053,9 @@
    "icon": "icons/heatset-insert.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Heat+Set+Inserts&plugin=Heat+Set+Inserts+%28https%3A%2F%2Fgithub.com%2Foxidized-elias%2Fsolidcraft-plugins%2Ftree%2Fmain%2Fplugins%2Fheatset-insert%2Fheatset-insert%29",
@@ -4089,9 +4097,9 @@
    "icon": "icons/igus-bearings.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+igus+Plain+Bearings&plugin=igus+Plain+Bearings+%28https%3A%2F%2Fgithub.com%2F80think%2Fsolidcraft-igus-bearings%29",
@@ -4133,9 +4141,9 @@
    "icon": "icons/infill.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Infill&plugin=Infill+%28https%3A%2F%2Fgithub.com%2FCP304%2Fsolidcraft-infill%29",
@@ -4232,9 +4240,9 @@
    "icon": "icons/linear-rails.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Linear+Rails&plugin=Linear+Rails+%28https%3A%2F%2Fgithub.com%2Foxidized-elias%2Fsolidcraft-plugins%2Ftree%2Fmain%2Fplugins%2Flinear-rails%29",
@@ -4282,9 +4290,9 @@
    "slug": "mesh-solidify",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mesh+Solidify&plugin=Mesh+Solidify+%28https%3A%2F%2Fgithub.com%2FJakeMathews%2Fmesh-solidify%29",
@@ -4331,9 +4339,9 @@
    "slug": "solidcraft-parasolid-export",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Parasolid+XT+Exporter&plugin=Parasolid+XT+Exporter+%28https%3A%2F%2Fgithub.com%2F41Opty41%2Fsolidcraft-parasolid%2Ftree%2Fmain%2Fsolidcraft-parasolid-export%29",
@@ -4379,9 +4387,9 @@
    "slug": "solidcraft-parasolid",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Parasolid+XT+Importer&plugin=Parasolid+XT+Importer+%28https%3A%2F%2Fgithub.com%2F41Opty41%2Fsolidcraft-parasolid%2Ftree%2Fmain%2Fsolidcraft-parasolid%29",
@@ -4424,9 +4432,9 @@
    "icon": "icons/shaper-origin-svg.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Shaper+Origin+SVG&plugin=Shaper+Origin+SVG+%28https%3A%2F%2Fgithub.com%2FLamassafa%2Fsolidcraft-shaper-origin-plugin%29",
@@ -4471,7 +4479,11 @@
    "category": "3D printing",
    "slug": "slablabs",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4517,9 +4529,9 @@
    "icon": "icons/spline.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Splines&plugin=Splines+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftSplinePlugin%29",
@@ -4565,9 +4577,9 @@
    "slug": "timber",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Timber&plugin=Timber+%28https%3A%2F%2Fgithub.com%2FTheCraftyAlien%2FSolidCraft-Timber-Plugin%29",
@@ -4614,9 +4626,9 @@
    "slug": "tubecraft",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+TubeCraft&plugin=TubeCraft+%28https%3A%2F%2Fgithub.com%2FJPDoesDev%2FTubeCraft%29",
@@ -4657,9 +4669,9 @@
    "slug": "button-generator",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86&plugin=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-button%29",
@@ -4713,9 +4725,9 @@
    "icon": "icons/gears-dizory.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%97%D1%83%D0%B1%D1%87%D0%B0%D1%82%D1%8B%D0%B5+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B8&plugin=%D0%97%D1%83%D0%B1%D1%87%D0%B0%D1%82%D1%8B%D0%B5+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B8+%28https%3A%2F%2Fgithub.com%2FDizory%2Fsolidcraft-gears-ru%29",
@@ -4756,9 +4768,9 @@
    "slug": "galaxy",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+360+Galaxy&plugin=360+Galaxy+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-galaxy%29",
@@ -4800,9 +4812,9 @@
    "slug": "threemf-color",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+3MF+Color+Importer&plugin=3MF+Color+Importer+%28https%3A%2F%2Fgithub.com%2Freztierk%2Fsolidcraft-3mf-color-plugin%29",
@@ -4847,9 +4859,9 @@
    "slug": "makeorbit-cnc-studio",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -4897,9 +4909,9 @@
    "slug": "makeorbit",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -4955,9 +4967,9 @@
    "icon": "icons/arcweave.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave&plugin=ArcWeave+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave%29",
@@ -5010,9 +5022,9 @@
    "icon": "icons/arcweave-export.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave+Exporter&plugin=ArcWeave+Exporter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave-export%29",
@@ -5066,9 +5078,9 @@
    "icon": "icons/cabinet-studio.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -5116,9 +5128,9 @@
    "slug": "cartouche",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Cartouche&plugin=Cartouche+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Cartouche%29",
@@ -5163,9 +5175,9 @@
    "icon": "icons/chipcam.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -5209,9 +5221,9 @@
    "slug": "christmas-snow",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Christmas+Snow&plugin=Christmas+Snow+%28https%3A%2F%2Fgithub.com%2FMisterMakerNL%2Fsc-christmas-snow%29",
@@ -5252,9 +5264,9 @@
    "slug": "christmas-tree",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Christmas+Tree&plugin=Christmas+Tree+%28https%3A%2F%2Fgithub.com%2Fbnegt%2Fsolidcraft-christmas-tree%29",
@@ -5304,9 +5316,9 @@
    "slug": "configuration-batch-exporter",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -5352,9 +5364,9 @@
    "slug": "digital-rain",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Digital+Rain&plugin=Digital+Rain+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsc-digital-rain%29",
@@ -5393,9 +5405,9 @@
    "slug": "doom",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Doom&plugin=Doom+%28https%3A%2F%2Fgithub.com%2Fbherbruck%2Fsolidcraft-doom%29",
@@ -5437,9 +5449,9 @@
    "slug": "embedded-hex-nut",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Embedded+Hex+Nut&plugin=Embedded+Hex+Nut+%28https%3A%2F%2Fgithub.com%2Fkaustubhg1%2Fembedded-hex-nut%29",
@@ -5507,9 +5519,9 @@
    "slug": "fdm-toolkit",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
@@ -5552,7 +5564,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/kjkroeker/model-importer",
    "slug": "model-importer",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+File+Importer&plugin=File+Importer+%28https%3A%2F%2Fgithub.com%2Ff3d-soft%2Fmodel-importer%29",
    "report_author": "https://github.com/f3d-soft/model-importer/issues/new?title=File+Importer%3A+"
@@ -5603,9 +5619,9 @@
    "icon": "icons/first-gear-maker.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+First+Gear+Maker&plugin=First+Gear+Maker+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Ffirst-gear-maker%29",
@@ -5649,9 +5665,9 @@
    "slug": "foil-forge",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Foil+Forge&plugin=Foil+Forge+%28https%3A%2F%2Fgithub.com%2FSuperKohl%2Ffoil-forge%29",
@@ -5693,9 +5709,9 @@
    "icon": "icons/fusion-import.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fusion+import&plugin=Fusion+import+%28https%3A%2F%2Fgithub.com%2F3Detalki%2Fsolidcraft-fusion-import%2Ftree%2Fmain%2Ffusion-import%29",
@@ -5772,9 +5788,9 @@
    "icon": "icons/gearlab-configurator.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gearlab+configurator&plugin=Gearlab+configurator+%28https%3A%2F%2Fgithub.com%2FEnergy-Quant%2FGearsLab%2Ftree%2Fmain%2Fconfigurator%29",
@@ -5817,9 +5833,9 @@
    "icon": "icons/geometry-selector.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Geometry+Selector&plugin=Geometry+Selector+%28https%3A%2F%2Fgithub.com%2Fexotsk%2Fsolidcraft-snap-fit-generator%2Ftree%2Fmain%2Fgeometry-selector%29",
@@ -5865,9 +5881,9 @@
    "slug": "solidcraft-gridfinity",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Fhaashimrehan%2Fsolidcraft-gridfinity%29",
@@ -5909,7 +5925,11 @@
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -5956,9 +5976,9 @@
    "icon": "icons/inlay-fit.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Inlay+Fit&plugin=Inlay+Fit+%28https%3A%2F%2Fgithub.com%2Ftrentster%2Finlay-fit%29",
@@ -5999,9 +6019,9 @@
    "slug": "solidcraft-ipt-native",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Inventor+IPT+Importer&plugin=Inventor+IPT+Importer+%28https%3A%2F%2Fgithub.com%2FNomis91%2Fsolidcraft-ipt-importer%29",
@@ -6048,9 +6068,9 @@
    "slug": "jis-hex-bolt",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Jis+hex+bolt&plugin=Jis+hex+bolt+%28https%3A%2F%2Fgithub.com%2Faoka2%2Fsolidcraft-jis-screws%29",
@@ -6106,9 +6126,9 @@
    "icon": "icons/ks-asme-piping.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -6163,9 +6183,9 @@
    "icon": "icons/ks-jis-ifx.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -6209,9 +6229,9 @@
    "slug": "solidcraft-laserjoints",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Laser+joints&plugin=Laser+joints+%28https%3A%2F%2Fgithub.com%2Ftimobickert%2FLaser-joints-for-Solidcraft%29",
@@ -6275,9 +6295,9 @@
    "icon": "icons/laser-box.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
@@ -6343,9 +6363,9 @@
    "slug": "laser-box-en",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
@@ -6394,9 +6414,9 @@
    "slug": "laser-box-export",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Laser-Box+Export&plugin=Laser-Box+Export+%28https%3A%2F%2Fgithub.com%2Fgbomacfly%2Fsolidcraft-laser-box%2Ftree%2Fmain%2Flaser-box-export%29",
@@ -6442,9 +6462,9 @@
    "slug": "laser-box-export-en",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Laser-Box+Export+%28English%29&plugin=Laser-Box+Export+%28English%29+%28https%3A%2F%2Fgithub.com%2Fgbomacfly%2Fsolidcraft-laser-box%2Ftree%2Fmain%2Flaser-box-export-en%29",
@@ -6485,9 +6505,9 @@
    "slug": "liquid-craft",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Liquid+Craft&plugin=Liquid+Craft+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-liquid-craft%29",
@@ -6537,9 +6557,9 @@
    "icon": "icons/mcmaster.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -6584,7 +6604,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/daggerdude42/mcp-plus",
    "slug": "mcp-plus",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MCP+Plus&plugin=MCP+Plus+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-mcp-plus%29",
    "report_author": "https://github.com/dudedagger42/solidcraft-mcp-plus/issues/new?title=MCP+Plus%3A+"
@@ -6628,9 +6652,9 @@
    "icon": "icons/mesh-to-panels.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
@@ -6681,9 +6705,9 @@
    "icon": "icons/milestone.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -6728,9 +6752,9 @@
    "slug": "nc1-exporter",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+NC1+%28DSTV%29+Exporter&plugin=NC1+%28DSTV%29+Exporter+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fnc1-export-plugin%29",
@@ -6772,9 +6796,9 @@
    "slug": "nc1-importer",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+NC1+%28DSTV%29+Importer&plugin=NC1+%28DSTV%29+Importer+%28https%3A%2F%2Fgithub.com%2FDraftCraft-DEV%2Fnc1-import-plugin%29",
@@ -6827,7 +6851,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/nomenclature",
    "slug": "nomenclature",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Nomenclature&plugin=Nomenclature+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Nomenclature%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/issues/new?title=Nomenclature%3A+"
@@ -6876,9 +6904,9 @@
    "icon": "icons/notes-panel.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Notes+Manager&plugin=Notes+Manager+%28https%3A%2F%2Fgithub.com%2FTerhiman%2Fsolidcraft-notes-panel-plugin%29",
@@ -6919,9 +6947,9 @@
    "slug": "obj-cage-importer",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OBJ+Cage+Importer&plugin=OBJ+Cage+Importer+%28https%3A%2F%2Fgithub.com%2FAlpDmr%2Fobj-cage-importer%29",
@@ -6964,9 +6992,9 @@
    "icon": "icons/for-scale.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Opensourcecad.nl+For+scale+plugin&plugin=Opensourcecad.nl+For+scale+plugin+%28https%3A%2F%2Fgithub.com%2FMisterMakerNL%2Fsolidcraft-for-scale%29",
@@ -7011,9 +7039,9 @@
    "icon": "icons/oprp.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OpensourceCad.nl+Pattern+recognition+Plugin+%28OPRP%29&plugin=OpensourceCad.nl+Pattern+recognition+Plugin+%28OPRP%29+%28https%3A%2F%2Fgithub.com%2FMisterMakerNL%2FOpenSourceCAD.nl-Pattern-Finder%29",
@@ -7054,9 +7082,9 @@
    "slug": "planetary-gear",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Planetary+gear&plugin=Planetary+gear+%28https%3A%2F%2Fgithub.com%2Fbarry941105-ctrl%2FSolidcraft-planetary-gear-0.1.2%29",
@@ -7101,9 +7129,9 @@
    "slug": "print-sketch",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files",
@@ -7147,9 +7175,9 @@
    "slug": "rain",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Rain+on+the+Window&plugin=Rain+on+the+Window+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-rain%29",
@@ -7190,9 +7218,9 @@
    "slug": "rgb-wave",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+RGB+Wave&plugin=RGB+Wave+%28https%3A%2F%2Fgithub.com%2Fdudedagger42%2Fsolidcraft-rgb-wave%29",
@@ -7234,9 +7262,9 @@
    "slug": "self-forming-threads",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Self-Forming+Threads&plugin=Self-Forming+Threads+%28https%3A%2F%2Fgithub.com%2FVCMystic%2FSelfFormingThreadsAddon%29",
@@ -7295,9 +7323,9 @@
    "slug": "sendcutsend",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -7345,9 +7373,9 @@
    "slug": "skadis-board",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SKADIS+Board+Generator&plugin=SKADIS+Board+Generator+%28https%3A%2F%2Fgithub.com%2Fwinctrlaltdel%2Fsolidcraft-skadis-plugin%29",
@@ -7391,9 +7419,9 @@
    "icon": "icons/skadis-enabler.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sk%C3%A5dis+Enabler&plugin=Sk%C3%A5dis+Enabler+%28https%3A%2F%2Fgithub.com%2Fbenoitjadinon%2Fskadis-enabler%29",
@@ -7435,9 +7463,9 @@
    "icon": "icons/skadis-hooks.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SK%C3%85DIS+Hooks&plugin=SK%C3%85DIS+Hooks+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FSkadis%2520hook%2Fskadis-hooks%29",
@@ -7479,9 +7507,9 @@
    "icon": "icons/snap-fit-pins.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Snap+Fit+Pins&plugin=Snap+Fit+Pins+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FSnap%2520fits%2Fsnap-fit-pins%29",
@@ -7528,9 +7556,9 @@
    "icon": "icons/snap-fit-generator.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Snap-Fit+Generator&plugin=Snap-Fit+Generator+%28https%3A%2F%2Fgithub.com%2Fexotsk%2Fsolidcraft-snap-fit-generator%2Ftree%2Fmain%2Fsnap-fit-generator%29",
@@ -7615,9 +7643,9 @@
    "icon": "icons/solidcraft-sprockets.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sprockets&plugin=Sprockets+%28https%3A%2F%2Fgithub.com%2FYassine1120%2Fsolidcraft-sprockets%29",
@@ -7663,9 +7691,9 @@
    "slug": "studio-showcase",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -7710,9 +7738,9 @@
    "slug": "teardrop-holes",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Teardrop+Holes&plugin=Teardrop+Holes+%28https%3A%2F%2Fgithub.com%2FMarkusReichart%2Fsolidcraft-teardrop-holes%29",
@@ -7768,9 +7796,9 @@
    "slug": "versions-panel",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
    },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
@@ -7815,9 +7843,9 @@
    "icon": "icons/voronoi-holes.svg",
    "checked": null,
    "tested": {
-    "label": "✓ Loads in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Voronoi+Holes&plugin=Voronoi+Holes+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FVoronoi%2Fvoronoi-holes%29",
@@ -7862,9 +7890,9 @@
    "slug": "zahnrad",
    "checked": null,
    "tested": {
-    "label": "✓ Runs in SolidCraft 0.64.0",
-    "date": "2026-12-14",
-    "title": "Tested 2026-12-14 on Linux: SolidCraft 0.64.0 loaded this release and ran every command with its default values."
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
    },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Zahnrad-Generator&plugin=Zahnrad-Generator+%28https%3A%2F%2Fgithub.com%2FColpa1972%2Fzahnrad-gear-generator%29",
@@ -7906,7 +7934,11 @@
    "slug": "solidcraft-osd-import",
    "icon": "icons/solidcraft-osd-import.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%98%D0%BC%D0%BF%D0%BE%D1%80%D1%82+OSD&plugin=%D0%98%D0%BC%D0%BF%D0%BE%D1%80%D1%82+OSD+%28https%3A%2F%2Fgithub.com%2Fanzory%2Fsolidcraft-osd%2Ftree%2Fmain%2Fimporter%29",
    "report_author": "https://github.com/anzory/solidcraft-osd/issues/new?title=%D0%98%D0%BC%D0%BF%D0%BE%D1%80%D1%82+OSD%3A+"
@@ -7945,7 +7977,11 @@
    "category": "Other",
    "slug": "solidcraft-frame",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%9A%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%BD%D0%BE%D0%B5+%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE&plugin=%D0%9A%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%BD%D0%BE%D0%B5+%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE+%28https%3A%2F%2Fgithub.com%2FArtemU1453%2FSolidCraft-Frame%2Ftree%2Fmain%2Fframe-house%29",
    "report_author": "https://github.com/ArtemU1453/SolidCraft-Frame/issues/new?title=%D0%9A%D0%B0%D1%80%D0%BA%D0%B0%D1%81%D0%BD%D0%BE%D0%B5+%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%3A+"
@@ -7986,7 +8022,11 @@
    "slug": "solidcraft-osd",
    "icon": "icons/solidcraft-osd.svg",
    "checked": null,
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-15",
+    "title": "Tested 2026-12-15 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82+OSD&plugin=%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82+OSD+%28https%3A%2F%2Fgithub.com%2Fanzory%2Fsolidcraft-osd%29",
    "report_author": "https://github.com/anzory/solidcraft-osd/issues/new?title=%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82+OSD%3A+"
