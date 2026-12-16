@@ -2360,7 +2360,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pozek/ball-chain-lab",
    "slug": "ball-chain-lab",
    "icon": "icons/ball-chain-lab.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Ball+Chain+Lab&plugin=Ball+Chain+Lab+%28https%3A%2F%2Fgithub.com%2Fpozek%2Fball-chain-lab%29",
    "report_author": "https://github.com/pozek/ball-chain-lab/issues/new?title=Ball+Chain+Lab%3A+"
@@ -6435,7 +6439,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "sw2sc-next",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
