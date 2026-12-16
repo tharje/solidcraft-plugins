@@ -247,7 +247,7 @@
     "build-ring",
     "build-lid"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.66.0",
    "tested": "2026-12-16"
   },
@@ -305,7 +305,7 @@
    "tested": "2026-12-16"
   },
   "fdm-toolkit": {
-   "entries": 27,
+   "entries": 29,
    "loads": true,
    "ran": [
     "reset-sizes",
@@ -322,7 +322,7 @@
     "hose-barb",
     "language"
    ],
-   "release": "v0.22.0",
+   "release": "v0.23.0",
    "solidcraft": "0.66.0",
    "tested": "2026-12-16"
   },
@@ -581,10 +581,10 @@
    "tested": "2026-12-16"
   },
   "hackbricks": {
-   "entries": 19,
+   "entries": 22,
    "loads": true,
    "ran": [],
-   "release": "v0.7.11",
+   "release": "v0.8.5",
    "skipped": "asks for permissions",
    "solidcraft": "0.66.0",
    "tested": "2026-12-16"
@@ -958,8 +958,27 @@
    "entries": 32,
    "loads": true,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.7.0",
    "skipped": "asks for permissions",
+   "solidcraft": "0.66.0",
+   "tested": "2026-12-16"
+  },
+  "shop-sheets": {
+   "entries": 4,
+   "loads": true,
+   "ran": [],
+   "release": "v0.3.1",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.66.0",
+   "tested": "2026-12-16"
+  },
+  "sign-maker": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "create-sign"
+   ],
+   "release": "v0.5.0",
    "solidcraft": "0.66.0",
    "tested": "2026-12-16"
   },

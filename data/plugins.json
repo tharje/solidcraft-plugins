@@ -2190,7 +2190,11 @@
    "category": "Shapes & patterns",
    "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker",
    "slug": "sign-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sign+Maker&plugin=Sign+Maker+%28https%3A%2F%2Fgithub.com%2Fpostmanpat-303%2FSignMaker-for-SolidCraft%29",
    "report_author": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/issues/new?title=Sign+Maker%3A+"
@@ -2882,7 +2886,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyprien/hackbricks",
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4160,7 +4168,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/gundestrup/din168",
    "slug": "din168",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+DIN+168+Glass+Threads&plugin=DIN+168+Glass+Threads+%28https%3A%2F%2Fgithub.com%2Fgundestrup%2Fsolidcraft-DIN168-plugin%29",
    "report_author": "https://github.com/gundestrup/solidcraft-DIN168-plugin/issues/new?title=DIN+168+Glass+Threads%3A+"
@@ -4315,7 +4327,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/issues/new?title=FDM+Toolkit%3A+"
@@ -6167,7 +6183,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/loganrf/shipshape",
    "slug": "shipshape",
    "icon": "icons/shipshape.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -6213,7 +6233,11 @@
    "has_topic": false,
    "category": "Woodworking",
    "slug": "shop-sheets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.66.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
