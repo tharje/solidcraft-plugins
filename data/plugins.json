@@ -536,7 +536,11 @@
    "has_topic": true,
    "category": "Gears & motion",
    "slug": "gears",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gears&plugin=Gears+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftGearsPlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftGearsPlugin/issues/new?title=Gears%3A+"
@@ -892,7 +896,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1599,7 +1607,11 @@
    "category": "Gears & motion",
    "slug": "gears-starkhammar",
    "icon": "icons/gears-starkhammar.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gearwright&plugin=Gearwright+%28https%3A%2F%2Fgithub.com%2FStarkhammar%2Fsolidcraft-gearwright%29",
    "report_author": "https://github.com/Starkhammar/solidcraft-gearwright/issues/new?title=Gearwright%3A+"
@@ -1685,7 +1697,11 @@
    "category": "Aero & marine",
    "slug": "propellers",
    "icon": "icons/propellers.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Propellers&plugin=Propellers+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftPropellerPlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftPropellerPlugin/issues/new?title=Propellers%3A+"
@@ -2695,7 +2711,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/qsmits/go-no-go",
    "slug": "go-no-go",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Go%2FNo-Go&plugin=Go%2FNo-Go+%28https%3A%2F%2Fgithub.com%2FJule-Labs%2Fgo-no-go%29",
    "report_author": "https://github.com/Jule-Labs/go-no-go/issues/new?title=Go%2FNo-Go%3A+"
@@ -2755,7 +2775,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyprien/hackbricks",
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -3168,7 +3192,11 @@
    "category": "Other",
    "slug": "spline",
    "icon": "icons/spline.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Splines&plugin=Splines+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftSplinePlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftSplinePlugin/issues/new?title=Splines%3A+"
@@ -3703,7 +3731,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pozek/ball-chain-lab",
    "slug": "ball-chain-lab",
    "icon": "icons/ball-chain-lab.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Ball+Chain+Lab&plugin=Ball+Chain+Lab+%28https%3A%2F%2Fgithub.com%2Fpozek%2Fball-chain-lab%29",
    "report_author": "https://github.com/pozek/ball-chain-lab/issues/new?title=Ball+Chain+Lab%3A+"
@@ -3804,7 +3836,11 @@
    "category": "Woodworking",
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/cartouche",
    "slug": "cartouche",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Cartouche&plugin=Cartouche+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Cartouche%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Cartouche/issues/new?title=Cartouche%3A+"
@@ -4076,7 +4112,11 @@
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "din168",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+DIN+168+Glass+Threads&plugin=DIN+168+Glass+Threads+%28https%3A%2F%2Fgithub.com%2Fgundestrup%2Fsolidcraft-DIN168-plugin%29",
    "report_author": "https://github.com/gundestrup/solidcraft-DIN168-plugin/issues/new?title=DIN+168+Glass+Threads%3A+"
@@ -5395,7 +5435,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/philsx/mise-a-plat-cnc",
    "slug": "mise-a-plat-cnc",
    "icon": "icons/mise-a-plat-cnc.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -5535,7 +5579,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/nomenclature",
    "slug": "nomenclature",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Nomenclature&plugin=Nomenclature+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Nomenclature%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/issues/new?title=Nomenclature%3A+"
@@ -6072,7 +6120,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/loganrf/shipshape",
    "slug": "shipshape",
    "icon": "icons/shipshape.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.65.0",
+    "date": "2026-12-16",
+    "title": "Tested 2026-12-16 on Linux: SolidCraft 0.65.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
