@@ -499,7 +499,7 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.22.1",
+   "release": "v0.22.2",
    "solidcraft": "0.66.0",
    "tested": "2026-12-17"
   },
@@ -588,6 +588,15 @@
    "skipped": "asks for permissions",
    "solidcraft": "0.66.0",
    "tested": "2026-12-16"
+  },
+  "hand-bend-relief": {
+   "entries": 0,
+   "error": "ValueError: no plugin.json in the zip",
+   "loads": false,
+   "ran": [],
+   "release": "V0.0.66",
+   "solidcraft": "0.66.0",
+   "tested": "2026-12-17"
   },
   "heatset-insert": {
    "entries": 1,
