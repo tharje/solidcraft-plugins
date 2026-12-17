@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Lettering</title>
+  <path d="M4.56 28.36 L32.00 44.20 L32.00 49.48 L4.56 33.64 Z" fill="#b8c3cf"/>
+  <path d="M59.44 28.36 L32.00 44.20 L32.00 49.48 L59.44 33.64 Z" fill="#8e9faf"/>
+  <path d="M32.00 12.52 L59.44 28.36 L32.00 44.20 L4.56 28.36 Z" fill="#e2e8ef"/>
+  <path d="M32.00 12.52 L59.44 28.36 L59.44 33.64 L32.00 49.48 L4.56 33.64 L4.56 28.36 Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.56 28.36 L32.00 44.20 L59.44 28.36" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.46 31.89 L31.18 23.97 L35.02 26.18 L30.08 29.03 L41.60 35.69 L37.76 37.90 L26.24 31.25 L21.30 34.10 Z" fill="#236ead" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.46 27.89 L31.18 19.97 L35.02 22.18 L30.08 25.03 L41.60 31.69 L37.76 33.90 L26.24 27.25 L21.30 30.10 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
