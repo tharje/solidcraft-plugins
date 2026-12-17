@@ -16,17 +16,17 @@
     "diagnostics",
     "preview"
    ],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "solidcraft": "0.66.0",
-   "tested": "2026-12-16"
+   "tested": "2026-12-17"
   },
   "arcweave-export": {
    "entries": 4,
    "loads": true,
    "ran": [],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "solidcraft": "0.66.0",
-   "tested": "2026-12-16"
+   "tested": "2026-12-17"
   },
   "autodesk-import": {
    "entries": 2,
@@ -305,7 +305,7 @@
    "tested": "2026-12-16"
   },
   "fdm-toolkit": {
-   "entries": 29,
+   "entries": 30,
    "loads": true,
    "ran": [
     "reset-sizes",
@@ -322,9 +322,9 @@
     "hose-barb",
     "language"
    ],
-   "release": "v0.23.0",
+   "release": "v0.24.0",
    "solidcraft": "0.66.0",
-   "tested": "2026-12-16"
+   "tested": "2026-12-17"
   },
   "filament-swatch": {
    "entries": 1,
@@ -499,9 +499,9 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.22.0",
+   "release": "v0.22.1",
    "solidcraft": "0.66.0",
-   "tested": "2026-12-16"
+   "tested": "2026-12-17"
   },
   "geometry-selector": {
    "entries": 2,

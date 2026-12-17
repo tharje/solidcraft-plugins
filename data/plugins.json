@@ -1012,7 +1012,11 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-17",
+    "title": "Tested 2026-12-17 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -3728,7 +3732,11 @@
    "category": "3D printing",
    "slug": "arcweave",
    "icon": "icons/arcweave.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-17",
+    "title": "Tested 2026-12-17 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave&plugin=ArcWeave+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave%29",
    "report_author": "https://github.com/Hainlein4711/ArcWeave/issues/new?title=ArcWeave%3A+"
@@ -3778,7 +3786,11 @@
    "category": "3D printing",
    "slug": "arcweave-export",
    "icon": "icons/arcweave-export.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-17",
+    "title": "Tested 2026-12-17 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave+Exporter&plugin=ArcWeave+Exporter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave-export%29",
    "report_author": "https://github.com/Hainlein4711/ArcWeave/issues/new?title=ArcWeave+Exporter%3A+"
@@ -4316,7 +4328,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.66.0",
+    "date": "2026-12-17",
+    "title": "Tested 2026-12-17 on Linux: SolidCraft 0.66.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/issues/new?title=FDM+Toolkit%3A+"
