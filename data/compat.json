@@ -32,7 +32,7 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.4.1",
+   "release": "v0.4.2",
    "skipped": "asks for permissions",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
@@ -76,6 +76,19 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "brackets": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "l-bracket",
+    "u-saddle",
+    "z-offset",
+    "din-rail"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "breakaway-supports": {
    "entries": 1,
    "loads": true,
@@ -92,6 +105,15 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "cabinet-door": {
+   "entries": 0,
+   "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
+   "loads": false,
+   "ran": [],
+   "release": "v0.5.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "cabinet-studio": {
    "entries": 11,
    "loads": true,
@@ -105,7 +127,7 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "0.7.0",
+   "release": "0.11.1",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -270,10 +292,10 @@
    "tested": "2026-12-18"
   },
   "easypdm": {
-   "entries": 5,
+   "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v26.12.17",
+   "release": "v26.12.18",
    "skipped": "asks for permissions",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
@@ -286,12 +308,57 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "enclosures": {
+   "entries": 3,
+   "loads": true,
+   "ran": [
+    "split-box",
+    "snap-box",
+    "din-enclosure"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "euro-hinge": {
+   "entries": 0,
+   "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
+   "loads": false,
+   "ran": [],
+   "release": "v0.8.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "extrusion-kit": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "end-cap",
+    "corner-bracket",
+    "t-nut",
+    "cable-clip"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "fcam": {
    "entries": 32,
    "loads": true,
    "ran": [],
    "release": "v0.62.0",
    "skipped": "asks for permissions",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "fdm-mounts": {
+   "entries": 9,
+   "loads": true,
+   "ran": [
+    "clearance",
+    "language"
+   ],
+   "release": "v0.1.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -597,7 +664,7 @@
     "part",
     "attach"
    ],
-   "release": "v0.8.6",
+   "release": "v0.8.8",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -721,12 +788,30 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "laser-slicer": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.4.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "layflat-nest": {
    "entries": 6,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
    "skipped": "asks for permissions",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "lightbox": {
+   "entries": 0,
+   "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
+   "loads": false,
+   "ran": [],
+   "release": "v0.5.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -800,7 +885,7 @@
     "all-rules",
     "select-finding"
    ],
-   "release": "v0.1.4",
+   "release": "v0.1.5",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -878,7 +963,7 @@
     "include-all",
     "exclude-all"
    ],
-   "release": "0.7.0",
+   "release": "0.12.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -929,6 +1014,14 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "pinhole": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.4.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "planetary-gear": {
    "entries": 1,
    "loads": true,
@@ -956,6 +1049,19 @@
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
+  "rack-maker": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "blank-panel",
+    "keystone-panel",
+    "shelf-tray",
+    "rack-ears"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
   "rain": {
    "entries": 0,
    "loads": true,
@@ -968,7 +1074,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.11.0",
+   "release": "v0.12.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -1015,10 +1121,10 @@
    "tested": "2026-12-18"
   },
   "shop-sheets": {
-   "entries": 5,
+   "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v0.5.0",
+   "release": "v0.6.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
@@ -1108,7 +1214,7 @@
    "ran": [
     "design"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -1161,11 +1267,10 @@
    "tested": "2026-12-18"
   },
   "solidcraft-honeycomb": {
-   "entries": 0,
-   "error": "error: plugin: invalid manifest field runtime.entries.generate.input_schema.x-solidcraft-preview: must be false when present",
-   "loads": false,
+   "entries": 2,
+   "loads": true,
    "ran": [],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -1288,6 +1393,23 @@
    "ran": [],
    "release": "v0.3.0",
    "skipped": "asks for permissions",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "surfacing": {
+   "entries": 0,
+   "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
+   "loads": false,
+   "ran": [],
+   "release": "v0.2.0",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "svg-coaster": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "svg-coaster-v0.1.1",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },
@@ -1418,6 +1540,18 @@
    "loads": true,
    "ran": [],
    "release": "v0.4.1",
+   "solidcraft": "0.67.1",
+   "tested": "2026-12-18"
+  },
+  "vac-adapter": {
+   "entries": 3,
+   "loads": true,
+   "ran": [
+    "coupler",
+    "flange",
+    "blast-gate"
+   ],
+   "release": "v0.1.0",
    "solidcraft": "0.67.1",
    "tested": "2026-12-18"
   },

@@ -288,7 +288,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -831,7 +835,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1312,7 +1320,11 @@
    "category": "Shapes & patterns",
    "slug": "solidcraft-honeycomb",
    "icon": "icons/solidcraft-honeycomb.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Honeycomb+%26+Hexagon+Generator&plugin=Honeycomb+%26+Hexagon+Generator+%28https%3A%2F%2Fgithub.com%2FXusr404%2Fsolidcraft-honeycomb-plugin%29",
    "report_author": "https://github.com/Xusr404/solidcraft-honeycomb-plugin/issues/new?title=Honeycomb+%26+Hexagon+Generator%3A+"
@@ -1643,7 +1655,11 @@
    "category": "Hardware & fasteners",
    "slug": "mechvane-checks",
    "icon": "icons/mechvane-checks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Design+checks&plugin=Mechvane%3A+Design+checks+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Design+checks%3A+"
@@ -1831,7 +1847,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pawelcel/easypdm",
    "slug": "easypdm",
    "icon": "icons/easypdm.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2404,7 +2424,11 @@
    "category": "Aero & marine",
    "slug": "solidcraft-airfoil",
    "icon": "icons/solidcraft-airfoil.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Airfoils+%26+Wings&plugin=Airfoils+%26+Wings+%28https%3A%2F%2Fgithub.com%2Fbbonsen%2FsolidcraftAirfoilPlugin%29",
    "report_author": "https://github.com/bbonsen/solidcraftAirfoilPlugin/issues/new?title=Airfoils+%26+Wings%3A+"
@@ -3040,7 +3064,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyprien/hackbricks",
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -3941,7 +3969,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/brackets",
    "slug": "brackets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Brackets&plugin=Brackets+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-brackets%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-brackets/issues/new?title=Brackets%3A+"
@@ -4198,7 +4230,11 @@
    "category": "Woodworking",
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/cartouche",
    "slug": "cartouche",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Cartouche&plugin=Cartouche+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Cartouche%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Cartouche/issues/new?title=Cartouche%3A+"
@@ -4603,7 +4639,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/enclosures",
    "slug": "enclosures",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Enclosures&plugin=Enclosures+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-enclosures%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-enclosures/issues/new?title=Enclosures%3A+"
@@ -4649,7 +4689,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit",
    "slug": "extrusion-kit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusion+Kit&plugin=Extrusion+Kit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-extrusion-kit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/issues/new?title=Extrusion+Kit%3A+"
@@ -4701,7 +4745,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts",
    "slug": "fdm-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Mounts+%26+Hardware&plugin=FDM+Mounts+%26+Hardware+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/issues/new?title=FDM+Mounts+%26+Hardware%3A+"
@@ -5433,7 +5481,11 @@
    "category": "CNC, laser & tubes",
    "workshop": "https://workshop.solidcraft.io/plugin/g-thn/laser-slicer",
    "slug": "laser-slicer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -6095,7 +6147,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/harryzauna/nomenclature",
    "slug": "nomenclature",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Nomenclature&plugin=Nomenclature+%28https%3A%2F%2Fgithub.com%2FPhilippe-LEV%2FSolidcraft-Nomenclature%29",
    "report_author": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/issues/new?title=Nomenclature%3A+"
@@ -6317,7 +6373,11 @@
    "category": "Other",
    "slug": "pinhole",
    "icon": "icons/pinhole.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Pinhole&plugin=Pinhole+%28https%3A%2F%2Fgithub.com%2FNils-Boldt%2Fsolidcraft-pinholes%29",
    "report_author": "https://github.com/Nils-Boldt/solidcraft-pinholes/issues/new?title=Pinhole%3A+"
@@ -6496,7 +6556,11 @@
    "category": "Gears & motion",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/rack-maker",
    "slug": "rack-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Rack+Maker&plugin=Rack+Maker+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-rack-maker%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-rack-maker/issues/new?title=Rack+Maker%3A+"
@@ -6812,7 +6876,11 @@
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/shop-sheets",
    "slug": "shop-sheets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -7304,7 +7372,11 @@
    "category": "Import & export",
    "slug": "svg-coaster",
    "icon": "icons/svg-coaster.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SVG+Coaster&plugin=SVG+Coaster+%28https%3A%2F%2Fgithub.com%2Fnldroid%2FSolidcraft-plugins%2Ftree%2Fmain%2FCoaster%2Fsvg-coaster%29",
    "report_author": "https://github.com/nldroid/Solidcraft-plugins/issues/new?title=SVG+Coaster%3A+"
@@ -7392,7 +7464,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/vac-adapter",
    "slug": "vac-adapter",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.67.1",
+    "date": "2026-12-18",
+    "title": "Tested 2026-12-18 on Linux: SolidCraft 0.67.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Vac+Adapter&plugin=Vac+Adapter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-vac-adapter%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-vac-adapter/issues/new?title=Vac+Adapter%3A+"
