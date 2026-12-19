@@ -25,7 +25,7 @@
     "diagnostics",
     "preview"
    ],
-   "release": "v0.3.1",
+   "release": "v0.4.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -33,7 +33,7 @@
    "entries": 4,
    "loads": true,
    "ran": [],
-   "release": "v0.3.1",
+   "release": "v0.4.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -86,15 +86,18 @@
    "tested": "2026-12-19"
   },
   "brackets": {
-   "entries": 4,
+   "entries": 7,
    "loads": true,
    "ran": [
     "l-bracket",
     "u-saddle",
     "z-offset",
-    "din-rail"
+    "din-rail",
+    "corner-brace",
+    "t-plate",
+    "shelf-bracket"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -136,7 +139,7 @@
    "entries": 15,
    "loads": true,
    "ran": [],
-   "release": "v1.0.0",
+   "release": "v1.3.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
@@ -304,7 +307,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.1",
+   "release": "v0.6.2",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
@@ -327,14 +330,16 @@
    "tested": "2026-12-19"
   },
   "enclosures": {
-   "entries": 3,
+   "entries": 5,
    "loads": true,
    "ran": [
     "split-box",
     "snap-box",
-    "din-enclosure"
+    "din-enclosure",
+    "sliding-lid-box",
+    "hinged-box"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -348,15 +353,18 @@
    "tested": "2026-12-19"
   },
   "extrusion-kit": {
-   "entries": 4,
+   "entries": 7,
    "loads": true,
    "ran": [
     "end-cap",
     "corner-bracket",
     "t-nut",
-    "cable-clip"
+    "cable-clip",
+    "slot-cover",
+    "joining-plate",
+    "panel-clip"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -370,18 +378,18 @@
    "tested": "2026-12-19"
   },
   "fdm-mounts": {
-   "entries": 9,
+   "entries": 11,
    "loads": true,
    "ran": [
     "clearance",
     "language"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
   "fdm-toolkit": {
-   "entries": 30,
+   "entries": 32,
    "loads": true,
    "ran": [
     "reset-sizes",
@@ -398,7 +406,7 @@
     "hose-barb",
     "language"
    ],
-   "release": "v0.24.0",
+   "release": "v0.25.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -657,7 +665,7 @@
    "tested": "2026-12-19"
   },
   "hackbricks": {
-   "entries": 21,
+   "entries": 22,
    "loads": true,
    "ran": [
     "brick-c",
@@ -678,11 +686,12 @@
     "attach-clip-m4",
     "gears",
     "spring",
+    "motors",
     "cover",
     "part",
     "attach"
    ],
-   "release": "v0.8.8",
+   "release": "v0.8.9",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -1057,6 +1066,16 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "print-wing-generator": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "generate-wing"
+   ],
+   "release": "v1.0.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-19"
+  },
   "propellers": {
    "entries": 1,
    "loads": true,
@@ -1068,15 +1087,18 @@
    "tested": "2026-12-19"
   },
   "rack-maker": {
-   "entries": 4,
+   "entries": 7,
    "loads": true,
    "ran": [
     "blank-panel",
     "keystone-panel",
     "shelf-tray",
-    "rack-ears"
+    "rack-ears",
+    "fan-panel",
+    "cable-comb",
+    "sbc-mount"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -1207,7 +1229,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.40",
+   "release": "v0.6.50",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
@@ -1268,6 +1290,17 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "solidcraft-fdm-threads": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "thread-coupon",
+    "thread-settings"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-19"
+  },
   "solidcraft-frame": {
    "entries": 1,
    "loads": true,
@@ -1294,6 +1327,14 @@
     "make-baseplate"
    ],
    "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-19"
+  },
+  "solidcraft-hole-plugs": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "hole-plugs-v0.1.2",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -1575,14 +1616,17 @@
    "tested": "2026-12-19"
   },
   "vac-adapter": {
-   "entries": 3,
+   "entries": 6,
    "loads": true,
    "ran": [
     "coupler",
     "flange",
-    "blast-gate"
+    "blast-gate",
+    "dust-cap",
+    "elbow",
+    "y-splitter"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
