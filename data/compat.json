@@ -132,6 +132,15 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "cad-git-companion": {
+   "entries": 15,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-19"
+  },
   "cartouche": {
    "entries": 2,
    "loads": true,
@@ -417,7 +426,7 @@
     "worm-wheel",
     "center-distance"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -566,7 +575,7 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.22.2",
+   "release": "v0.22.3",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -894,7 +903,7 @@
     "all-rules",
     "select-finding"
    ],
-   "release": "v0.1.5",
+   "release": "v0.1.6",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
@@ -1076,6 +1085,19 @@
    "loads": true,
    "ran": [],
    "release": "v4.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-19"
+  },
+  "relief-panels": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "facets",
+    "fins",
+    "facet-wall",
+    "fin-wall"
+   ],
+   "release": "v0.2.1",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },

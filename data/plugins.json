@@ -951,7 +951,11 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-19",
+    "title": "Tested 2026-12-19 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -1651,7 +1655,11 @@
    "category": "Hardware & fasteners",
    "slug": "mechvane-checks",
    "icon": "icons/mechvane-checks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-19",
+    "title": "Tested 2026-12-19 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Design+checks&plugin=Mechvane%3A+Design+checks+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Design+checks%3A+"
@@ -4171,7 +4179,11 @@
    "has_topic": false,
    "category": "Other",
    "slug": "cad-git-companion",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-19",
+    "title": "Tested 2026-12-19 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4986,7 +4998,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ooishoo/first-gear-maker",
    "slug": "first-gear-maker",
    "icon": "icons/first-gear-maker.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-19",
+    "title": "Tested 2026-12-19 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+First+Gear+Maker&plugin=First+Gear+Maker+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Ffirst-gear-maker%29",
    "report_author": "https://github.com/ooISHoo/solidcraft-first-gear-maker/issues/new?title=First+Gear+Maker%3A+"
@@ -6782,7 +6798,11 @@
    "has_topic": false,
    "category": "Shapes & patterns",
    "slug": "relief-panels",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-19",
+    "title": "Tested 2026-12-19 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Relief+Panels&plugin=Relief+Panels+%28https%3A%2F%2Fgithub.com%2FAlpDmr%2Frelief-panels%29",
    "report_author": "https://github.com/AlpDmr/relief-panels/issues/new?title=Relief+Panels%3A+"
