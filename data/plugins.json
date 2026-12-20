@@ -1325,7 +1325,11 @@
    "category": "Shapes & patterns",
    "slug": "solidcraft-honeycomb",
    "icon": "icons/solidcraft-honeycomb.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Honeycomb+%26+Hexagon+Generator&plugin=Honeycomb+%26+Hexagon+Generator+%28https%3A%2F%2Fgithub.com%2FXusr404%2Fsolidcraft-honeycomb-plugin%29",
    "report_author": "https://github.com/Xusr404/solidcraft-honeycomb-plugin/issues/new?title=Honeycomb+%26+Hexagon+Generator%3A+"
@@ -2902,7 +2906,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/issues/new?title=FDM+Toolkit%3A+"
@@ -3289,7 +3297,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "layflat-cix",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Layflat+CIX&plugin=Layflat+CIX+%28https%3A%2F%2Fgithub.com%2Fihartred-cpu%2Fsolidcraft-layflat-nest%2Ftree%2Fmain%2Fcix-export%29",
    "report_author": "https://github.com/ihartred-cpu/solidcraft-layflat-nest/issues/new?title=Layflat+CIX%3A+"
@@ -3337,7 +3349,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/layflat-nest",
    "slug": "layflat-nest",
    "icon": "icons/layflat-nest.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4100,7 +4116,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/brackets",
    "slug": "brackets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Brackets&plugin=Brackets+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-brackets%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-brackets/issues/new?title=Brackets%3A+"
@@ -4213,7 +4233,11 @@
    "has_topic": false,
    "category": "Other",
    "slug": "cad-git-companion",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4826,7 +4850,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/enclosures",
    "slug": "enclosures",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Enclosures&plugin=Enclosures+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-enclosures%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-enclosures/issues/new?title=Enclosures%3A+"
@@ -4876,7 +4904,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit",
    "slug": "extrusion-kit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusion+Kit&plugin=Extrusion+Kit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-extrusion-kit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/issues/new?title=Extrusion+Kit%3A+"
@@ -4930,7 +4962,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts",
    "slug": "fdm-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Mounts+%26+Hardware&plugin=FDM+Mounts+%26+Hardware+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/issues/new?title=FDM+Mounts+%26+Hardware%3A+"
@@ -5419,7 +5455,11 @@
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/hex-wall-mounts",
    "slug": "hex-wall-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Hex+Wall+Mounts&plugin=Hex+Wall+Mounts+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-hex-wall-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-hex-wall-mounts/issues/new?title=Hex+Wall+Mounts%3A+"
@@ -6264,7 +6304,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mexmox/mexmox-lochmuster",
    "slug": "mexmox-lochmuster",
    "icon": "icons/mexmox-lochmuster.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MexMox+Vent+%26+Hole+Patterns&plugin=MexMox+Vent+%26+Hole+Patterns+%28https%3A%2F%2Fgithub.com%2FMexMox%2Fmexmox-lochmuster%29",
    "report_author": "https://github.com/MexMox/mexmox-lochmuster/issues/new?title=MexMox+Vent+%26+Hole+Patterns%3A+"
@@ -6651,7 +6695,11 @@
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/opengrid-mounts",
    "slug": "opengrid-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+openGrid+%26+Underware+Mounts&plugin=openGrid+%26+Underware+Mounts+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-opengrid-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-opengrid-mounts/issues/new?title=openGrid+%26+Underware+Mounts%3A+"
@@ -7011,7 +7059,11 @@
    "category": "Gears & motion",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/rack-maker",
    "slug": "rack-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Rack+Maker&plugin=Rack+Maker+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-rack-maker%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-rack-maker/issues/new?title=Rack+Maker%3A+"
@@ -7473,7 +7525,11 @@
    "category": "Storage & organizing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/skadis-mounts",
    "slug": "skadis-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Skadis+Mounts&plugin=Skadis+Mounts+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-skadis-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-skadis-mounts/issues/new?title=Skadis+Mounts%3A+"
@@ -8012,7 +8068,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/vac-adapter",
    "slug": "vac-adapter",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Vac+Adapter&plugin=Vac+Adapter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-vac-adapter%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-vac-adapter/issues/new?title=Vac+Adapter%3A+"
@@ -8164,7 +8224,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/workshop-wall",
    "slug": "workshop-wall",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Workshop+Wall+Mounts&plugin=Workshop+Wall+Mounts+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-workshop-wall%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-workshop-wall/issues/new?title=Workshop+Wall+Mounts%3A+"

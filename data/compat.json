@@ -86,7 +86,7 @@
    "tested": "2026-12-19"
   },
   "brackets": {
-   "entries": 7,
+   "entries": 8,
    "loads": true,
    "ran": [
     "l-bracket",
@@ -95,11 +95,12 @@
     "din-rail",
     "corner-brace",
     "t-plate",
-    "shelf-bracket"
+    "shelf-bracket",
+    "desk-clamp"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "breakaway-supports": {
    "entries": 1,
@@ -139,10 +140,10 @@
    "entries": 15,
    "loads": true,
    "ran": [],
-   "release": "v1.3.0",
+   "release": "v1.3.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "cartouche": {
    "entries": 2,
@@ -339,9 +340,9 @@
     "sliding-lid-box",
     "hinged-box"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "euro-hinge": {
    "entries": 0,
@@ -353,7 +354,7 @@
    "tested": "2026-12-19"
   },
   "extrusion-kit": {
-   "entries": 7,
+   "entries": 8,
    "loads": true,
    "ran": [
     "end-cap",
@@ -362,11 +363,12 @@
     "cable-clip",
     "slot-cover",
     "joining-plate",
-    "panel-clip"
+    "panel-clip",
+    "mount-plate"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "fcam": {
    "entries": 32,
@@ -384,9 +386,9 @@
     "clearance",
     "language"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "fdm-toolkit": {
    "entries": 32,
@@ -394,7 +396,6 @@
    "ran": [
     "reset-sizes",
     "preflight",
-    "preflight-refresh",
     "preflight-gaps",
     "preflight-changed",
     "printer-profile",
@@ -406,9 +407,9 @@
     "hose-barb",
     "language"
    ],
-   "release": "v0.25.0",
+   "release": "v0.26.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "filament-swatch": {
    "entries": 1,
@@ -714,6 +715,17 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "hex-wall-mounts": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "hsw-insert",
+    "goews-tile"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "igus-bearings": {
    "entries": 1,
    "loads": true,
@@ -824,14 +836,22 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "layflat-cix": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.3.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "layflat-nest": {
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v0.2.1",
+   "release": "v0.3.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "lightbox": {
    "entries": 0,
@@ -933,6 +953,14 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "mexmox-lochmuster": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.1",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "milestone": {
    "entries": 3,
    "loads": true,
@@ -1030,6 +1058,17 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "opengrid-mounts": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "cable-channel",
+    "brick-cradle"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "oprp": {
    "entries": 3,
    "loads": true,
@@ -1087,7 +1126,7 @@
    "tested": "2026-12-19"
   },
   "rack-maker": {
-   "entries": 7,
+   "entries": 8,
    "loads": true,
    "ran": [
     "blank-panel",
@@ -1096,11 +1135,12 @@
     "rack-ears",
     "fan-panel",
     "cable-comb",
-    "sbc-mount"
+    "sbc-mount",
+    "rails"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "rain": {
    "entries": 0,
@@ -1225,6 +1265,17 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "skadis-mounts": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "hook",
+    "shelf-tray"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "slablabs": {
    "entries": 1,
    "loads": true,
@@ -1342,9 +1393,9 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "solidcraft-ipt-native": {
    "entries": 1,
@@ -1616,7 +1667,7 @@
    "tested": "2026-12-19"
   },
   "vac-adapter": {
-   "entries": 6,
+   "entries": 7,
    "loads": true,
    "ran": [
     "coupler",
@@ -1624,11 +1675,12 @@
     "blast-gate",
     "dust-cap",
     "elbow",
-    "y-splitter"
+    "y-splitter",
+    "rect-to-round"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "versions-panel": {
    "entries": 10,
@@ -1672,6 +1724,16 @@
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
+  },
+  "workshop-wall": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "french-cleat-rail"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
   },
   "zahnrad": {
    "entries": 1,
