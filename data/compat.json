@@ -1712,9 +1712,9 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.20.0",
+   "release": "v0.21.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "woodwork": {
    "entries": 18,
