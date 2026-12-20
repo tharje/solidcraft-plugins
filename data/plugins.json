@@ -900,7 +900,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1232,7 +1236,11 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "solidcraft-bumpmesh",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BumpMesh+Surface+Texturing&plugin=BumpMesh+Surface+Texturing+%28https%3A%2F%2Fgithub.com%2Fzeekens%2Fsolidcraft-plugin-bumpmesh%29",
    "report_author": "https://github.com/zeekens/solidcraft-plugin-bumpmesh/issues/new?title=BumpMesh+Surface+Texturing%3A+"
@@ -3064,7 +3072,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyprien/hackbricks",
    "slug": "hackbricks",
    "icon": "icons/hackbricks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+HackBricks&plugin=HackBricks+%28https%3A%2F%2Fgithub.com%2Fgithub-cyprien%2Fhackbricks-plugin%29",
    "report_author": "https://github.com/github-cyprien/hackbricks-plugin/issues/new?title=HackBricks%3A+"
@@ -4747,7 +4759,11 @@
    "category": "Other",
    "workshop": "https://workshop.solidcraft.io/plugin/kai/din76-freistich",
    "slug": "din76-freistich",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+DIN+76+Freistich&plugin=DIN+76+Freistich+%28https%3A%2F%2Fgithub.com%2Fschkai1978-cell%2FSolidcraft-Gewindefreistiche-DIN76%29",
    "report_author": "https://github.com/schkai1978-cell/Solidcraft-Gewindefreistiche-DIN76/issues/new?title=DIN+76+Freistich%3A+"
@@ -6331,7 +6347,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mexmox/mexmox-lochmuster",
    "slug": "mexmox-lochmuster",
    "icon": "icons/mexmox-lochmuster.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MexMox+Vent+%26+Hole+Patterns&plugin=MexMox+Vent+%26+Hole+Patterns+%28https%3A%2F%2Fgithub.com%2FMexMox%2Fmexmox-lochmuster%29",
    "report_author": "https://github.com/MexMox/mexmox-lochmuster/issues/new?title=MexMox+Vent+%26+Hole+Patterns%3A+"
@@ -7729,7 +7749,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/loopingstudio/skadis-pegs",
    "slug": "skadis-pegs",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-20",
+    "title": "Tested 2026-12-20 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sk%C3%A5dis+Pegs&plugin=Sk%C3%A5dis+Pegs+%28https%3A%2F%2Fgithub.com%2FLoopingStudio%2Fsolidcraft-skadis-pegs%29",
    "report_author": "https://github.com/LoopingStudio/solidcraft-skadis-pegs/issues/new?title=Sk%C3%A5dis+Pegs%3A+"

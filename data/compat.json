@@ -286,6 +286,14 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "din76-freistich": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.1",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "doom": {
    "entries": 0,
    "loads": true,
@@ -692,9 +700,9 @@
     "part",
     "attach"
    ],
-   "release": "v0.8.9",
+   "release": "v0.9.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "hand-bend-relief": {
    "entries": 0,
@@ -957,7 +965,7 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.1",
+   "release": "v0.2.0",
    "solidcraft": "0.68.0",
    "tested": "2026-12-20"
   },
@@ -1096,6 +1104,15 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "ppfc": {
+   "entries": 0,
+   "error": "ValueError: no plugin.json in the zip",
+   "loads": false,
+   "ran": [],
+   "release": "v1.2",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "print-sketch": {
    "entries": 1,
    "loads": true,
@@ -1167,9 +1184,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.12.0",
+   "release": "v0.13.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "rgb-wave": {
    "entries": 0,
@@ -1276,6 +1293,14 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-20"
   },
+  "skadis-pegs": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.1",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-20"
+  },
   "slablabs": {
    "entries": 1,
    "loads": true,
@@ -1337,9 +1362,9 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.1",
+   "release": "v0.7.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-20"
   },
   "solidcraft-fdm-threads": {
    "entries": 5,
@@ -1712,7 +1737,7 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.21.0",
+   "release": "v0.22.1",
    "solidcraft": "0.68.0",
    "tested": "2026-12-20"
   },
