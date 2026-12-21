@@ -265,6 +265,15 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "diamond-knurl": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "diamond-knurl-v0.4.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-21"
+  },
   "digital-rain": {
    "entries": 0,
    "loads": true,
@@ -325,10 +334,10 @@
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v26.12.18",
+   "release": "v26.12.20",
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-21"
   },
   "embedded-hex-nut": {
    "entries": 1,
@@ -394,9 +403,9 @@
     "clearance",
     "language"
    ],
-   "release": "v0.3.0",
+   "release": "v0.3.1",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-20"
+   "tested": "2026-12-21"
   },
   "fdm-toolkit": {
    "entries": 32,
@@ -656,9 +665,9 @@
     "cells-remove",
     "cells-restore"
    ],
-   "release": "v0.6.1",
+   "release": "v0.6.2",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-21"
   },
   "gridfinity-stuartforsyth": {
    "entries": 4,
@@ -844,6 +853,15 @@
    "solidcraft": "0.68.0",
    "tested": "2026-12-19"
   },
+  "lattice-generator": {
+   "entries": 3,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.1",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-21"
+  },
   "layflat-cix": {
    "entries": 1,
    "loads": true,
@@ -860,6 +878,19 @@
    "skipped": "asks for permissions",
    "solidcraft": "0.68.0",
    "tested": "2026-12-20"
+  },
+  "learn": {
+   "entries": 9,
+   "loads": true,
+   "ran": [
+    "start",
+    "watch",
+    "try",
+    "check"
+   ],
+   "release": "v0.1.1",
+   "solidcraft": "0.68.0",
+   "tested": "2026-12-21"
   },
   "lightbox": {
    "entries": 0,
@@ -1515,9 +1546,9 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v1.3.1",
+   "release": "v1.4.0",
    "solidcraft": "0.68.0",
-   "tested": "2026-12-19"
+   "tested": "2026-12-21"
   },
   "spline": {
    "entries": 1,

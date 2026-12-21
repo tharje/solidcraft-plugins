@@ -342,7 +342,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/nooneexceptenderk/solidinserts",
    "slug": "solidinserts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidInserts&plugin=SolidInserts+%28https%3A%2F%2Fgithub.com%2FNoOneExceptEnderk%2FSolidInserts%29",
    "report_author": "https://github.com/NoOneExceptEnderk/SolidInserts/issues/new?title=SolidInserts%3A+"
@@ -701,7 +705,11 @@
    "category": "Storage & organizing",
    "slug": "gridfinity-generator",
    "icon": "icons/gridfinity-generator.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
    "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
@@ -1845,7 +1853,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pawelcel/easypdm",
    "slug": "easypdm",
    "icon": "icons/easypdm.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4661,7 +4673,11 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "diamond-knurl",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -5039,7 +5055,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts",
    "slug": "fdm-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Mounts+%26+Hardware&plugin=FDM+Mounts+%26+Hardware+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/issues/new?title=FDM+Mounts+%26+Hardware%3A+"
@@ -6193,7 +6213,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/trentster/lattice-generator",
    "slug": "lattice-generator",
    "icon": "icons/lattice-generator.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -8018,7 +8042,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "learn",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
