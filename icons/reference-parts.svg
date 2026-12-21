@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Electronics Board</title>
+  <path d="M10 16 L54 16 L54 48 L10 48 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18 24 L34 24 L34 40 L18 40 Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 20 L50 20 L50 30 L40 30 Z" fill="#f1d2af" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="14" cy="20" r="1.8" fill="#e2e8ef"/>
+  <circle cx="14" cy="44" r="1.8" fill="#e2e8ef"/>
+  <circle cx="50" cy="44" r="1.8" fill="#e2e8ef"/>
+</svg>

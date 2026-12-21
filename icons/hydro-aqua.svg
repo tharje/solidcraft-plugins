@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Rim Probe Holder</title>
+  <path d="M14 48 L14 22 L34 22 L34 38 L24 38 L24 30 L22 30 L22 48 Z" fill="#b9ddf8" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <path d="M34 22 L52 22 L52 30 L34 30 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <circle cx="43" cy="26" r="2.5" fill="#e2e8ef"/>
+</svg>

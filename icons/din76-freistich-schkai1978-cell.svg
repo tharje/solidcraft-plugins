@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>DIN 76 Freistich</title>
+  <path d="M 4 10 L 26 10 L 26 54 L 4 54 Z" fill="none" stroke="currentColor" stroke-width="2.55" stroke-linejoin="round"/>
+  <path d="M 26 22 L 32 22 L 35 18.5 L 58 18.5 L 60 20.5 L 60 43.5 L 58 45.5 L 35 45.5 L 32 42 L 26 42" fill="none" stroke="currentColor" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 26 18.5 L 35 18.5 L 32 22 L 26 22 Z" fill="#c06f00"/>
+  <path d="M 26 45.5 L 35 45.5 L 32 42 L 26 42 Z" fill="#c06f00"/>
+  <path d="M 39 18.5 L 41 45.5 M 44 18.5 L 46 45.5 M 49 18.5 L 51 45.5 M 54 18.5 L 56 45.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

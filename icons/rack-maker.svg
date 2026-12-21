@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Blank Panel</title>
+  <path d="M8 20 L56 20 L56 44 L8 44 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="13" cy="26" r="2.0" fill="#e2e8ef" stroke="#34465b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="13" cy="38" r="2.0" fill="#e2e8ef" stroke="#34465b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="51" cy="26" r="2.0" fill="#e2e8ef" stroke="#34465b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="51" cy="38" r="2.0" fill="#e2e8ef" stroke="#34465b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24 26 L24 38" fill="none" stroke="#e2e8ef" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 26 L32 38" fill="none" stroke="#e2e8ef" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 26 L40 38" fill="none" stroke="#e2e8ef" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
