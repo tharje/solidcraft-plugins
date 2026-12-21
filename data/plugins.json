@@ -1487,7 +1487,11 @@
    "category": "Hardware & fasteners",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MoldCraft&plugin=MoldCraft+%28https%3A%2F%2Fgithub.com%2FCyber-Tec-3D%2Fsolidcraft-mold%29",
    "report_author": "https://github.com/Cyber-Tec-3D/solidcraft-mold/issues/new?title=MoldCraft%3A+"
@@ -1959,7 +1963,11 @@
    "category": "Gears & motion",
    "slug": "gear-generator",
    "icon": "icons/gear-generator.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gear+generator&plugin=Gear+generator+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-gear%29",
    "report_author": "https://github.com/pro-d-e-v/solidcraft-plugin-gear/issues/new?title=Gear+generator%3A+"
@@ -2308,7 +2316,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/gcodegearhead/slablabs",
    "slug": "slablabs",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2961,7 +2973,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/issues/new?title=FDM+Toolkit%3A+"
@@ -3348,7 +3364,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "layflat-cix",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Layflat+CIX&plugin=Layflat+CIX+%28https%3A%2F%2Fgithub.com%2Fihartred-cpu%2Fsolidcraft-layflat-nest%2Ftree%2Fmain%2Fcix-export%29",
    "report_author": "https://github.com/ihartred-cpu/solidcraft-layflat-nest/issues/new?title=Layflat+CIX%3A+"
@@ -3396,7 +3416,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/layflat-nest",
    "slug": "layflat-nest",
    "icon": "icons/layflat-nest.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -3713,7 +3737,11 @@
    "category": "Other",
    "slug": "button-generator",
    "icon": "icons/button-generator.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86&plugin=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86+%28https%3A%2F%2Fgithub.com%2Fpro-d-e-v%2Fsolidcraft-plugin-button%29",
    "report_author": "https://github.com/pro-d-e-v/solidcraft-plugin-button/issues/new?title=%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D0%BF%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%3A+"
@@ -4156,7 +4184,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/brackets",
    "slug": "brackets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Brackets&plugin=Brackets+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-brackets%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-brackets/issues/new?title=Brackets%3A+"
@@ -4929,7 +4961,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/enclosures",
    "slug": "enclosures",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Enclosures&plugin=Enclosures+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-enclosures%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-enclosures/issues/new?title=Enclosures%3A+"
@@ -4979,7 +5015,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit",
    "slug": "extrusion-kit",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusion+Kit&plugin=Extrusion+Kit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-extrusion-kit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/issues/new?title=Extrusion+Kit%3A+"
@@ -5033,7 +5073,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-mounts",
    "slug": "fdm-mounts",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Mounts+%26+Hardware&plugin=FDM+Mounts+%26+Hardware+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-mounts%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/issues/new?title=FDM+Mounts+%26+Hardware%3A+"
@@ -5173,7 +5217,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ooishoo/first-gear-maker",
    "slug": "first-gear-maker",
    "icon": "icons/first-gear-maker.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+First+Gear+Maker&plugin=First+Gear+Maker+%28https%3A%2F%2Fgithub.com%2FooISHoo%2Fsolidcraft-first-gear-maker%2Ftree%2Fmain%2Ffirst-gear-maker%29",
    "report_author": "https://github.com/ooISHoo/solidcraft-first-gear-maker/issues/new?title=First+Gear+Maker%3A+"
@@ -7218,7 +7266,11 @@
    "category": "Gears & motion",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/rack-maker",
    "slug": "rack-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Rack+Maker&plugin=Rack+Maker+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-rack-maker%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-rack-maker/issues/new?title=Rack+Maker%3A+"
@@ -8010,7 +8062,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "learn",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -8332,7 +8388,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/vac-adapter",
    "slug": "vac-adapter",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.68.0",
+    "date": "2026-12-21",
+    "title": "Tested 2026-12-21 on Linux: SolidCraft 0.68.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Vac+Adapter&plugin=Vac+Adapter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-vac-adapter%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-vac-adapter/issues/new?title=Vac+Adapter%3A+"
