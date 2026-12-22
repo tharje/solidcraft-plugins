@@ -72,6 +72,11 @@ class PerPluginRelease(unittest.TestCase):
 
 
 class OnePluginRepo(unittest.TestCase):
+    def test_mesh_check_viewer_is_a_printing_tool_even_with_the_model_context_protocol_topic(self):
+        self.assertEqual(update.category({"id": "mesh-check-viewer", "name": "Mesh Check Viewer",
+                                          "description": "STL check", "topics": ["model-context-protocol"]}),
+                         "3D printing")
+
     def test_a_repo_with_one_plugin_still_uses_the_latest_release(self):
         releases = [release("v2.0.0", [asset("anything.zip")], "2026-12-12T10:00:00Z", "new"),
                     release("v1.0.0", [asset("solo.zip")], "2026-11-01T10:00:00Z", "old")]

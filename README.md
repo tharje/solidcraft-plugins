@@ -31,7 +31,7 @@ and runs each of its commands with their default values, headless with `solidcra
 then says **✓ Runs in SolidCraft x.y** (every command ran) or **✓ Loads in SolidCraft x.y**
 (loaded, but its commands need something picked first, or it asks for file access or sensitive
 commands and so isn't run). Nothing is shown when it doesn't load: that may be the test's fault.
-A plugin is tested again when its release or SolidCraft's changes. The results are in
+A plugin is tested again when its release tag, zip URL or SolidCraft version changes. Results are in
 `data/compat.json`. The plugins run in a job that can't push to this repository.
 
 ## Report a problem

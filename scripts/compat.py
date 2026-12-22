@@ -5,7 +5,7 @@ For each plugin with a release zip: does SolidCraft load it (plugin.inspect), an
 commands run with its default values (plugin.run in solidcraft-cli, headless, on Linux)? A plugin
 that asks for files or sensitive command groups is only loaded, never run. A command that needs
 something picked first can't run on its own, so "loads" is no sign of a fault; the site only ever
-shows what worked. A plugin is tried again when its release or SolidCraft's changes.
+shows what worked. Retry when the release tag, zip URL or SolidCraft version changes.
 
   compat.py                 newest stable SolidCraft, downloaded into .cache/
   compat.py --build DIR     an unpacked SolidCraft build already on disk
@@ -13,6 +13,8 @@ Set GITHUB_TOKEN for a higher API rate limit.
 """
 import hashlib, io, json, os, shutil, subprocess, sys, tarfile, tempfile, time, urllib.request, zipfile
 from datetime import datetime, timezone
+
+import build_site
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -133,15 +135,15 @@ def main():
         if not rel.get("zip"):
             continue
         prev = old.get(p["slug"])
-        if prev and prev.get("release") == rel["tag"] and prev.get("solidcraft") == version:
-            results[p["slug"]] = prev
+        if build_site.same_download(prev, rel) and prev.get("solidcraft") == version:
+            results[p["slug"]] = dict(prev, zip=rel["zip"])
             continue
         print(f"{p['slug']} {rel['tag']} on SolidCraft {version}", file=sys.stderr)
         try:
             r = try_plugin(build, rel["zip"])
         except Exception as e:
             r = {"loads": False, "ran": [], "entries": 0, "error": f"{type(e).__name__}: {e}"[:300]}
-        r.update(release=rel["tag"], solidcraft=version,
+        r.update(release=rel["tag"], zip=rel["zip"], solidcraft=version,
                  tested=datetime.now(timezone.utc).strftime("%Y-%m-%d"))
         print(f"  {r}", file=sys.stderr)
         results[p["slug"]] = r
@@ -149,7 +151,6 @@ def main():
         json.dump({"solidcraft": version, "plugins": results}, f, indent=1, sort_keys=True)
         f.write("\n")
     # put the results on the cards and pages
-    import build_site
     with open(os.path.join(DATA, "plugins.json")) as f:
         data = json.load(f)
     build_site.build(data["plugins"])
