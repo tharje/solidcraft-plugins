@@ -60,11 +60,11 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.4.2",
+   "release": "v0.5.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.4.2/autodesk-import.zip"
+   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.5.0/autodesk-import.zip"
   },
   "ball-chain-lab": {
    "entries": 13,
@@ -147,6 +147,17 @@
    "tested": "2026-12-22",
    "zip": "https://github.com/Hainlein4711/solidcraft-boardgame-inserts/releases/download/v0.1.1/boardgame-inserts-0.1.1.zip"
   },
+  "box-maker": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "create"
+   ],
+   "release": "v0.2.0",
+   "solidcraft": "0.69.1",
+   "tested": "2026-12-22",
+   "zip": "https://github.com/ushakov/solidcraft-box/releases/download/v0.2.0/box-maker.zip"
+  },
   "brackets": {
    "entries": 8,
    "loads": true,
@@ -222,10 +233,10 @@
    "entries": 8,
    "loads": true,
    "ran": [],
-   "release": "v0.34.0",
+   "release": "v0.35.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/jbae-89/CableCauldron/releases/download/v0.34.0/cablecauldron-0.34.0.zip"
+   "zip": "https://github.com/jbae-89/CableCauldron/releases/download/v0.35.0/cablecauldron-0.35.0.zip"
   },
   "cad-git-companion": {
    "entries": 15,
@@ -388,11 +399,11 @@
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v0.8.0",
+   "release": "v0.9.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.8.0/cutwork-0.8.0.zip"
+   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.9.1/cutwork-0.9.1.zip"
   },
   "digital-rain": {
    "entries": 0,
@@ -469,11 +480,11 @@
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v26.12.22",
+   "release": "v26.12.23",
    "skipped": "asks for permissions",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v26.12.22/easypdm-plugin.zip"
+   "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v26.12.23/easypdm-plugin.zip"
   },
   "embedded-hex-nut": {
    "entries": 1,
@@ -769,10 +780,10 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.24.0",
+   "release": "v0.25.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.24.0/gen-design-engine-0.24.0.zip"
+   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.25.0/gen-design-engine-0.25.0.zip"
   },
   "geometry-selector": {
    "entries": 2,
@@ -1108,10 +1119,15 @@
    "zip": "https://github.com/trentster/lattice-generator/releases/download/v1.0.1/lattice-generator-1.0.1.zip"
   },
   "learn": {
-   "entries": 14,
+   "entries": 15,
    "loads": true,
    "ran": [
     "start",
+    "next",
+    "back",
+    "show",
+    "hint",
+    "why",
     "watch",
     "try",
     "mode",
@@ -1121,10 +1137,10 @@
     "add",
     "remove"
    ],
-   "release": "v0.1.6",
+   "release": "v0.1.10",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.6/learn.zip"
+   "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.10/learn.zip"
   },
   "lightbox": {
    "entries": 0,
@@ -1721,6 +1737,20 @@
    "tested": "2026-12-22",
    "zip": "https://github.com/nldroid/Solidcraft-plugins/releases/download/snap-fit-pins-v0.2.0/snap-fit-pins.zip"
   },
+  "solid-color-palet": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "auto-color",
+    "shuffle-colors",
+    "color-settings",
+    "reset-colors"
+   ],
+   "release": "v0.1.1",
+   "solidcraft": "0.69.1",
+   "tested": "2026-12-22",
+   "zip": "https://github.com/Modurion/SolidCraftColorPallet/releases/download/v0.1.1/solid-color-palet-0.1.1.zip"
+  },
   "solidcraft-3d-printing-holes": {
    "entries": 2,
    "loads": true,
@@ -1856,13 +1886,13 @@
    "zip": "https://github.com/timobickert/Laser-joints-for-Solidcraft/releases/download/Plugin/solidcraft-laserjoints.zip"
   },
   "solidcraft-mold": {
-   "entries": 3,
+   "entries": 5,
    "loads": true,
    "ran": [],
-   "release": "v0.7.0",
+   "release": "v0.8.1",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.7.0/solidcraft-mold.zip"
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.8.1/solidcraft-mold.zip"
   },
   "solidcraft-osd": {
    "entries": 2,
@@ -2032,16 +2062,16 @@
    "zip": "https://github.com/MarkusReichart/solidcraft-teardrop-holes/releases/download/v1.1.0/teardrop-holes-1.1.0.zip"
   },
   "techsquid-bearings": {
-   "entries": 4,
+   "entries": 2,
    "loads": true,
    "ran": [
     "make-bearing",
     "make-csk"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-bearings-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-bearings-0.4.0.zip"
   },
   "techsquid-extrusions": {
    "entries": 2,
@@ -2050,10 +2080,10 @@
     "make-extrusion",
     "make-t-nut"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-extrusions-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-extrusions-0.4.0.zip"
   },
   "techsquid-inserts": {
    "entries": 1,
@@ -2061,10 +2091,10 @@
    "ran": [
     "make-insert"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-inserts-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-inserts-0.4.0.zip"
   },
   "techsquid-nuts": {
    "entries": 1,
@@ -2072,10 +2102,10 @@
    "ran": [
     "make-nut"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-nuts-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-nuts-0.4.0.zip"
   },
   "techsquid-screws": {
    "entries": 1,
@@ -2083,10 +2113,10 @@
    "ran": [
     "make-screw"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-screws-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-screws-0.4.0.zip"
   },
   "techsquid-v-wheels": {
    "entries": 1,
@@ -2094,10 +2124,10 @@
    "ran": [
     "make-v-wheel"
    ],
-   "release": "v0.3.0",
+   "release": "v0.4.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22",
-   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.3.0/techsquid-v-wheels-0.3.0.zip"
+   "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-v-wheels-0.4.0.zip"
   },
   "thread-generator": {
    "entries": 0,

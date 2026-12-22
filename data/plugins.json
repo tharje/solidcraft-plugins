@@ -311,7 +311,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -449,7 +453,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-bearings",
    "icon": "icons/techsquid-bearings.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Bearings&plugin=Bearings+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-bearings%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Bearings%3A+"
@@ -489,7 +497,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-extrusions",
    "icon": "icons/techsquid-extrusions.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusions&plugin=Extrusions+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-extrusions%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Extrusions%3A+"
@@ -528,7 +540,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-inserts",
    "icon": "icons/techsquid-inserts.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Heat-set+inserts&plugin=Heat-set+inserts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-inserts%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Heat-set+inserts%3A+"
@@ -567,7 +583,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-nuts",
    "icon": "icons/techsquid-nuts.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Hex+nuts&plugin=Hex+nuts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-nuts%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Hex+nuts%3A+"
@@ -606,7 +626,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-screws",
    "icon": "icons/techsquid-screws.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Screws&plugin=Screws+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-screws%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Screws%3A+"
@@ -645,7 +669,11 @@
    "category": "Hardware & fasteners",
    "slug": "techsquid-v-wheels",
    "icon": "icons/techsquid-v-wheels.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+V-wheels&plugin=V-wheels+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-v-wheels%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=V-wheels%3A+"
@@ -990,7 +1018,11 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -1322,7 +1354,11 @@
    "category": "Hardware & fasteners",
    "slug": "cablecauldron",
    "icon": "icons/cablecauldron.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+CableCauldron&plugin=CableCauldron+%28https%3A%2F%2Fgithub.com%2Fjbae-89%2FCableCauldron%29",
    "report_author": "https://github.com/jbae-89/CableCauldron/issues/new?title=CableCauldron%3A+"
@@ -1455,7 +1491,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyber-tec/solidcraft-mold",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+MoldCraft&plugin=MoldCraft+%28https%3A%2F%2Fgithub.com%2FCyber-Tec-3D%2Fsolidcraft-mold%29",
    "report_author": "https://github.com/Cyber-Tec-3D/solidcraft-mold/issues/new?title=MoldCraft%3A+"
@@ -1982,7 +2022,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pawelcel/easypdm",
    "slug": "easypdm",
    "icon": "icons/easypdm.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2964,7 +3008,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/cutwork",
    "slug": "cutwork",
    "icon": "icons/cutwork.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4461,7 +4509,11 @@
    "category": "3D printing",
    "slug": "box-maker",
    "icon": "icons/box-maker.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Box+Maker&plugin=Box+Maker+%28https%3A%2F%2Fgithub.com%2Fushakov%2Fsolidcraft-box%29",
    "report_author": "https://github.com/ushakov/solidcraft-box/issues/new?title=Box+Maker%3A+"
@@ -9175,7 +9227,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/barrut827/solid-color-palet",
    "slug": "solid-color-palet",
    "icon": "icons/solid-color-palet.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCraft+Color+Palet&plugin=SolidCraft+Color+Palet+%28https%3A%2F%2Fgithub.com%2FModurion%2FSolidCraftColorPallet%29",
    "report_author": "https://github.com/Modurion/SolidCraftColorPallet/issues/new?title=SolidCraft+Color+Palet%3A+"
@@ -9229,7 +9285,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "learn",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCraft+Learn&plugin=SolidCraft+Learn+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsolidcraft-learn%29",
    "report_author": "https://github.com/raykholo/solidcraft-learn/issues/new?title=SolidCraft+Learn%3A+"
