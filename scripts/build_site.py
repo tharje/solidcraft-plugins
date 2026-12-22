@@ -57,13 +57,23 @@ def similar(p, plugins, i, n=6):
     return (same + rest)[:n]
 
 
+def same_download(result, release):
+    """Can this check still describe the zip offered on the card?"""
+    if not result or not release.get("zip") or result.get("release") != release.get("tag"):
+        return False
+    # Older checks have no zip URL. Keep their successes and retry their failures once.
+    if "zip" not in result:
+        return result.get("loads", False)
+    return result["zip"] == release["zip"]
+
+
 def tested(p, compat):
     """What the newest SolidCraft made of the plugin's latest release (scripts/compat.py), as the
     card's line and its tooltip, or None. Only good news is shown: a command that needs something
     picked first can't run on its own, which says nothing about whether it works."""
     c = compat.get(p["slug"])
     rel = p.get("release") or {}
-    if not c or not c.get("loads") or c.get("release") != rel.get("tag"):
+    if not same_download(c, rel) or not c.get("loads"):
         return None
     v, when = c["solidcraft"], c["tested"]
     if c.get("entries", 0) > 0 and len(c.get("ran", [])) == c["entries"]:

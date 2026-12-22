@@ -196,6 +196,7 @@ CATEGORIES = [
 CATEGORY_OF = {
     "solidcraft-aprilcube": "3D printing",
     "filament-swatch": "3D printing",
+    "mesh-check-viewer": "3D printing",
     "mesh-solidify": "3D printing",
     "helical-sketch": "Shapes & patterns",
     "iso-sheet": "Workflow",
