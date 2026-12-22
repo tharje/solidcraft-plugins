@@ -249,7 +249,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/tharje/gridfinity",
    "slug": "gridfinity",
    "icon": "icons/gridfinity.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity&plugin=Gridfinity+%28https%3A%2F%2Fgithub.com%2Ftharje%2Fgridfinity-solidcraft%29",
    "report_author": "https://github.com/tharje/gridfinity-solidcraft/issues/new?title=Gridfinity%3A+"
@@ -1013,7 +1017,11 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -1758,7 +1766,11 @@
    "category": "Hardware & fasteners",
    "slug": "mechvane-bolted",
    "icon": "icons/mechvane-bolted.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Bolted+connection&plugin=Mechvane%3A+Bolted+connection+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%2Ftree%2Fmain%2Fplugins%2Fbolted%2Fmechvane-bolted%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Bolted+connection%3A+"
@@ -1814,7 +1826,11 @@
    "category": "Hardware & fasteners",
    "slug": "mechvane-checks",
    "icon": "icons/mechvane-checks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Design+checks&plugin=Mechvane%3A+Design+checks+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%2Ftree%2Fmain%2Fplugins%2Fchecks%2Fmechvane-checks%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Design+checks%3A+"
@@ -2002,7 +2018,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/pawelcel/easypdm",
    "slug": "easypdm",
    "icon": "icons/easypdm.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2984,7 +3004,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/cutwork",
    "slug": "cutwork",
    "icon": "icons/cutwork.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4376,7 +4400,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/blender-handoff",
    "slug": "blender-handoff",
    "icon": "icons/blender-handoff.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -5486,7 +5514,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit",
    "slug": "extrusion-kit",
    "icon": "icons/extrusion-kit.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusion+Kit&plugin=Extrusion+Kit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-extrusion-kit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/issues/new?title=Extrusion+Kit%3A+"
@@ -9155,7 +9187,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "learn",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCraft+Learn&plugin=SolidCraft+Learn+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsolidcraft-learn%29",
    "report_author": "https://github.com/raykholo/solidcraft-learn/issues/new?title=SolidCraft+Learn%3A+"

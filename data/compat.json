@@ -117,7 +117,7 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
@@ -351,6 +351,15 @@
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
+  "cutwork": {
+   "entries": 6,
+   "loads": true,
+   "ran": [],
+   "release": "v0.8.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.69.1",
+   "tested": "2026-12-22"
+  },
   "digital-rain": {
    "entries": 0,
    "loads": true,
@@ -419,7 +428,7 @@
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v26.12.20",
+   "release": "v26.12.22",
    "skipped": "asks for permissions",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
@@ -468,7 +477,7 @@
     "panel-clip",
     "mount-plate"
    ],
-   "release": "v0.4.1",
+   "release": "v0.4.2",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
@@ -698,7 +707,7 @@
     "bar-bracket",
     "solver-benchmark"
    ],
-   "release": "v0.23.0",
+   "release": "v0.24.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
@@ -742,7 +751,7 @@
     "layout-remove",
     "layout-restore"
    ],
-   "release": "v1.7.6",
+   "release": "v1.7.7",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
@@ -1008,37 +1017,21 @@
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
-  "layflat-cix": {
-   "entries": 1,
-   "loads": true,
-   "ran": [],
-   "release": "v0.6.0",
-   "solidcraft": "0.69.1",
-   "tested": "2026-12-22"
-  },
-  "layflat-nest": {
-   "entries": 6,
-   "loads": true,
-   "ran": [],
-   "release": "v0.6.1",
-   "skipped": "asks for permissions",
-   "solidcraft": "0.69.1",
-   "tested": "2026-12-22"
-  },
   "learn": {
-   "entries": 13,
+   "entries": 14,
    "loads": true,
    "ran": [
     "start",
     "watch",
     "try",
+    "mode",
     "check",
     "learner",
     "rename",
     "add",
     "remove"
    ],
-   "release": "v0.1.4",
+   "release": "v0.1.6",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
@@ -1104,6 +1097,14 @@
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
+  "mechvane-bolted": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.0",
+   "solidcraft": "0.69.1",
+   "tested": "2026-12-22"
+  },
   "mechvane-checks": {
    "entries": 12,
    "loads": true,
@@ -1121,7 +1122,7 @@
     "all-rules",
     "select-finding"
    ],
-   "release": "v0.1.6",
+   "release": "v0.2.0",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
@@ -2030,7 +2031,7 @@
    "error": "ValueError: no plugin.json in the zip",
    "loads": false,
    "ran": [],
-   "release": "v0.23.1",
+   "release": "v0.24.1",
    "solidcraft": "0.69.1",
    "tested": "2026-12-22"
   },
