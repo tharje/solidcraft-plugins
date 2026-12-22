@@ -57,7 +57,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/alphadl/mesh-check-viewer",
    "slug": "mesh-check-viewer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.69.1",
+    "date": "2026-12-22",
+    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
