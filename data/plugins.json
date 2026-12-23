@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:56:57Z",
+ "generated": "2026-12-23T05:35:54Z",
  "plugins": [
   {
    "repo": "alphadl/mesh-repair-mcp",
@@ -39,7 +39,7 @@
     "stl",
     "triangle-mesh"
    ],
-   "stars": 184,
+   "stars": 186,
    "issues": true,
    "license": "MIT",
    "updated": "2026-12-22T12:18:04Z",
@@ -87,30 +87,26 @@
     "input_folder"
    ],
    "topics": [],
-   "stars": 142,
+   "stars": 143,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-22T21:47:52Z",
+   "updated": "2026-12-23T05:27:07Z",
    "created": "2026-10-20T20:40:38Z",
    "release": {
-    "tag": "v0.6.2",
-    "url": "https://github.com/dutchman-cad/dutchman/releases/tag/v0.6.2",
-    "date": "2026-12-19T13:48:32Z",
-    "zip": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2.zip",
-    "notes": "Dutchman Convert 0.6.2 keeps a part's feature history when only some of its geometry is missing, supports SolidCraft up to 0.67, and still writes for SolidCraft 0.60 by default.\n\n## Fixed\n\n- **Feature history is kept when only some geometry is missing.** Since 0.6.1, a part whose rebuilt history was missing a few faces was replaced by its same-name STEP export, which has no history. Dutchman now keeps the rebuilt features. The result is still reported as partial and names what is missing.\n- A large or slow Onshape download no longer stops after two minutes while data is still arriving. A download that fails says why and how much had arrived.\n- When Onshape can't find a document, the error lists the three possible causes (a wrong link, a deleted document, or a document not shared with the signed-in account) instead of guessing one. A 403 says that the account has no access. In the app, the message names the connected Onshape account, and the card for a refused link no longer offers a STEP match or a problem report for a file that was never fetched.\n\n## What's new\n\n- **SolidCraft 0.67 is supported.** The default target stays SolidCraft 0.60.\n- **SolidCraft from Flatpak is found on Linux.** Dutchman finds the newest SolidCraft Flatpak CLI, names the Flatpak app in `dutchman doctor` and the desktop app, and explains how to grant access when its sandbox can't reach a file.\n- **More of the desktop app is in German.** This includes result notes, report actions, help cards, input source headings, completion counts, and the footer.\n\n## Also new\n\n- Dropping a file or folder that isn't a supported design names it and leaves it out of the list; the other dropped files are still added.\n- The empty results area, and the Fusion export window when a search matches no designs, say what to do next.\n- The selected file's complete text report can be copied from the report heading's context menu. It is the same text as the command line's `--log` report.\n- `-q` works as well as `--quiet` to hide progress, including on shorthand conversions.\n- A numeric resource option that is too small, too large, or not a number explains the allowed range. Defaults are unchanged.\n- Command-line help fits within 100 columns and shows complete option descriptions, and the web server's configuration error links straight to the SolidCraft setup section.\n- The Discord link in the invitation to help no longer has spaces inside its parentheses.\n\n## Installing\n\n- Download the file for your system from the table below. On Windows the installer sets Dutchman up for your account only, with Dutchman Convert and Dutchman Sync in the Start menu.\n- **Windows:** the installer and programs are unsigned, so SmartScreen may stop them: click **More info**, then **Run anyway**.\n- **macOS:** Dutchman Convert is signed ad hoc, not with an Apple Developer ID. The first time, open it from **System Settings › Privacy & Security › Open Anyway** (on older macOS, right-click the app and choose **Open**). [Install guide](https://github.com/dutchman-cad/dutchman/blob/main/docs/install.md)\n\n## Known issues\n\n- Circuit boards: KiCad 9 and 10 files; open older boards in KiCad 9 and save.\n\nMade for the current SolidCraft (any release from the last two weeks); older versions get simplified features, or pass `--solidcraft-version`.\n\n## Download\n\n| Your computer | Download | Checksum |\n|---|---|---|\n| Mac (any Mac): the desktop app | [dutchman-0.6.2-macos-universal.dmg](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-macos-universal.dmg) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-macos-universal.dmg.sha256) |\n| Mac command line (any Mac) | [dutchman-0.6.2-macos-universal.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-macos-universal.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-macos-universal.tar.gz.sha256) |\n| Windows, 64-bit: Dutchman Convert app installer (not the SolidCraft plugin) | [dutchman-0.6.2-x86_64-pc-windows-msvc.msi](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-pc-windows-msvc.msi) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-pc-windows-msvc.msi.sha256) |\n| Windows, 64-bit: Dutchman Convert app, portable ZIP (not the SolidCraft plugin) | [dutchman-0.6.2-x86_64-pc-windows-msvc.zip](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-pc-windows-msvc.zip) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-pc-windows-msvc.zip.sha256) |\n| Linux, x86_64 | [dutchman-0.6.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-unknown-linux-gnu.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-x86_64-unknown-linux-gnu.tar.gz.sha256) |\n| Linux, ARM 64-bit (aarch64) | [dutchman-0.6.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-aarch64-unknown-linux-gnu.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-0.6.2-aarch64-unknown-linux-gnu.tar.gz.sha256) |\n| SolidCraft plugin (SolidCraft 0.55 or newer, any computer): use **Install plugin...** in SolidCraft | [dutchman-plugin-0.6.2.zip](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-plugin-0.6.2.zip) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-plugin-0.6.2.zip.sha256) |\n| SolidCraft plugin for SolidCraft 0.52 to 0.54 (updated by hand) | [dutchman-plugin-0.6.2-solidcraft-0.52-0.54.zip](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.2/dutchman-plugin-0.6.2-solidcraft-0.52-0.54.zip) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/down"
+    "tag": "v0.6.3",
+    "url": "https://github.com/dutchman-cad/dutchman/releases/tag/v0.6.3",
+    "date": "2026-12-23T00:12:35Z",
+    "zip": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3.zip",
+    "notes": "Dutchman Convert 0.6.3 fixes rebuilt feature histories that could hold a step in the wrong place or with the wrong shape. Some designs now show fewer editable steps than with 0.6.2, because those steps were wrong or built on a wrong one.\n\n## What's new\n\n- **Some SolidWorks rectangles were rebuilt as two triangles.** SolidWorks can store the corners of a rectangle in another order than its outline runs. Dutchman now rebuilds the rectangle when the sketch's own horizontal and vertical lines settle the order. Otherwise the history stops at that sketch, the report says why, and the part keeps its original shape.\n- **Some Onshape steps were rebuilt wrong without a warning.** In a Part Studio that also held a step Dutchman can't read, an extrude with a start offset could land at the sketch instead of at its offset. The same could happen with a few other options: an extrude in a chosen direction or for a flat pattern, a revolve with a second end or an end other than a fixed angle, an asymmetric fillet, a fillet set by width or with smooth corners, and a chamfer measured from the original corner. Dutchman now stops the history at such a step, says why, and keeps the original shape from there.\n- **Kept steps are compared with the original in more cases.** When a history stops early, Dutchman checks the steps it keeps against the original shape. A hole that couldn't be rebuilt used to switch that check off; now the steps before it are compared. After an extrude, revolve, or similar step that Dutchman couldn't read, it now notices when everything it rebuilt lies completely outside the original shape, for example because an extrude ran the wrong way. Those steps are left out; a smaller difference is still not found there.\n- **The report no longer says that kept steps match the original when they weren't compared.** It says how many couldn't be confirmed.\n\nIf you edited the history of an Onshape design that uses one of these options, of a SolidWorks part with a rectangle, or of a part whose history stopped early, convert it again and compare it with the original.\n\n## Installing\n\n- Download the file for your system from the table below. On Windows the installer sets Dutchman up for your account only, with Dutchman Convert and Dutchman Sync in the Start menu.\n- **Windows:** the installer and programs are unsigned, so SmartScreen may stop them: click **More info**, then **Run anyway**.\n- **macOS:** Dutchman Convert is signed ad hoc, not with an Apple Developer ID. The first time, open it from **System Settings › Privacy & Security › Open Anyway** (on older macOS, right-click the app and choose **Open**). [Install guide](https://github.com/dutchman-cad/dutchman/blob/main/docs/install.md)\n\n## Known issues\n\n- Circuit boards: KiCad 9 and 10 files; open older boards in KiCad 9 and save.\n- Fusion, also in 0.6.2: files saved with Fusion's newest version (2707) come over without their body names and colors, and the report doesn't say so yet. The shapes are right. A fix is on its way.\n- Onshape, also in 0.6.2: when a variable was changed after a sketch was last edited, Dutchman can use the sketch's old size. With SolidCraft installed, no such design is reported as matching, but a partial history can keep its first step in the old size. Without SolidCraft, wrong sizes are written and marked as not checked.\n\nMade for the current SolidCraft (any release from the last two weeks); older versions get simplified features, or pass `--solidcraft-version`.\n\n## Download\n\n| Your computer | Download | Checksum |\n|---|---|---|\n| Mac (any Mac): the desktop app | [dutchman-0.6.3-macos-universal.dmg](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-macos-universal.dmg) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-macos-universal.dmg.sha256) |\n| Mac command line (any Mac) | [dutchman-0.6.3-macos-universal.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-macos-universal.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-macos-universal.tar.gz.sha256) |\n| Windows, 64-bit: Dutchman Convert app installer (not the SolidCraft plugin) | [dutchman-0.6.3-x86_64-pc-windows-msvc.msi](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-pc-windows-msvc.msi) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-pc-windows-msvc.msi.sha256) |\n| Windows, 64-bit: Dutchman Convert app, portable ZIP (not the SolidCraft plugin) | [dutchman-0.6.3-x86_64-pc-windows-msvc.zip](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-pc-windows-msvc.zip) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-pc-windows-msvc.zip.sha256) |\n| Linux, x86_64 | [dutchman-0.6.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-unknown-linux-gnu.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-unknown-linux-gnu.tar.gz.sha256) |\n| Linux, ARM 64-bit (aarch64) | [dutchman-0.6.3-aarch64-unknown-linux-gnu.tar.gz](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-aarch64-unknown-linux-gnu.tar.gz) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-aarch64-unknown-linux-gnu.tar.gz.sha256) |\n| SolidCraft plugin (SolidCraft 0.55 or newer, any computer): use **Install plugin...** in SolidCraft | [dutchman-plugin-0.6.3.zip](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-plugin-0.6.3.zip) | [SHA-256](https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-plugin-0.6.3.zip.sha256) |\n| SolidCraft plugin for SolidCraft 0.52 to 0.54 (updated by hand) | [dutchman-plugin-0.6.3-solidcraft-0.52-0.54.zip](https://gith"
    },
-   "downloads": 30024,
+   "downloads": 31117,
    "image": "https://raw.githubusercontent.com/dutchman-cad/dutchman/main/assets/logo/dutchman-lockup.png%23gh-light-mode-only",
    "has_topic": false,
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/raykholo/dutchman",
    "slug": "dutchman",
    "icon": "icons/dutchman.svg",
-   "tested": {
-    "label": "✓ Loads in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
-   },
+   "tested": null,
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -169,7 +165,7 @@
     "zip": "https://github.com/TomasDJo/solidcraft-woodwork/releases/download/v0.8.0/woodwork-0.8.0.zip",
     "notes": "Needs SolidCraft 0.59 or later. To install, or to be told of updates, choose **Install from URL...** under Preferences > Plugins and enter `TomasDJo/solidcraft-woodwork`. From this release on, SolidCraft also offers new Woodwork releases however you installed it: from a zip, the Workshop or a URL.\n\n## Drawers: one at a time, box or sled\n\nA new **Drawers** function, next to Cabinet, plans a drawer cabinet drawer by drawer, around what goes in it: a deep drawer for planes at the bottom, a sled for a bench tool, a few shallow drawers for chisels, the rest left open. Pick a board of a drawer and choose **Change** (its height or kind), **Add above**, **Add below** or **Remove**; the drawers above move to fit. Pick a board of the cabinet to **Add on top**. The run says the stack, such as `Drawers from the bottom: 240 box, 160 sled, 140 box; 172 mm open above.`\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.8.0/docs/images/drawer-stack.png)\n\n*A drawer stack: a deep box drawer, a sled pulled out, a shallow drawer, open above.*\n\n- **A sled** is a flat bottom and a front, no sides or back, for a tool to sit on. Its bottom is **Sled bottom thickness** (Drawer settings, 18 mm by default), set into a dado across the back of the front. On dado runners its edges are rabbeted to a tongue that runs in the same grooves as the box drawers; on strip runners it rests on the strips. Sleds need runners: they are refused on metal slides.\n- **Box drawers** are built as before, on runners or slides with their holes.\n- A cabinet made with Drawers and Drawer front height is built exactly as before, until Drawers first changes it. Edit and Apply settings keep the stack, and Cabinet's Drawers adds or removes drawers on top of it.\n\n## Runner pitch: drawers on a grid\n\n**Runner pitch** (Drawer settings, shown with Dado runners; 0 is off) cuts a groove at every pitch up each side of a drawer cabinet without doors, whether a drawer uses it or not. Every drawer front is then a whole number of pitches, so a drawer from one cabinet fits another of the same size, and a deep drawer can later take the place of two shallow ones. Any cabinet height works: what is left over stays open at the top, or goes to the top drawer. Drawers rounds a front height up to whole pitches and says so: `Front height: 130 mm rounded to 3 pitches, 190 + 2 mm reveal.` Set it, then Apply settings gives it to your cabinets on dado runners.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.8.0/docs/releases/0.8.0/runner-pitch.png)\n\n*A cabinet cut through: grooves every 64 mm up the sides, two drawers on the grid and the slots above free for more.*\n\n## Torsion box worktop\n\nWorktop gets **Construction: Torsion box**: two skins over a grid of ribs, the flat, stiff top for a workbench, which you had to draw by hand before. Set the **Box height** (120 mm) and the **Compartments along** and **across** (6 and 3 cells). The ribs are an egg-crate, notched half way where they cross and glued; the skins are fixed to them with your joinery. With dog holes, each rib stands between the hole rows, so every hole opens into a cell. **Openings** cut rounded slots into the cells from the front, back or sides, to store things in, with **Opening margin** (20 mm) round each slot. Each piece is built as a cabinet, so its boards are laid out on the sheets in the cut list, and picking any board opens Worktop at its values.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.8.0/docs/images/torsion-box.png)\n\n*A 2420 x 1200 torsion box bench top of birch plywood, with dog holes between the ribs and a slot into each cell in the front.*\n\n- Worktop now has its own **Material** (Oak by default, Birch plywood for a torsion box), **Thickness**, **Stock depth** and **Stock length**, and **Dog hole diameter** and **Dog hole spacing** (20 on 96 mm by default).\n- **Material** with **All of it** (was Whole cabinet) also takes a worktop, all its pieces, or a base's boards.\n\n## Back rails and bottom rails\n\nTwo new ways to save a board:\n\n- **Back: Back rails** (General settings, or per cabinet): no back board, but two 100 mm rails upright across the back, one at the top and one at the bottom. The cabinet is screwed to the wall through them, and the wall behind stays reachable for pipes and sockets.\n- **Bottom: Bottom rails** (Cabinet, for a cabinet with only drawers and Plinth No): two flat rails, front and back, instead of a bottom board. The drawers hang in the sides, so the box needs no floor. On a base the frame screws go down through the rails.\n\n![](https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/v0.8.0/docs/releases/0.8.0/back-bottom-rails.png)\n\n*A drawer cabinet from behind and below: back rails at the top and bottom, and a front rail where the bottom board was.*\n\n## Edit and Apply settings: nothing lost without a word\n\nBuilding a cabinet again throws away anything in it that Woodwork didn't make: a fillet, a hole, a body you modelled there. Edit and Apply settings now list it first and stop, unless you tick **Rebuild anyway**: `` `Base 1` would lose what Woodwork did not make: features `Fillet 3`, `Hole 2`; bodies `Body 7`. `` Tick it to build again without them, or move them out of the cabinet first. Woodwork's own parts, such as an end panel or connector bolts, are not listed.\n\n- **End panels and connector bolts come back.** Edit and Apply settings make again an end panel or filler and the connector bolts on a cabinet. Bolts to a cabinet that no longer touches it are dropped, and the reply says so.\n- **Older cabinets are brought up to date, not rebuilt.** A cabinet made by an older release is read in the shape it was saved in, so nothing has to be run for it. A cabinet made before 0.6.0 no longer loses its door pulls on Edit.\n\n## Bug fixes and smaller changes\n\n- A board plinth (toe kick) is now joined to the sides with the cabinet's joinery, such as dowels or dominos, one at each end; before, it was only pl"
    },
-   "downloads": 27617,
+   "downloads": 27666,
    "image": "https://raw.githubusercontent.com/TomasDJo/solidcraft-woodwork/develop/docs/banner.png",
    "has_topic": false,
    "category": "Woodworking",
@@ -246,7 +242,7 @@
     "zip": "https://github.com/tharje/gridfinity-solidcraft/releases/download/v1.7.7/gridfinity-1.7.7.zip",
     "notes": "**Needs SolidCraft 0.53.0 or newer**, as before.\n\n## New\n- **Heights in between whole units**, thanks to @realSixi (#27). Tick **Height with decimals** in the bin form and the Height field takes 3.5 units and the like. In Edit bin, and in `Height_units` under Parameters, you type 3.5 directly. Scripts set `\"height_decimals\": true, \"height_exact\": 3.5`.\n- **Lip notches**, thanks to @RomRider (#28). A tick box on Bin and Edit bin, off by default: small ridges on the stacking lip between the cells, so a smaller bin stacked on a bigger one stays in its cell instead of sliding. A lid made with the bin gets room for them.\n\n![Lip notches](https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/v1.7.7/docs/images/bin-lip-notches.png)\n\n## Fixed\n- Edit bin no longer adds a half cell on top of the new size: a 1.5 cell bin changed to 2 came out 2.5 (#27).\n- The panel's Parts tab shows half cells (1.5 x 2).\n- The notes for 1.7.6 said a script may give `width` 1.5. SolidCraft refuses that; set `half_width` or `half_depth` instead.\n\n## Install\nDownload `gridfinity-1.7.7.zip` below, then in SolidCraft: **Plugins › Install plugin…** and pick the zip.\n\nTested with SolidCraft 0.53.0 and 0.69.1 on Linux, through `solidcraft-cli` (53 of 53 plugin tests)."
    },
-   "downloads": 3241,
+   "downloads": 3258,
    "image": "https://raw.githubusercontent.com/tharje/gridfinity-solidcraft/main/docs/images/workshop-cover.png",
    "has_topic": true,
    "category": "Storage & organizing",
@@ -271,7 +267,7 @@
    "name": "Autodesk Import",
    "description": "Opens Inventor parts (.ipt) and assemblies (.iam) and Fusion designs (.f3d, .f3z): the feature history is kept when it rebuilds the stored solids exactly (Fusion: sketches and extrudes so far), otherwise you get the exact solids.",
    "note": null,
-   "version": "0.5.0",
+   "version": "0.5.1",
    "entries": [
     "open",
     "open-fusion"
@@ -295,27 +291,23 @@
    "stars": 50,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-22T21:35:47Z",
+   "updated": "2026-12-23T04:58:34Z",
    "created": "2026-11-28T15:59:17Z",
    "release": {
-    "tag": "v0.5.0",
-    "url": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/tag/v0.5.0",
-    "date": "2026-12-22T19:28:44Z",
-    "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.5.0/autodesk-import.zip",
-    "notes": "**Verified for SolidCraft 0.68.0** (design document `solidcraft/96`, plugin interface `craft:plugin@0.2.0`, capabilities `formats@0.2` and `evaluate@0.2`). Install it in that version only: when SolidCraft updates, install the release made for the new version.\n\n## Files\n\n- `autodesk-import.zip`: the plugin. SolidCraft > Preferences > Plugins > Install plugin…, then File > Open an Inventor part or assembly (`.ipt`, `.iam`) or a Fusion design (`.f3d`, `.f3z`: its exact solids, and a component's feature history where it gives exactly those solids).\n- `batch-import.sh` (Linux, macOS) and `batch-import.cmd` (Windows): import every part of a folder with the installed plugin, `NAME.sc` beside each `NAME.ipt`.\n- `inventor-import-mapping.html`: the offline editor of `inventor-import.json`, the iProperties mapping read beside the parts.\n- `autodesk2sc-*`: the command-line importer for Linux, Windows and macOS (a part or an assembly to a SolidCraft design and an import report; `autodesk2sc --help`).\n\n## Measured on SolidCraft 0.68.0\n\nRun 76 (`40d2477`, 2026-12-22), every file of the test corpus:\n\n- Parts: 17716; exact 7354 (41.5 %), within tolerance 86, import only 5152, differs 3826, no reference 449, no solid 768. A part that is not exact opens as the exact solid stored in the file, with its sketches and parameters.\n- Assemblies: 8304; exact 5918 (71.3 %).\n- Fusion, run 14 (2026-12-22): 2433 designs in 694 files; 2207 (90.7 %) with every solid body carried over; opened as designs, 554 of 694 files exact, 103 incomplete (what is left out is named), 0 differ; through the plugin 554 exact, 1 refused.\n\nEach version's counts are in `docs/RESULTS.md` of the repository.\n\nLower than 0.4.2: assemblies exact 5922 → 5918. Why: Not a changed result: the check gives each assembly 300 seconds, and after the update to SolidCraft 0.68.0 none of the saved answers could be reused. Four assemblies whose one part was not measured in time and two that ran out of time themselves are no longer counted as exact; two others became exact. No assembly came out wrong because of it.\n\n## Changes since 0.4.2\n\n- feat(tools): how_it_works.py draws the agent's loop, its guards and how far the goal is\n- feat(import): the design document is solidcraft/96, SolidCraft 0.68.0's\n- fix(import): a Fusion Mirror inside a Mirror stays refused\n- feat(import): a Fusion Mirror of features, and a Mirror about a face\n- feat(import): a Fusion design saved in another workspace is read with its structure and history\n- feat(tools): the Fusion histories counted by whole files, with what holds each back\n- feat(import): a Fusion profile whose sketch was changed is the one loop its curves close\n- feat(progress): a finished step shows how long ago it was done\n- feat(progress): each finished roadmap step shows when it was done\n- feat(import): a Fusion fillet or chamfer on an ellipse or a spline edge is read\n- feat(tools): one run, no timeout pass: a file that times out once is kept, a run lists its new timeouts"
+    "tag": "v0.5.1",
+    "url": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/tag/v0.5.1",
+    "date": "2026-12-23T00:55:35Z",
+    "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.5.1/autodesk-import.zip",
+    "notes": "**Verified for SolidCraft 0.68.0** (design document `solidcraft/96`, plugin interface `craft:plugin@0.2.0`, capabilities `formats@0.2` and `evaluate@0.2`). Install it in that version only: when SolidCraft updates, install the release made for the new version.\n\n## Files\n\n- `autodesk-import.zip`: the plugin. SolidCraft > Preferences > Plugins > Install plugin…, then File > Open an Inventor part or assembly (`.ipt`, `.iam`) or a Fusion design (`.f3d`, `.f3z`: its exact solids, and a component's feature history where it gives exactly those solids).\n- `batch-import.sh` (Linux, macOS) and `batch-import.cmd` (Windows): import every part of a folder with the installed plugin, `NAME.sc` beside each `NAME.ipt`.\n- `inventor-import-mapping.html`: the offline editor of `inventor-import.json`, the iProperties mapping read beside the parts.\n- `autodesk2sc-*`: the command-line importer for Linux, Windows and macOS (a part or an assembly to a SolidCraft design and an import report; `autodesk2sc --help`).\n\n## Measured on SolidCraft 0.68.0\n\nRun 77 (`681eccf`, 2026-12-23), every file of the test corpus:\n\n- Parts: 17716; exact 7363 (41.6 %), within tolerance 86, import only 5152, differs 3817, no reference 449, no solid 768. A part that is not exact opens as the exact solid stored in the file, with its sketches and parameters.\n- Assemblies: 8304; exact 5918 (71.3 %).\n- Fusion, run 15 (2026-12-23): 2433 designs in 694 files; 2208 (90.8 %) with every solid body carried over; opened as designs, 555 of 694 files exact, 102 incomplete (what is left out is named), 0 differ; through the plugin 554 exact, 1 refused.\n\nEach version's counts are in `docs/RESULTS.md` of the repository.\n\n## Changes since 0.5.0\n\n- feat(import): a pattern's direction is turned by the transform its axis names\n- feat(import): a Combine takes the bodies of base features and Forms by their import features\n- feat(import): chamfers of two sizes take the face to the left of the edge first\n- feat(import): the drill holes of a Fusion board are a cut of circles, its PCBHoles holes\n- feat(import): copper and soldermask layers of a Fusion PCB layout are counted as solids with no history\n- feat(import): a Fusion box drawn on no plane stands where its own matrix places it\n- fix(import): a Fusion component of Forms only is its exact solids, counted with base features only\n- feat(import): a Fusion extrude of faces takes the face its pick's copy keeps, any outline, along the face's outward normal\n- fix(tools): an agent call that a hook or the owner refused is not counted as an agent started\n- feat(import): a Fusion Form is an import feature of the body the file keeps of it\n- feat(import): a Fusion cut or join names the bodies it acts on where the component has others\n- fix(tools): the survey tools that start SolidCraft take the project's copy and data folder, and fetch waits for them\n- feat(tools): a move to a new SolidCraft that the owner's list holds is not due and not fetched\n- fix(tools): a file whose process a signal ended explains no fall of a release's counts\n- fix(tools): fetch keeps the copy to go back to, holds for every tool that calls SolidCraft and takes the release status names\n- feat(tools): a release round starts its new timeouts once more, a fall that is only such files is none\n- feat(tools): the project runs a SolidCraft of its own, release.py fetches it and names the weekly move\n- fix(tools): how_it_works.py says today's rules: the agents' models, what waits for the owner, Fusion's last run instead of an older count\n- fix(inventor-core): a history that cannot be read costs the history, not the part\n- feat(tools): the progress page says who works, what is next and what waits for the owner\n- feat(tools): process.py reads who works now and each week's work, stops and questions from the transcripts\n- feat(process): a session runs on Opus and names each agent's model, a hook refuses one without\n- feat(import): a Fusion Box or Cylinder drawn on another component's plane stands where the file has it\n- feat(import): a Fusion extrude from or to a face takes the offset from it, a start offset and two sides\n- feat(import): a Fusion component's history has the features the feature list leaves out\n- feat(import): a Fusion sketch stands on its frame, its extrude runs along the frame's normal\n- feat(import): OffsetFaces and Shell take the face their pick's copy keeps\n- feat(import): a moved Fusion body brings every feature that acts on it\n- fix(import): a Fusion extrude from a face starts at a point where no body is\n- feat(import): Fusion fillets and chamfers name the body their edges are of\n- feat(import): a Fusion thread over a part of its length keeps its faces' size\n- feat(tools): fusion_depart.py: the feature after which a Fusion component departs from the bodies the file keeps\n- feat(import): Fusion fillets and chamfers of a picked face the design keeps several copies of, and two sizes on a picked face\n- feat(import): Fusion holes of class versions 3 and 4, along the normal, with one distance or a point of kind 6\n- feat(import): a fillet that builds another body than the file's is asked edge by edge\n- fix(import): a Fusion line along a circle ends where it meets it, not a hair inside\n- fix(import): Fusion Shell names the body its faces are on, a body of another component may lie there\n- feat(import): Fusion Shell as SolidCraft's shell, a face kept at several times by a point inside every copy\n- feat(import): Fusion RemoveBody as SolidCraft's remove, removed bodies left out of the exact solids\n- feat(import): Fusion sketches with texts, conics and curves above or off their plane\n- ... and 4 more (git log)"
    },
-   "downloads": 1461,
+   "downloads": 1478,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
-   "tested": {
-    "label": "✓ Loads in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
-   },
+   "tested": null,
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -354,7 +346,7 @@
     "zip": "https://github.com/bherbruck/solidcraft-gears/releases/download/v0.1.1/solidcraft-gears-0.1.1.zip",
     "notes": "Involute spur gear generator plugin for SolidCraft. Unzip into your SolidCraft plugins folder; see the README."
    },
-   "downloads": 5842,
+   "downloads": 5848,
    "image": "https://raw.githubusercontent.com/bherbruck/solidcraft-gears/main/og-image.png",
    "has_topic": false,
    "category": "Gears & motion",
@@ -404,7 +396,7 @@
     "zip": "https://github.com/NoOneExceptEnderk/SolidInserts/releases/download/v1.4.0/solidinserts-1.4.0.zip",
     "notes": "## Drill a screw hole and cut its insert seat in one operation\r\n\r\nIn **Insert Seats → Hole locations**, click a flat face to place a new hole, or pick the rim of an existing one. You can combine both in a single run and undo them together.\r\n\r\n- New holes default to M3 in automatic mode. Set **Screw hole depth** to override the default of 2 mm beyond the insert seat.\r\n- Check the proposed cuts before applying. SolidInserts checks the seat depth, material under the seat and nearby edges.\r\n- The [illustrated guide](https://github.com/NoOneExceptEnderk/SolidInserts/blob/v1.4.0/docs/workshop.md) covers insert seats, new holes and captive DIN 934 nut pockets.\r\n\r\n**Installation:** Use SolidCraft Desktop 0.53.0 or later. Select `solidinserts-1.4.0.zip` under **File → Plugins…**. The `.sha256` file is provided for integrity checks."
    },
-   "downloads": 1261,
+   "downloads": 1266,
    "image": "https://raw.githubusercontent.com/NoOneExceptEnderk/SolidInserts/main/assets/workshop/cover.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -428,7 +420,7 @@
    "name": "Bearings",
    "description": "Insert ball bearings and CSK one-way clutches.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "Bearing"
    ],
@@ -438,26 +430,22 @@
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-bearings-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-bearings-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 1186,
+   "downloads": 1193,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/bearings-and-clutches/bearings-and-clutches.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-bearings",
    "icon": "icons/techsquid-bearings.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Bearings&plugin=Bearings+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-bearings%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Bearings%3A+"
@@ -471,7 +459,7 @@
    "name": "Extrusions",
    "description": "MISUMI 5 series T-slot and OpenBuilds V-slot rails, with slot nuts. Place fixed-length components on points, or build independent rails along straight sketch lines.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "Extrusion",
     "Slot nut"
@@ -482,26 +470,22 @@
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-extrusions-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-extrusions-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 1241,
+   "downloads": 1247,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/v-slot-gantry/v-slot-gantry.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-extrusions",
    "icon": "icons/techsquid-extrusions.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusions&plugin=Extrusions+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-extrusions%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Extrusions%3A+"
@@ -515,36 +499,32 @@
    "name": "Heat-set inserts",
    "description": "Heat-set inserts from CNC Kitchen, or the ones JLCPCB's 3D printing service, JLC3DP, installs for you. Pick sketch points or circles: each gets the hole for an insert, and the insert.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "Heat-set insert"
    ],
-   "commands": 30,
+   "commands": 33,
    "permissions": [],
    "topics": [],
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-inserts-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-inserts-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 1351,
+   "downloads": 1361,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/pcb-enclosure/insert-detail.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-inserts",
    "icon": "icons/techsquid-inserts.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Heat-set+inserts&plugin=Heat-set+inserts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-inserts%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Heat-set+inserts%3A+"
@@ -558,36 +538,32 @@
    "name": "Hex nuts",
    "description": "Place plain hex nuts or nylon-insert lock nuts, with optional captive pockets and bolt holes. Pick sketch points or circles, or place a loose nut at the origin.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "Hex nut"
    ],
-   "commands": 46,
+   "commands": 45,
    "permissions": [],
    "topics": [],
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-nuts-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-nuts-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 1411,
+   "downloads": 1419,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/editable-mounting-plate/pockets-after.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-nuts",
    "icon": "icons/techsquid-nuts.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Hex+nuts&plugin=Hex+nuts+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-nuts%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Hex+nuts%3A+"
@@ -601,7 +577,7 @@
    "name": "Screws",
    "description": "Based on the ISO metric screw standards. Pick an existing bore to seat a screw, or pick sketch points and circles for screws and optional holes. With nothing picked, one screw sits on the origin.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "Screw"
    ],
@@ -611,26 +587,22 @@
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-screws-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-screws-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 1750,
+   "downloads": 1760,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/editable-mounting-plate/editable-mounting-plate.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-screws",
    "icon": "icons/techsquid-screws.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Screws&plugin=Screws+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-screws%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=Screws%3A+"
@@ -644,7 +616,7 @@
    "name": "V-wheels",
    "description": "OpenBuilds V-wheels. Pick sketch points or circles: each gets a wheel, with its bearings and shim if you want them. With nothing picked, one wheel sits on the origin.",
    "note": null,
-   "version": "0.4.0",
+   "version": "0.5.0",
    "entries": [
     "V-wheel"
    ],
@@ -654,26 +626,22 @@
    "stars": 17,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:36:20Z",
+   "updated": "2026-12-23T03:04:23Z",
    "created": "2026-11-14T16:04:12Z",
    "release": {
-    "tag": "v0.4.0",
-    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.4.0",
-    "date": "2026-12-22T14:56:05Z",
-    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.4.0/techsquid-v-wheels-0.4.0.zip",
-    "notes": "Every dialog now shows only the fields your choices need. Heat-set inserts adds the\neight types JLCPCB's 3D printing service installs for you. Two hole fixes: end taps get\ntheir thread on SolidCraft 0.68, and countersunk screws always get a countersink.\n\n**All six plugins now need SolidCraft 0.51 or newer.** An older SolidCraft refuses to\ninstall them, so update SolidCraft first or keep the 0.3 packages. Scripts and saved\nrecipes need the edits under \"Breaking changes and migration\" below.\nSaved designs open unchanged.\n\n## Shorter dialogs\n\nCommon fields come first, rarely used ones are in folding sections, and a choice the\npart can't be built with is no longer offered. The sections start folded on SolidCraft\n0.65 and newer.\n\n- **Screw** hides what the chosen head, drive and hole don't use. Custom head and drive sizes have their own sections.\n- **Screw** and **Hex nut** list **Custom…** at the end of Size. Choosing it shows a box for a size such as M8x1.\n- **Bearing** and **CSK clutch** each find a part by its dimensions in their own dialog, through **Find by** and **Start from**. The two \"by dimensions\" commands are gone.\n- **Extrusion** has a **Screw holes** checkbox that shows the hole fields. Length is hidden for sketch-driven rails, which take theirs from the sketch.\n- **Hex nut** asks for the style first and lists only the sizes it comes in.\n- **Heat-set insert** offers glue-in holes only for the sizes that have one.\n\nModeled thread starts off where it can't be cut: both ends tapped on a 2060, 2080 or\n4040 rail, and inch and pipe inserts.\n\n## Heat-set inserts for JLCPCB\n\nSet **Supplier** to **JLCPCB / JLC3DP** to place any of the eight inserts JLC3DP installs,\neach with the hole it specifies. The hole's name carries the type to quote in your order.\nKeep 3 mm of plastic around each hole; the plugin doesn't check this. See the\n[ordering steps](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.4.0/plugins/techsquid-inserts/README.md#order-a-part-from-jlcpcb-with-its-inserts-installed)\nand the [example enclosure](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples/jlc3dp-enclosure).\n\n## Faster live preview\n\nFor parts with a modeled thread, the live preview shows a listed thread, drawn as a\nsmooth shank or bore, and updates 2 to 12 times faster. **Run** still cuts the real thread.\n\n## Fixes\n\n- **Extrusions: tapped ends have a thread on SolidCraft 0.68.** With 0.3 on that version, a tapped end came out with no thread, or the run stopped with an error. The tap now opens the bore to 4.234 mm, inside the range ISO 965-1 allows for an M5 6H thread. This applies with Modeled thread off too.\n- **Screws: a countersunk screw made with its hole always sits flush.** The default `Clearance` hole, and `Tapped`, left the head standing above the surface. Both now cut the countersink.\n\nTo get either fix in a saved design, make the rail or screw again.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents. The old inputs in this\ntable are refused with an error.\n\n| Plugin | Old | New |\n|---|---|---|\n| Bearings | `make-bearing-by-dimensions` | `make-bearing` with `\"find_by\":\"Dimensions\"`. Rename `narrow_by_closure` to `closure`. |\n| Bearings | `make-csk-by-dimensions` | `make-csk` with `\"start_from\":\"Dimensions\"`. The other fields keep their names. |\n| Bearings | `make-csk` with `\"size\":\"From scratch\"` | `make-csk` with `\"start_from\":\"From scratch\"` and no `size` |\n| Screws, Nuts | `\"custom_size\":\"M8x1\"` | `\"size\":\"Custom\",\"typed_size\":\"M8x1\"` |\n| Extrusions | `\"holes\":\"10, 290\"` | `\"screw_holes\":true,\"hole_positions\":\"10, 290\"` |\n\n- **SolidCraft drops a hidden field without an error.** Send the choice that shows a field along with it. `match_bore` without `\"find_by\":\"Dimensions\"` inserts the default 608, `typed_size` without `\"size\":\"Custom\"` is ignored, and so is `hole_positions` without `\"screw_holes\":true`.\n- **Sizes must match the dialog's list exactly.** An insert is `M3 × 5.7`; `M3 x 5.7` with a plain `x` is refused. A screw or nut size that isn't listed goes in `typed_size`.\n- **Countersunk holes change.** With `Clearance` or `Tapped`, the hole is now as deep as the screw's overall length and the screw sits lower by the height of its head. `Hole only` for a countersunk size with no standard head, such as M24, asks for the head diameter.\n- **Tapped rails are new parts.** An insertion doesn't reuse a tapped rail made with 0.3. A fixed-length rail's history now has one `Start tap` or `End tap` for each end, in place of `Tap start 1` and `Tap start 2`. The Extrusions catalog revision is 3, so resolve pinned catalog selections again.\n\n## Installation and examples\n\nAll six packages use version 0.4.0. Install the `techsquid-<plugin>-0.4.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nThe saved `sketch-driven-rails` example was written by SolidCraft 0.68, and an older\nSolidCraft may not open it. Its recipe still builds the design.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.4.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 479 unit tests passed, and 3,861 of 3,862 checks against the\napp's command line. The other check compares the saved `pcb-enclosure` example with a fresh\nbuild. That file was written by an older SolidCraft and differs slightly; it still opens.\nThe dialogs' rules were tested there too, but the dialogs weren't reviewed on screen."
+    "tag": "v0.5.0",
+    "url": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/tag/v0.5.0",
+    "date": "2026-12-23T03:06:13Z",
+    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-v-wheels-0.5.0.zip",
+    "notes": "One **Bearing** dialog now makes every ball bearing and one-way clutch, and five dialogs\nshow the sizes you'll get as you choose. This release also corrects Torx screws, heat-set\ninserts, nut pockets and part names after a review of all six plugins.\n\n**Screws, Hex nuts, Heat-set inserts and Extrusions now need SolidCraft 0.52 or newer.**\nBearings and V-wheels still run on 0.51. An older SolidCraft refuses to install a plugin\nit can't run, so update SolidCraft first or keep the 0.4 packages. Scripts and saved\nrecipes may need the edits under \"Breaking changes and migration\" below.\nParts in saved designs keep their shape. To get a fix there, make the part again.\n\n## One Bearing dialog\n\nChoose **Type**, **Bore**, **Outside diameter** and **Closure**, and **Keyways** for a\nclutch. Each list offers only what exists with the choices above it. The greyed **Part**\nand **Width** rows at the bottom say which part that is, such as `CSK12P-2RS` and `14 mm`.\n\n- The separate CSK clutch command is gone. Set **Type** to **One-way clutch**.\n- For a clutch of your own size, choose **Custom…** in the Bore list.\n- A sealed clutch now gets the width of the listed sealed part. A CSK12P kept its 10 mm width when you sealed it; the sealed part is 14 mm wide.\n\n## Sizes under the fields\n\nA line under a field gives the size you'll get. When the choices can't be built, it says\nwhat to change.\n\n![The Insert dialog with its sizes under the fields, for CNC Kitchen and for JLC3DP](https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/v0.5.0/docs/images/insert-hints.png)\n\n- **Screw** gives the head, drive, hole and thread length.\n- **Hex nut** gives the nut, and the pocket with its bolt hole.\n- **Heat-set insert** gives the insert, its hole and the wall to leave around it.\n- **Extrusion** gives the section, how many bores are tapped and how many holes each face gets.\n- **Slot nut** gives the MISUMI part number.\n\n## Screws\n\n- **Torx screws follow their own standards.** The default socket of an M5, M6 or M10 set screw cut through its thread. Set screws now follow DIN 34827, pan heads ISO 14583 and countersunk heads up to M10 ISO 14581. M3, M4 and M8 set screws and M2 and M2.5 countersunk screws are new.\n- **M14 countersunk screws** with a hex socket. Choose **Custom…** in Size and type `M14`.\n- A countersunk screw can be threaded along its full length, and a custom head lower than 90° seats in its hole.\n- A cut thread longer than SolidCraft allows, 95 mm on an M3, is refused before the run starts.\n\n## Heat-set inserts and nuts\n\n- **An insert goes into its hole from either side.** On a sketch under the part, the hole went up and the insert went down.\n- **Inch and pipe threads can be cut.** The `#2-56` insert keeps a plain bore, because SolidCraft 0.52 has no tap for it.\n- **One run cuts up to 25 nut pockets**, up from 8, or about 10 with a nut in each. With more, it stops before cutting anything.\n- In a hollow part, a nut or screw sits on the nearest wall of its hole.\n\n## Extrusions and part names\n\n- A rail with many screw holes builds. A rail with 23 holes was refused, because its name was too long. The name now gives the number of holes when the full list doesn't fit.\n- A sketch-driven rail builds after you rename the body of an earlier one.\n- The first part of a kind is no longer numbered `(2)`.\n- A changed or custom clutch gives its sizes in the parts list.\n\n## Breaking changes and migration\n\nThese apply to scripts, saved `plugin.run` recipes and agents.\n\n### Bearings\n\nThe old inputs in this table are refused with an error. The\n[reference](https://github.com/TechSquidTV/SolidCraft-Plugins/blob/v0.5.0/plugins/techsquid-bearings/REFERENCE.md#older-field-names)\nlists every old field.\n\n| Old | New |\n|---|---|\n| `make-bearing` with `\"size\":\"6203\"` | `make-bearing` with `\"bore\":\"17\",\"diameter\":\"40\"` |\n| `make-csk` with `\"size\":\"CSK15PP-2RS\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"15\",\"keyways\":\"Inner and outer\",\"closure\":\"Sealed\"` |\n| `make-csk` with `\"start_from\":\"From scratch\"` | `make-bearing` with `\"type\":\"One-way clutch\",\"bore\":\"Custom\"` |\n| `find_by`, `start_from`, `match_*`, `narrow_by_*` | `bore`, `diameter`, `keyways` and `closure` |\n\n- Send every size of a custom clutch. One that is left out takes the value of a CSK12PP without an error.\n- Resolve catalog selections pinned before Bearings revision 12 again.\n\n### Other plugins\n\n- **Torx screws have new shapes.** Pan and countersunk ones also have new part numbers. The new screw doesn't replace one already in a design; it's added beside it.\n- **Inch and pipe inserts are cut by default.** Send `\"thread_modeled\":false` for the old result.\n- **Custom insert threads have one spelling**, so `M8x1.25` is now `M8` and its part number changes. An incomplete size such as `5` or `#10` is refused.\n- **Nut pockets have new sketches and planes** in the timeline. Saved pockets stay as they are.\n- **A `2060`, `2080` or `4040` rail tapped at both ends** builds with listed threads when `thread_modeled` is left out. It used to be refused. `\"thread_modeled\":true` is still refused there.\n\n## Installation and examples\n\nAll six packages use version 0.5.0. Install the `techsquid-<plugin>-0.5.0.zip` files\nthrough **Plugins > Install plugin…**. Each one replaces the version you have.\n\nSolidCraft 0.68 wrote every saved example except `v-slot-gantry`, and an older SolidCraft\nmay not open them. Their recipes still build the designs.\n[Browse the example gallery](https://github.com/TechSquidTV/SolidCraft-Plugins/tree/v0.5.0/examples).\n\n## Validation\n\nTested on SolidCraft 0.68.0: 514 unit tests and 3,514 checks against the app's command\nline passed, including a fresh build of every example. The dialogs were drawn with\nSolidCraft's own interface code, but not tried by hand in the app. The plugins weren't run\non SolidCraft 0.51 or 0.52."
    },
-   "downloads": 647,
+   "downloads": 652,
    "image": "https://raw.githubusercontent.com/TechSquidTV/SolidCraft-Plugins/main/examples/v-slot-gantry/axle-section.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
    "slug": "techsquid-v-wheels",
    "icon": "icons/techsquid-v-wheels.svg",
-   "tested": {
-    "label": "✓ Runs in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release and ran every command with its default values."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+V-wheels&plugin=V-wheels+%28https%3A%2F%2Fgithub.com%2FTechSquidTV%2FSolidCraft-Plugins%2Ftree%2Fmain%2Fplugins%2Ftechsquid-v-wheels%29",
    "report_author": "https://github.com/TechSquidTV/SolidCraft-Plugins/issues/new?title=V-wheels%3A+"
@@ -708,7 +676,7 @@
     "zip": "https://github.com/bbonsen/solidcraftGearsPlugin/releases/download/v0.15.1/gears-0.15.1.zip",
     "notes": "A fix for worm wheels with many starts.\n\n## Fixed\n\n- **Worm wheel with more starts than the diameter factor** ([#2](https://github.com/bbonsen/solidcraftGearsPlugin/issues/2)). With, say, 6 starts and diameter factor 5, the worm was built and told you to make its wheel with the same settings, but the wheel then failed with \"helix_angle: must be 0..=45 degrees\", a field the worm wheel doesn't have. The wheel's helix angle is the worm's lead angle, atan(starts / diameter factor), and it may be at most 45°. Now:\n  - the worm wheel stops before building anything and says so on **Diameter factor**: \"must be at least 6 for a worm wheel with 6 starts … or use at most 5 starts\";\n  - the worm's reply says no worm wheel can be made for those settings, instead of pointing you to the worm wheel;\n  - the README notes that a worm wheel needs a diameter factor of at least the number of starts.\n\nEverything else is as in 0.15.0, including the meshing hypoid pairs.\n\n## Install\n\nRemove the older Gears in **Preferences › Plugins**, then **Install plugin…** and pick **gears-0.15.1.zip**. Requires SolidCraft 0.46.0 or later."
    },
-   "downloads": 572,
+   "downloads": 575,
    "image": "https://raw.githubusercontent.com/bbonsen/solidcraftGearsPlugin/main/icons/banner.png",
    "has_topic": true,
    "category": "Gears & motion",
@@ -825,7 +793,7 @@
     "zip": "https://github.com/0ndrec/solidcraft-topopt/releases/download/v0.13.0/topopt-0.13.0.zip",
     "notes": "Topology optimization for SolidCraft: pick a body, its supports and loads, and get a light, stiff part as a mesh or a solid.\n\n**Needs SolidCraft 0.55 or later.** Tested with 0.58.0 and 0.60.1.\n\n**New in 0.13.0**\n- **Create body repairs the mesh** before making it a solid (SolidCraft's Convert Mesh with Repair: holes, doubled, flipped and stray facets). The bracket that SolidCraft 0.50 could not sew (`sew: unsupported edge contact`) now converts in 17 s.\n- **Tooltips.** Every TopOpt command says what it does in its ribbon button's and menu row's tooltip.\n- **The smoother is one list** on the Mesh tab instead of three switches.\n- If SolidCraft cannot make a solid, nothing is inserted and its message says why: since SolidCraft 0.58 a failed command ends a plugin's whole run, so the plugin cannot fall back to the mesh body by itself. Re-mesh with the HC smoother and try again, or untick \"Create body makes a solid\" to insert the mesh body.\n\n**Not yet**\n- Rebuilding the solid's faces as planes and cylinders (Convert Mesh's Reconstruct) was refused on every optimized part tried, after minutes, so the faces stay triangles.\n- Checking the sandbox budget before Optimize: SolidCraft's limits query is not yet available to plugins with panels.\n\n**Assets**\n- `topopt-0.13.0.zip`: the plugin. Install it from Preferences › Plugins (or from the SolidCraft Workshop), then restart SolidCraft.\n- `topopt-solvers-0.13.0-windows-x64.zip`: TopOpt Solver (all CPU cores) and TopOpt CUDA Solver (NVIDIA GPU), optional. Run one on the folder granted to the plugin as `results`; Optimize then hands the run to it.\n\nLicence: Apache-2.0."
    },
-   "downloads": 442,
+   "downloads": 445,
    "image": "https://raw.githubusercontent.com/0ndrec/solidcraft-topopt/main/docs/images/cover.png",
    "has_topic": false,
    "category": "Analysis & simulation",
@@ -901,7 +869,7 @@
    "stars": 11,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-16T21:59:22Z",
+   "updated": "2026-12-23T03:41:22Z",
    "created": "2026-12-03T00:26:59Z",
    "release": {
     "tag": "v0.5.0",
@@ -910,7 +878,7 @@
     "zip": "https://github.com/CAMCarve/Carvepath/releases/download/v0.5.0/carvepath.zip",
     "notes": "Carvepath now needs **SolidCraft 0.62.0** or newer (it needed 0.59.0); older releases refuse to\ninstall it. Export G-code is unchanged apart from its version and still runs on 0.59.0.\n\n- Changed: a toolpath form's **Tool** dropdown lists each tool by number and name (\"T2 - 1/4 in\n  end mill\") instead of bare tool numbers. Any tool number is offered, not only T1 to T99. The\n  dropdown still lists only the tools this toolpath can use, and **None** still uses the form's\n  own settings. Scripts and other plugins send the tool as before (\"T5\", or \"none\").\n- Changed: the ribbon's **Toolpaths** button and its menu item show the Toolpaths panel straight\n  away, without a dialog that only says \"This entry has no settings\". Every Carvepath command\n  without settings is marked the same way, so any later button for one runs at once too."
    },
-   "downloads": 493,
+   "downloads": 498,
    "image": null,
    "has_topic": true,
    "category": "Gears & motion",
@@ -960,7 +928,7 @@
     "zip": "https://github.com/stritti/revmesh/releases/download/v0.13.0/revmesh-0.13.0.zip",
     "notes": "## [0.13.0](https://github.com/stritti/revmesh/compare/v0.12.0...v0.13.0) (2026-12-20)\n\n\n### Features\n\n* **combined:** spherical cuts for dimples, measured on a new blind family `bowl` (roadmap 11.3) ([#325](https://github.com/stritti/revmesh/issues/325)) ([1015c5a](https://github.com/stritti/revmesh/commit/1015c5ad2967535cf2667f6a9bea3a658b75be61))\n* **core:** conical curved cuts (roadmap 11.3, RM-033) ([#339](https://github.com/stritti/revmesh/issues/339)) ([f5e4875](https://github.com/stritti/revmesh/commit/f5e4875bbe293f76225fb3b35883d5cba3559ab1))\n* **cuts:** blind round slots and grooves with a curved roof meet at their ends (roadmap 11.3) ([#324](https://github.com/stritti/revmesh/issues/324)) ([a9e35ea](https://github.com/stritti/revmesh/commit/a9e35ea2efba4bb2f20065db50d879a497509666))\n\n\n### Bug Fixes\n\n* **ring-core:** spread a sharp rim's corners evenly round the circle (roadmap 11.4) ([#322](https://github.com/stritti/revmesh/issues/322)) ([be6b1e1](https://github.com/stritti/revmesh/commit/be6b1e1f785de4b6eb38cfc20afe34d9ecc59f39))\n\n\n### Performance\n\n* **recognize:** allocate rotated meshes on demand ([#342](https://github.com/stritti/revmesh/issues/342)) ([4c61aed](https://github.com/stritti/revmesh/commit/4c61aed0019c0f08200d2c12a16e32dc7db67727))\n* **recognize:** compute prism_axes once, reuse mesh volume ([#337](https://github.com/stritti/revmesh/issues/337)) ([1331a49](https://github.com/stritti/revmesh/commit/1331a4953369f771e20cae60a613c14c3eb6b17a))\n* **recognize:** rotate mesh into X/Y frames once, share between loops ([#341](https://github.com/stritti/revmesh/issues/341)) ([72a2423](https://github.com/stritti/revmesh/commit/72a24231e2a8c5eba98740b2f355ac725ec8aed8))\n* **recognize:** try the lathe right after the prisms, size the combined silhouette lists once (roadmap 11.5) ([#321](https://github.com/stritti/revmesh/issues/321)) ([a66e198](https://github.com/stritti/revmesh/commit/a66e19873f4266321306428f737ec9fa5ca01732))\n\n\n### Documentation\n\n* align revmesh 0.13.0 compatibility and roadmap ([#340](https://github.com/stritti/revmesh/issues/340)) ([51866b8](https://github.com/stritti/revmesh/commit/51866b8a8cb50a95ae146e161f98c59cfd474af5))"
    },
-   "downloads": 1569,
+   "downloads": 1577,
    "image": "https://raw.githubusercontent.com/stritti/revmesh/main/docs/public/examples/nema17-motor-plate.png",
    "has_topic": true,
    "category": "Import & export",
@@ -1012,7 +980,7 @@
     "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.25.0/gen-design-engine-0.25.0.zip",
     "notes": "Fluid topology optimisation. The new **flowopt** tool designs a flat fluid passage inside a body you draw as its space: the passage with the least pressure loss (Borrvall and Petersson's method), checked as **flow-check** does and saved as a new body, \"Optimised passage\", in a copy of the design. A 45 mm bend at resolution 128 takes about 19 s on one core. The flow solver also keeps its step count flat when cells are between fluid and solid (a Darcy multigrid in the pressure block). The plugin's entries inside SolidCraft work as before. Tested on SolidCraft 0.69.1 (run-all 9/9).\n\nInstall: download gen-design-engine-0.25.0.zip, check it against the .sha256, then install it in SolidCraft (Plugins > Install). The flowopt tool runs outside SolidCraft: build it from the repository with `cargo build --release --bins` (README, \"Command-line tools\")."
    },
-   "downloads": 1124,
+   "downloads": 1134,
    "image": "https://raw.githubusercontent.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/main/docs/showcase/demo-dark.gif",
    "has_topic": false,
    "category": "Analysis & simulation",
@@ -1116,7 +1084,7 @@
     "zip": "https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/download/v0.24.1/examples-joints.zip",
     "notes": "Woodworking joints for SolidCraft, as a command plugin. This version changes nothing in the plugin: its listing on the [SolidCraft Workshop](https://workshop.solidcraft.io/plugin/williamhjkl/wood-joinery) had a summary longer than the Workshop takes (160 characters), so 0.24.0 could not be listed there. It needs SolidCraft 0.55.0 or later.\n\n## Install\n\nYou need the SolidCraft desktop application, **version 0.55.0 or later**. Checked on SolidCraft 0.55.0, 0.64.0, 0.68.0 and 0.69.1. On SolidCraft 0.50 to 0.54, install [v0.18.1](https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/tag/v0.18.1) instead.\n\n1. Download `wood-joinery-en.zip` (English) or `wood-joinery-fr.zip` (French) below. Do not take the \"Source code\" archives, and do not unzip the file.\n2. In SolidCraft, open Preferences › Extensions. If an older version is installed, click Remove on its card first.\n3. Click Install plugin… and pick the file. It asks for the same commands as 0.24.0.\n4. Restart SolidCraft.\n\nInstall one package only. Both have the same plugin id. Your designs keep their joints.\n\nThe joints are those of [0.24.0](https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/tag/v0.24.0): in a design set to inches, the sizes the plugin picks go to inch steps and its messages give inches. The demo designs and the guides are those of 0.23.1.\n\n## Fixed\n\n- **The Workshop listing.** The summary in `solidcraft-workshop.json` is now 154 characters, within the Workshop's 160."
    },
-   "downloads": 1603,
+   "downloads": 1606,
    "image": "https://raw.githubusercontent.com/WilliamHJKL/solidcraft-wood-joinery/main/docs/mortise-tenon.png",
    "has_topic": true,
    "category": "Woodworking",
@@ -1159,7 +1127,7 @@
     "zip": "https://github.com/Sooner4500/solidcraft-custom-threads/releases/download/v0.4.0/custom-threads.zip",
     "notes": "**Full Changelog**: https://github.com/Sooner4500/solidcraft-custom-threads/compare/v0.3.0...v0.4.0"
    },
-   "downloads": 1110,
+   "downloads": 1114,
    "image": "https://raw.githubusercontent.com/Sooner4500/solidcraft-custom-threads/main/docs/images/printed-test-parts.jpg",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1197,7 +1165,7 @@
    "stars": 7,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:35:50Z",
+   "updated": "2026-12-23T04:57:07Z",
    "created": "2026-11-23T20:40:03Z",
    "release": {
     "tag": "v0.19.1",
@@ -1206,7 +1174,7 @@
     "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.19.1/sw2sc-0.19.1.zip",
     "notes": "### Fixed\n- The plugin's reader decodes `moBoss_c` as a boss, matching the Python reader.\n- Write equal opposing boss depths as a symmetric total span and unequal blind depths as two distances (issues #6 and #12). Preserve separate construction axes when resolving repeated line handles, constrain origin distances to the fixed origin, and prevent sketch IDs from being mistaken for reference planes in Python. Correct the Python relation tolerance to 0.05 mm.\n- Resolve grouped horizontal and vertical lines independently in Rust and use the sketch's unresolved operands to rank curve-numbering shifts, matching the Python writer.\n- Preserve the implicit sketch origin when recovered construction lines reference it, preventing a missing-point panic.\n- Keep importer loss reports within SolidCraft's text and item limits, retaining full report entries in the report details when needed.\n\n### Added\n- A part rebuilt from its feature tree keeps its body and face colours when it is rebuilt as one body. Python and Rust.\n\n\n\n## Install\n\nIn SolidCraft: Preferences > Plugins > Install plugin..., choose `sw2sc-0.19.1.zip` and allow the memory it asks for."
    },
-   "downloads": 611,
+   "downloads": 613,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
@@ -1257,7 +1225,7 @@
     "zip": "https://github.com/Mechmoth/solidcraft-mould-maker/releases/download/v0.5.2/mould-maker-0.5.2.zip",
     "notes": ""
    },
-   "downloads": 627,
+   "downloads": 628,
    "image": "https://raw.githubusercontent.com/Mechmoth/solidcraft-mould-maker/main/docs/round-exploded.png",
    "has_topic": true,
    "category": "3D printing",
@@ -1348,7 +1316,7 @@
     "zip": "https://github.com/jbae-89/CableCauldron/releases/download/v0.35.0/cablecauldron-0.35.0.zip",
     "notes": "# 0.35.0\r\n- Routes without wire ducts. Wires now run along the chassis floor, square round the parts and beside other wires. They never go under a board or past the plate's edge.\r\n- Wire ducts: works with slots of any spacing. A wire already in the way moves over when that saves a crossing.\r\n- Short wires between angled terminals or two boards go straight across. Short wires that must cross go over each other in a low arch, where they used to end as straight placeholders.\r\n- Cable breakout: the conductors no longer run through each other where the jacket ends, and the jacket no longer clips the edge of the duct's slot.\r\n- Bunch never leaves a wire running through another, and names any wires that couldn't join.\r\n- Dress: ties and spiral wrap are sized to the wires. Dressing again replaces the old dress.\r\n- Fixed: a cable added after a ground wire no longer gets a green-yellow jacket.\r\n- Fixed: Bunch could move a wire's end off its terminal.\r\n- Fixed: Insert Wire failing with \"couldn't find where to cut\".\r\n- New: a one-page [feature guide](https://github.com/jbae-89/CableCauldron/blob/main/docs/FEATURES.md)."
    },
-   "downloads": 18,
+   "downloads": 19,
    "image": "https://raw.githubusercontent.com/jbae-89/CableCauldron/main/docs/images/hero.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1437,7 +1405,7 @@
     "zip": "https://github.com/Xusr404/solidcraft-honeycomb-plugin/releases/download/v0.2.1/solidcraft-honeycomb.zip",
     "notes": "**Full Changelog**: https://github.com/Xusr404/solidcraft-honeycomb-plugin/compare/0.2.0...v0.2.1"
    },
-   "downloads": 1223,
+   "downloads": 1225,
    "image": "https://raw.githubusercontent.com/Xusr404/solidcraft-honeycomb-plugin/main/docs/honeycomb-screenshot.png",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -1461,7 +1429,7 @@
    "name": "MoldCraft",
    "description": "Molds round a part: injection mold inserts, a casting mold, a silicone pour box, a rigid mother mold with a tight silicone layer, and pour and vent holes cut after the fact.",
    "note": null,
-   "version": "0.8.1",
+   "version": "0.8.2",
    "entries": [
     "casting-mold",
     "injection-mold",
@@ -1469,13 +1437,13 @@
     "silicone-mold",
     "mold-ports"
    ],
-   "commands": 33,
+   "commands": 34,
    "permissions": [],
    "topics": [],
    "stars": 5,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-22T20:58:01Z",
+   "updated": "2026-12-23T05:25:05Z",
    "created": "2026-12-11T16:29:42Z",
    "release": {
     "tag": "v0.8.1",
@@ -1484,7 +1452,7 @@
     "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.8.1/solidcraft-mold.zip",
     "notes": "**Needs SolidCraft 0.68.0 or newer.**\r\n\r\nFixes:\r\n- A part inside a turned component (turned 90, 180 or 270 degrees, about any axis, or nested) now gets the same mold as the same part at the top of the design. Before, the spout, parting height or stalk could be in the wrong place without a warning (#25, fixed in #26 by @mkinney). SolidCraft may ask you to approve the plugin again: it now reads where a component stands.\r\n- Casting mold: a part whose base is slightly tilted or crowned is now parted where all of its base has started, not at its lowest spot, where the whole cavity was closed inside the top half (#27). A parting height you type that only touches the part at a spot or an edge is refused, with a height that works."
    },
-   "downloads": 191,
+   "downloads": 195,
    "image": "https://raw.githubusercontent.com/Cyber-Tec-3D/solidcraft-mold/main/docs/halves.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -1536,7 +1504,7 @@
     "zip": "https://github.com/trentster/curve-generator/releases/download/v1.0.8/curve-generator-1.0.8.zip",
     "notes": "- Workshop listing: the permissions now match what the plugin does (its own storage and preview; it never changes application settings). The plugin itself is unchanged from 1.0.6.\n\nInstall: download curve-generator-1.0.8.zip, then in SolidCraft choose File ▸ Plugins…, click Install plugin… and pick the zip."
    },
-   "downloads": 281,
+   "downloads": 283,
    "image": "https://img.youtube.com/vi/9M64gUXPflk/hqdefault.jpg",
    "has_topic": false,
    "category": "Woodworking",
@@ -1715,7 +1683,7 @@
     "zip": "https://github.com/Starkhammar/solidcraft-gearwright/releases/download/v0.5.1/gears-0.5.1.zip",
     "notes": "A fix for SolidCraft 0.64.\n\n- **Edit works again on SolidCraft 0.64.** There, Edit Gear stopped with \"ambiguous feature `g1 Bore`\" for any gear with a bore, and for a gear whose body has holes or spokes. Edits that move a gear train were hit the same way. Create and Mate were not affected.\n- **Gears you already made stay editable.** Nothing is renamed and nothing in your designs changes.\n- If you have given a feature of your own the same name as one of a gear's features (for example `g1 Bore`), Edit says so and asks you to rename it, and changes nothing.\n\nNo new permissions. Designs made with earlier versions open unchanged.\n\n**Install:** in SolidCraft, install from this repository's address, or download `gears-0.5.1.zip` below and install it as a plugin. The file keeps the plugin's internal name, `gears`.\n\n**User manual:** `Gearwright-0.4.0-User-Manual.pdf` (40 pages, for people new to gears). It is the 0.4.0 manual; it does not yet cover ball bearings (the in-app manual does).\n\nTested with SolidCraft 0.65.0 (the full tests). The fix was also seen to work on 0.64.0."
    },
-   "downloads": 551,
+   "downloads": 554,
    "image": "https://raw.githubusercontent.com/Starkhammar/solidcraft-gearwright/main/docs/images/train.gif",
    "has_topic": true,
    "category": "Gears & motion",
@@ -1869,7 +1837,7 @@
     "zip": "https://github.com/bbonsen/solidcraftPropellerPlugin/releases/download/v0.5.1/propellers-0.5.1.zip",
     "notes": "A fix for the high-speed marine propeller's shaft bore.\n\n## Install\n\nDownload **propellers-0.5.1.zip** below and install it from **Preferences › Plugins › Install plugin…** (remove 0.5.0 first if replacing is refused). It asks for no permissions. **Requires SolidCraft 0.55.0 or later.**\n\n## Fixed\n\n- **High-speed marine: the bore is clear again.** The ribs that hold the shaft hub inside the exhaust barrel started too close to the axis and filled part of the bore. With the defaults they reached 8.4 mm from the axis, inside the 22 mm bore, so the prop would not go onto its shaft ([#2](https://github.com/bbonsen/solidcraftPropellerPlugin/issues/2)). Each rib now starts halfway through the shaft hub's wall, so it still joins the hub but never reaches the bore, whatever the bore and shaft hub sizes. A unit test checks this for several bore and hub sizes.\n\nNothing else changes: the other types build exactly as in 0.5.0, and scripts need no changes.\n\n## Notes\n\nChecked with SolidCraft 0.55.0's own `plugin check` and `plugin test`. Not yet tried in the desktop app.\n\nMIT licensed."
    },
-   "downloads": 335,
+   "downloads": 336,
    "image": "https://raw.githubusercontent.com/bbonsen/solidcraftPropellerPlugin/main/banner.jpg",
    "has_topic": true,
    "category": "Aero & marine",
@@ -1915,7 +1883,7 @@
     "zip": "https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.3.0/solidcraft-3d-printing-holes.zip",
     "notes": "**Full Changelog**: https://github.com/SB97/solidcraft-3d-printing-holes/compare/v0.2.2...v0.3.0"
    },
-   "downloads": 1021,
+   "downloads": 1022,
    "image": "https://raw.githubusercontent.com/SB97/solidcraft-3d-printing-holes/main/docs/cover.png",
    "has_topic": true,
    "category": "3D printing",
@@ -1957,7 +1925,7 @@
     "zip": "https://github.com/kaustubhg1/bearing-generator/releases/download/v0.3.4/bearing-generator-0.3.4.zip",
     "notes": "## 0.3.4 · 13 December 2026\n\n### Changed\n\n- The thrust cage now uses a revolved circular arc in every pocket. This replaces the straight chamfer in v0.3.3. The ball is designed to ride on the concave face below the rim.\n- With 4 mm balls and the default 3.80 mm opening, the seat radius is 3.20 mm. Nominal contact lies about 0.19 mm below the top edge after the cage settles. **Cage opening diameter** still accepts 85–98% of the ball diameter.\n- Updated the SolidCraft assembly, printable 3MF, pocket section and gallery.\n\n### Using the update\n\nInstall bearing-generator-0.3.4.zip. Choose **Thrust Ball Bearing → Cage only** with the same dimensions, ball count and clearance as your existing thrust bearing. The washers and deep-groove design are unchanged. Assemble with the wide pocket openings facing down.\n\nThe default assembly and both opening limits for 3 mm balls passed CAD overlap checks. The three print meshes are closed. Physical contact, stress and wear depend on the print and have not been tested.\n\n[Illustrated guide](https://github.com/kaustubhg1/bearing-generator#thrust-ball-bearing)"
    },
-   "downloads": 134,
+   "downloads": 135,
    "image": "https://raw.githubusercontent.com/kaustubhg1/bearing-generator/main/images/inside.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -2015,7 +1983,7 @@
     "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v26.12.23/easypdm-plugin.zip",
     "notes": "**In short:** downloading an item again no longer loses changes you made to its design. Updating is recommended for everyone who downloads designs with the companion.\r\n\r\nThis is 26.12.22.1 under a version number the SolidCraft Workshop accepts: it takes three numbers, not four. Whoever has 26.12.22.1 already needs nothing new.\r\n\r\nUpdate: quit the companion (Quit in its icon's menu), unpack the new companion zip over the old one and start it again. The plugin has not changed: there is nothing to reinstall in SolidCraft. The EasyPDM server stays as it is.\r\n\r\n### Fixed\r\n- **Download keeps your changes.** Downloading an item again replaced a design you had changed since, without a word, and removed the `.bak` SolidCraft had made of it. A changed design is now kept beside the downloaded one as `… (mine date time).sc`, and the message says so; your `.bak` stays. The first download after this update keeps such a copy also of designs you did not change, because older versions did not note what they had downloaded."
    },
-   "downloads": 404,
+   "downloads": 407,
    "image": "https://raw.githubusercontent.com/pawelcel/EasyPDM-SolidCraft-Addon/main/docs/images/banner.png",
    "has_topic": true,
    "category": "Workflow",
@@ -2114,7 +2082,7 @@
     "zip": "https://github.com/rob089/solidcraft-gear-kit/releases/download/v1.0.0/gear-kit-1.0.0.zip",
     "notes": "First release.\n\n- Spur, helical and herringbone gears with a mating gear, ring gear or rack\n- Straight bevel gears\n- Worm drives\n- Timing pulleys for GT2, HTD, T, MXL and XL belts\n- Edit Gears: change gears and pulleys after they are built, in place\n\nRequires SolidCraft 0.50.0 or later. Install: **Plugins › Install plugin…** in SolidCraft, then pick `gear-kit-1.0.0.zip`."
    },
-   "downloads": 799,
+   "downloads": 800,
    "image": "https://raw.githubusercontent.com/rob089/solidcraft-gear-kit/master/docs/images/gallery.png",
    "has_topic": true,
    "category": "Gears & motion",
@@ -2318,7 +2286,7 @@
     "zip": "https://github.com/41Opty41/solidcraft-parasolid/releases/download/v0.3.2/solidcraft-parasolid-0.3.2.zip",
     "notes": "## solidcraft-parasolid v0.3.2\n\nLarge-file memory & streaming release for SolidCraft \\\u000b0.50.0+\\:\n\n- **4 GiB importer memory ceiling:** Raised \\solidcraft-parasolid\\ \\\runtime.limits.memory_mib\\ from \\128\\ to \\4096\\ so large Parasolid \\.x_t\\/\\.x_b\\/\\.prt\\ files can load in WebAssembly without hitting the 128 MiB cap ([#2](https://github.com/41Opty41/solidcraft-parasolid/pull/2) by @tommrazek).\n- **Zero-copy \\.x_t\\ parsing (\\xtopen-core\\):** Eliminated the full-file newline-stripping buffer copy in \\xt.rs\\, parsing directly over the input slice with stack-backed \\SmallTok\\ handling for CRLF/LF line wraps.\n- **Peak-memory reduction in \\solidcraft-parasolid-wasm\\:** Pre-reserved exact input buffer capacity (\\\try_reserve_exact\\), dropped the raw input and B-rep buffers before STEP/JSON phases, and streamed design JSON directly to \\design::write\\ in 1 MiB chunks.\n- **Verification:** \\cargo test --workspace\\ (9/9), \\solidcraft-cli plugin test --require-cases\\ (\\solidcraft-parasolid 0.3.2\\: 14/14, \\solidcraft-parasolid-export 0.1.0\\: 3/3), plus a synthetic 400 MiB \\.x_t\\ E2E import (~7.5 s).\n\n## New Contributors\n* @tommrazek made their first contribution in https://github.com/41Opty41/solidcraft-parasolid/pull/2\n\n**Full Changelog**: https://github.com/41Opty41/solidcraft-parasolid/compare/v0.3.1...v0.3.2"
    },
-   "downloads": 510,
+   "downloads": 512,
    "image": "https://raw.githubusercontent.com/41Opty41/solidcraft-parasolid/main/assets/social-preview.png",
    "has_topic": true,
    "category": "Import & export",
@@ -2367,7 +2335,7 @@
     "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-0.5.3.zip",
     "notes": "![Illustrative Sign Maker cover showing rounded screw tabs and disc magnet pockets](https://raw.githubusercontent.com/postmanpat-303/SignMaker-for-SolidCraft/v0.5.3/docs/sign-maker-v0.5.3-cover.png)\r\n\r\n**Sign Maker v0.5.3** adds embedded magnets, curved mounting tabs, and a way to edit your latest sign's settings.\r\n\r\n- **Embedded magnets.** On rectangular signs, choose up to 32 disc pockets, with 6 × 2, 8 × 3, 10 × 3 mm and custom sizes. Sign Maker checks the layout, keeps clearance from screw holes, and thickens the backing as needed. The dialog shows the pocket ceiling and finished backing thickness.\r\n- **Curved screw tabs.** Wider, rounded shoulders blend external mounting tabs into Rectangle and Follow Text backings where the outline has space.\r\n- **Edit Sign.** Open your latest sign's saved settings from the Model ribbon, preview your changes, then choose **Apply**. Works for signs created with this release whose features are intact at the end of the timeline. Undo restores the previous sign.\r\n\r\nFor magnets, set a pause **before the first layer that covers the pockets**. In the 0.20 mm OrcaSlicer example, six 6 × 2 mm pockets stayed open at Z 3.2 mm and were first bridged at Z 3.4 mm. Check your own layer preview.\r\n\r\n![SolidCraft section showing six enclosed magnet pockets](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-v0.5.3-magnet-pocket-section.png)\r\n\r\n**Install** the plugin ZIP through SolidCraft desktop **Preferences → Plugins → Install plugin…**. Requires SolidCraft 0.66.0 or later. [Full instructions](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/blob/v0.5.3/plugin/README.md)\r\n\r\nVerified in SolidCraft 0.66.0 and in an OrcaSlicer test slice. Physical fit and mounting strength still need a print test.\r\n\r\nBy Del (postmanpat)."
    },
-   "downloads": 440,
+   "downloads": 442,
    "image": "https://raw.githubusercontent.com/postmanpat-303/SignMaker-for-SolidCraft/main/docs/sign-maker-v0.5.3-cover.png",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -2595,7 +2563,7 @@
     "zip": "https://github.com/bbonsen/solidcraftAirfoilPlugin/releases/download/v0.3.0/solidcraft-airfoil-0.3.0.zip",
     "notes": "Airfoil and wing designer plugin for SolidCraft.\n\nInstall: in SolidCraft, **Preferences > Plugins > Install plugin…** and pick the zip, or unzip it into your SolidCraft plugins folder. See the README.\n\n## What's Changed\n* Read comma-separated coordinates again when they have no points by @bbonsen in https://github.com/bbonsen/solidcraftAirfoilPlugin/pull/6\n* Keep a title's trailing numbers when a .dat is flattened by @bbonsen in https://github.com/bbonsen/solidcraftAirfoilPlugin/pull/7\n* Double trapezoid: loft through exactly the requested sections by @bbonsen in https://github.com/bbonsen/solidcraftAirfoilPlugin/pull/8\n* Keep coordinate pairs on the title's line in a two-line paste (#9) by @bbonsen in https://github.com/bbonsen/solidcraftAirfoilPlugin/pull/10\n\n## New Contributors\n* @bbonsen made their first contribution in https://github.com/bbonsen/solidcraftAirfoilPlugin/pull/6\n\n**Full Changelog**: https://github.com/bbonsen/solidcraftAirfoilPlugin/compare/v0.2.0...v0.3.0"
    },
-   "downloads": 272,
+   "downloads": 273,
    "image": "https://raw.githubusercontent.com/bbonsen/solidcraftAirfoilPlugin/main/docs/banner.png",
    "has_topic": true,
    "category": "Aero & marine",
@@ -2900,7 +2868,7 @@
     "zip": "https://github.com/Starkhammar/solidcraft-casewright/releases/download/v0.1.1/casewright-0.1.1.zip",
     "notes": "Casewright 0.1.1 mends the dialogs on SolidCraft 0.56.0 and comes with a user manual.\n\n- **The dialogs work again.** SolidCraft 0.56.0 ignored everything Casewright's dialog sent, so 0.1.0's dialog showed no live line and no greyed choices. Now the live line with the outside size and the screws is back, and so are the greyed fields with their reasons and the narrowed choices (such as only M2 and M2.5 for a Raspberry Pi 4).\n- **Cases made with 0.1.0 edit as before.** Every value is spelled as in 0.1.0.\n- **A script's run gets what the dialog gets.** A value the dialog does not offer is refused, and a field left out takes the dialog's value (a HAT's spacers 11 mm, not 8). So an Adafruit ItsyBitsy (size and holes) with Headers left out is now built with headers none, the only choice that holds it.\n- **User manual:** `Casewright-0.1.1-User-Manual.pdf` below, 36 pages for beginners: from a board on the desk to a printed, screwed-together case.\n\n**Install or update:** in SolidCraft, Preferences › Plugins › Install from URL… with `Starkhammar/solidcraft-casewright`, or download `casewright-0.1.1.zip` below and choose Install plugin…. No new permissions; up to 50 million fuel per run, as 0.1.0.\n\nTested with SolidCraft 0.56.0 (headless, and in the app), on macOS. Tested again on 2026-12-15, unchanged, with SolidCraft 0.65.0 (headless): all checks pass."
    },
-   "downloads": 340,
+   "downloads": 342,
    "image": "https://raw.githubusercontent.com/Starkhammar/solidcraft-casewright/main/docs/images/showcase.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -2974,7 +2942,7 @@
    "name": "Cutwork",
    "description": "Turns a cabinet model into cut sheets: flat parts, nested sheets, G-code or Biesse CIX, nest sheets and labels.",
    "note": null,
-   "version": "0.8.0",
+   "version": "0.9.2",
    "entries": [
     "Section body",
     "List panels",
@@ -2992,27 +2960,23 @@
    "stars": 1,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:00:01Z",
+   "updated": "2026-12-22T22:06:03Z",
    "created": "2026-12-17T04:24:43Z",
    "release": {
-    "tag": "v0.9.1",
-    "url": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.9.1",
-    "date": "2026-12-22T21:00:02Z",
-    "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.9.1/cutwork-0.9.1.zip",
-    "notes": "0.9.1 writes the folding head cut , and SlabLabs now sits under Woodwork in the README. The 0.2 mm left at the fold is still a placeholder. For folds in 3/4\" board, set Part spacing to 56 mm or more."
+    "tag": "v0.9.2",
+    "url": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.9.2",
+    "date": "2026-12-22T22:06:04Z",
+    "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.9.2/cutwork-0.9.2.zip",
+    "notes": "Miterfolds with a vbit or saw\r\n\r\nHow it cuts\r\n\r\nIt's one program with no added stop. All the saw cuts on a sheet come first, so the strips come out at the change to the folding head.\r\nThe report and nest sheet both have a loose strip note, because other shops' machines may not pause or be guarded like yours.\r\nIt leaves 0.1 mm at the fold, as in the program. The saw depth follows the board thickness, so nobody has to retype the 19.\r\nThe saw runs well past the end of a fold. In 19 mm board, 83 mm of part spacing always clears it. With less, Cutwork checks each fold and stops for review if the saw would hit another part."
    },
-   "downloads": 9,
+   "downloads": 11,
    "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg",
    "has_topic": false,
    "category": "Woodworking",
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/cutwork",
    "slug": "cutwork",
    "icon": "icons/cutwork.svg",
-   "tested": {
-    "label": "✓ Loads in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
-   },
+   "tested": null,
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -3127,7 +3091,7 @@
     "zip": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/releases/download/v0.26.3/fdm-toolkit-0.26.3.zip",
     "notes": "# FDM Toolkit 0.26.3\n\n- Added context help links (`x-solidcraft-help`) pointing to documentation.\n- Requires SolidCraft 0.68.0 or newer."
    },
-   "downloads": 383,
+   "downloads": 385,
    "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-fdm-toolkit/main/images/workshop-card.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -3381,7 +3345,7 @@
     "zip": "https://github.com/80think/solidcraft-igus-bearings/releases/download/v0.2.3/igus-bearings.zip",
     "notes": "Initial public release of the native SolidCraft (v0.54+) Rust WebAssembly plugin for metric igus iglidur plain bearings:\n\n- **1,295 deduplicated metric bearings** across all 12 catalog categories\n- **Bidirectional cross-filtering** (`d1`, `d2`, `b1`, and flange/pin-hole variants) with automatic dimension reset on category change\n- **Dark-slate CAD grid swatches** and 1-line category usage guides\n- **Native multi-hole bore seating** (`parts.seats` + `joint.create`) with flip toggle and live 3D preview\n- **Zero elevated permissions** required\n\n### Install in SolidCraft\n**Preferences → Plugins → Install from URL…** → `80think/solidcraft-igus-bearings`\n\n\n**Full Changelog**: https://github.com/80think/solidcraft-igus-bearings/commits/v0.2.3"
    },
-   "downloads": 167,
+   "downloads": 168,
    "image": "https://raw.githubusercontent.com/80think/solidcraft-igus-bearings/main/assets/bearings-grid.png",
    "has_topic": false,
    "category": "Hardware & fasteners",
@@ -3424,7 +3388,7 @@
     "zip": "https://github.com/CP304/solidcraft-infill/releases/download/v0.3.2/infill.zip",
     "notes": "Infill for SolidCraft 0.3.2 (tested on SolidCraft 0.59).\n\n- True 3D honeycomb: truncated octahedra on a body-centred cubic lattice, walls in all three directions\n- Up to eight zones, added with + Add zone, each one side of an XY/XZ/YZ plane or a flat face, with its own pattern and density\n- Readable feature names and one browser group for the sketches\n- One language per package: infill.zip English, infill-de.zip German. Pick the one that matches SolidCraft's own language, since the app writes parts of every dialog itself (Preview, Cancel, Run).\n\nInstall: Settings > Plugins > Install plugin, pick the zip, restart SolidCraft."
    },
-   "downloads": 107,
+   "downloads": 109,
    "image": "https://raw.githubusercontent.com/CP304/solidcraft-infill/main/docs/live_lid_section.png",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -3753,7 +3717,7 @@
     "zip": "https://github.com/JPDoesDev/TubeCraft/releases/download/v0.4.1/tubecraft-0.4.1.zip",
     "notes": "Hardening, after a security review. No change to the tubes made from an ordinary design.\n\n- Changed: the release zip is built by the release workflow from the tagged source, with its\n  SHA-256 and a build attestation, and is no longer kept in the repository (nor is the built\n  component). See [SECURITY.md](SECURITY.md).\n- Changed: the component no longer holds folder names of the machine it was built on.\n- Fixed: a body named like a tube with any text in brackets (`Tube 01 (spare)`) was taken for a\n  piece of that tube and could be cut. Only the numbered pieces SolidCraft makes (`Tube 01 (2)`)\n  are.\n- Fixed: a perpendicular cope removes only the cut face SolidCraft says it made and the pieces\n  of its own split, never a body that only has the expected name. The run stops if the face was\n  not made.\n- Fixed: sizes read from the design are checked. A pipe with a diameter that is not above 0 and\n  at most 2 m is skipped with a warning, and a wall that is no wall counts as a solid bar.\n- Fixed: a path of more than 500 curves or longer than 100 m is refused, where it could use up\n  the run's memory or time.\n- Fixed: a very large number in a body name could wrap round and give a name already used.\n\n\nSHA-256 of `tubecraft-0.4.1.zip`: `297f83cb2ba2a5ba766961deff927aa9b9a7cf9e19db7037635d8f41ca29a90b`\n\nCheck where it was built: `gh attestation verify tubecraft-0.4.1.zip --repo JPDoesDev/TubeCraft`"
    },
-   "downloads": 197,
+   "downloads": 198,
    "image": "https://raw.githubusercontent.com/JPDoesDev/TubeCraft/main/docs/images/example-node.png",
    "has_topic": true,
    "category": "CNC, laser & tubes",
@@ -3981,7 +3945,7 @@
     "zip": "https://github.com/reztierk/solidcraft-3mf-color-plugin/releases/download/v0.1.1/threemf-color.zip",
     "notes": "Added `solidcraft-workshop.json` and screenshots for SolidCraft Workshop listing.\n\n### Changes\n- Added `solidcraft-workshop.json` manifest at repository root (`schema: 1`, `id: threemf-color`, `category: importers`).\n- Included `assets/screenshot.jpg` and `assets/options-dialog.png` at release tag `v0.1.1`."
    },
-   "downloads": 89,
+   "downloads": 90,
    "image": "https://raw.githubusercontent.com/reztierk/solidcraft-3mf-color-plugin/main/assets/screenshot.jpg",
    "has_topic": false,
    "category": "3D printing",
@@ -4390,7 +4354,7 @@
    "stars": 0,
    "issues": true,
    "license": "GPL-3.0",
-   "updated": "2026-12-22T18:42:55Z",
+   "updated": "2026-12-23T01:09:32Z",
    "created": "2026-12-22T04:01:35Z",
    "release": {
     "tag": "v0.2.1",
@@ -4476,6 +4440,47 @@
    "report_author": "https://github.com/Hainlein4711/solidcraft-boardgame-inserts/issues/new?title=Board+Game+Inserts%3A+"
   },
   {
+   "repo": "jbae-89/BodyPaint",
+   "url": "https://github.com/jbae-89/BodyPaint",
+   "owner": "jbae-89",
+   "avatar": "https://avatars.githubusercontent.com/u/66644010?v=4",
+   "id": "bodypaint",
+   "name": "BodyPaint",
+   "description": "Gives each selected body its own random colour to tell parts apart, and puts the original looks back.",
+   "note": null,
+   "version": "0.1.0",
+   "entries": [
+    "randomize",
+    "remove"
+   ],
+   "commands": 5,
+   "permissions": [],
+   "topics": [],
+   "stars": 0,
+   "issues": true,
+   "license": "Apache-2.0",
+   "updated": "2026-12-23T03:09:44Z",
+   "created": "2026-12-23T02:41:15Z",
+   "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/jbae-89/BodyPaint/releases/tag/v0.1.0",
+    "date": "2026-12-23T02:49:14Z",
+    "zip": "https://github.com/jbae-89/BodyPaint/releases/download/v0.1.0/bodypaint-0.1.0.zip",
+    "notes": "Easily identify bodies in SolidCraft: give every selected body its own vivid colour, then put the original looks back.\r\n\r\n- **Randomize** gives each selected body a distinct random colour.\r\n- **Remove** restores the original look, even after several Randomizes, a rename, or saving and reopening. Bodies you've since recoloured yourself are left alone.\r\n- Each click is one undo step, and only the selected bodies change.\r\n\r\nThis is the first release. It's tested on the real SolidCraft engine, but the buttons haven't been checked by hand in the app yet. Please [report any bugs](https://github.com/jbae-89/BodyPaint/issues)."
+   },
+   "downloads": 1,
+   "image": "https://raw.githubusercontent.com/jbae-89/BodyPaint/main/src/bodypaint/docs/img/before.png",
+   "has_topic": false,
+   "category": "Other",
+   "workshop": "https://workshop.solidcraft.io/plugin/jbae-89/bodypaint",
+   "slug": "bodypaint",
+   "icon": "icons/bodypaint.svg",
+   "tested": null,
+   "asks": null,
+   "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BodyPaint&plugin=BodyPaint+%28https%3A%2F%2Fgithub.com%2Fjbae-89%2FBodyPaint%29",
+   "report_author": "https://github.com/jbae-89/BodyPaint/issues/new?title=BodyPaint%3A+"
+  },
+  {
    "repo": "ushakov/solidcraft-box",
    "url": "https://github.com/ushakov/solidcraft-box",
    "owner": "ushakov",
@@ -4503,7 +4508,7 @@
     "zip": "https://github.com/ushakov/solidcraft-box/releases/download/v0.2.0/box-maker.zip",
     "notes": "**Full Changelog**: https://github.com/ushakov/solidcraft-box/compare/v0.1.0...v0.2.0"
    },
-   "downloads": 4,
+   "downloads": 5,
    "image": null,
    "has_topic": false,
    "category": "3D printing",
@@ -5500,7 +5505,7 @@
     "zip": "https://github.com/Hainlein4711/solidcraft-enclosures/releases/download/v0.3.3/enclosures-0.3.3.zip",
     "notes": "# Enclosures 0.3.3\n\n- Added visual choice tiles (`x-solidcraft-image`) for screw boss styles and PCB board presets.\n- Added context help links (`x-solidcraft-help`) pointing to documentation.\n- Requires SolidCraft 0.68.0 or newer."
    },
-   "downloads": 72,
+   "downloads": 73,
    "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-enclosures/main/images/workshop-card.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -5556,7 +5561,7 @@
     "zip": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/releases/download/v0.4.2/extrusion-kit-0.4.2.zip",
     "notes": "# Extrusion Kit 0.4.2\n\n- **Unified `4040` profile:** `end-cap` now models `4040` as a single 40 mm cell with an 8.2 mm slot and 8.5 mm centre bore, matching `frame-builder` and `corner-bracket`."
    },
-   "downloads": 62,
+   "downloads": 63,
    "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-extrusion-kit/main/images/workshop-card.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -5707,7 +5712,7 @@
     "zip": "https://github.com/f3d-soft/model-importer/releases/download/v0.5.0/model-importer-0.5.0.zip",
     "notes": "Model Importer for SolidCraft: opens Fusion 360 designs (.f3d, .f3z) and Alibre Design parts (.ad_prt) from File > Open and rebuilds each body as editable SolidCraft features, each checked with a test build before the design opens.\n\n**Install**: in SolidCraft, Preferences > Plugins > Install plugin…, and pick `model-importer-0.5.0.zip` below (or install it from the SolidCraft Workshop). Needs SolidCraft 0.60.1 or newer.\n\n**What's new in 0.5.0**\n\n- **Fusion's timeline replayed.** A one-body Fusion design is first rebuilt the way Fusion built it: its sketches on their planes, extrudes (one way or symmetric, drafted, or starting off the sketch plane), revolves, fillets, chamfers, shells and mirrors, in Fusion's order and under Fusion's names. The result is checked against the original like any rebuild; a design whose timeline holds a step the replay can't make yet is recognised from its shape as before.\n- **Fusion's body names.** Bodies take the name Fusion shows for the design, or the file's name for a design Fusion never saved under a name of its own, instead of \"cadmpeg_model\".\n- **Better shape recognition**, as in the desktop app: plates with sloped walls, halves of patterns split on a parting plane, and rounded spoke roots."
    },
-   "downloads": 173,
+   "downloads": 175,
    "image": "https://raw.githubusercontent.com/f3d-soft/model-importer/main/docs/cover.png",
    "has_topic": false,
    "category": "Import & export",
@@ -5908,7 +5913,7 @@
     "zip": "https://github.com/3Detalki/solidcraft-fusion-import/releases/download/v0.1.0/fusion-import-0.1.0.zip",
     "notes": "# Fusion Import 0.1.0\n\nПрямой импорт F3D/F3Z для SolidCraft 0.56.0+ без запуска Autodesk Fusion.\n\n- Русская форма импорта и SVG-иконка в стиле интерфейса SolidCraft.\n- Тела, дерево компонентов и размещения; проверка сохранённой геометрии.\n- Экспериментальное восстановление эскизов и выдавливаний при совпадении формы.\n- Справочные пользовательские параметры при неподдерживаемой истории и исходные выражения в отчёте.\n- Строгий режим отказа при известных потерях геометрии.\n\nУстановка: Preferences → Plugins → Install plugin… → fusion-import-0.1.0.zip.\nИли Install from URL → 3Detalki/solidcraft-fusion-import.\n\nПроверено: 46 тестов; plugin check без ошибок и предупреждений; конечный ZIP импортировал большую сборку (579 тел, 586 экземпляров, 206 компонентов, 207 размещений), измерил её и сохранил SC.\n\nПолная история, ограничения эскизов, материалы и текстуры не восстановлены. Читайте отчёт конкретной модели. Это независимая адаптация Autodesk Import, MIT OR Apache-2.0; авторство и лицензии исходного проекта сохранены."
    },
-   "downloads": 174,
+   "downloads": 175,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
@@ -6409,7 +6414,7 @@
     "zip": "https://github.com/Hainlein4711/solidcraft-joinery/releases/download/v0.1.1/joinery-0.1.1.zip",
     "notes": "# Joinery 0.1.1\n\n- Added context help links (`x-solidcraft-help`) pointing to documentation.\n- Requires SolidCraft 0.68.0 or newer."
    },
-   "downloads": 15,
+   "downloads": 16,
    "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-joinery/main/images/workshop-card.png",
    "has_topic": true,
    "category": "Woodworking",
@@ -6548,7 +6553,7 @@
     "zip": "https://github.com/jbae-89/KeyCraft/releases/download/v0.19.1/keycraft-0.19.1.zip",
     "notes": "# KeyCraft 0.19.1: fixes to everyday editing.\r\n\r\n- Deleting keys no longer blocks Apply: whatever hung on them moves to the nearest key left\r\n- Renaming updates everything that uses the name\r\n- Pending edits stay with their design when you switch\r\n- New and Import keep your custom parts\r\n- Buttons that would break the keyboard refuse and say why\r\n- Moving a column, zone or outline is no longer lost on Apply\r\n- \"Case follows outline\" and a shape's Points can be typed\r\n- Rare cases of outlines coming out open or empty are fixed"
    },
-   "downloads": 9,
+   "downloads": 12,
    "image": "https://raw.githubusercontent.com/jbae-89/KeyCraft/main/src/keycraft/docs/img/parts.png",
    "has_topic": false,
    "category": "Other",
@@ -7154,7 +7159,7 @@
     "zip": "https://github.com/trentster/lattice-generator/releases/download/v1.0.1/lattice-generator-1.0.1.zip",
     "notes": "- Cleaner pictures on the Workshop page. The plugin itself is unchanged.\n\nInstall: download lattice-generator-1.0.1.zip, then in SolidCraft choose File ▸ Plugins…, click Install plugin… and pick the zip."
    },
-   "downloads": 35,
+   "downloads": 38,
    "image": "https://raw.githubusercontent.com/trentster/lattice-generator/main/docs/workshop/cover.jpg",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -7250,7 +7255,7 @@
     "zip": "https://github.com/luwi8011/solidcraft-mcmaster/releases/download/v0.3.1/mcmaster.zip",
     "notes": "**Full Changelog**: https://github.com/luwi8011/solidcraft-mcmaster/compare/v0.3.0...v0.3.1"
    },
-   "downloads": 1938,
+   "downloads": 1955,
    "image": "https://raw.githubusercontent.com/luwi8011/solidcraft-mcmaster/main/docs/screenshots/app-window.png",
    "has_topic": true,
    "category": "Hardware & fasteners",
@@ -8205,7 +8210,7 @@
     "zip": "https://github.com/josefer3d/solidcraft-print-wing-generator/releases/download/v1.0.0/print-wing-generator-1.0.0.zip",
     "notes": ""
    },
-   "downloads": 22,
+   "downloads": 23,
    "image": "https://raw.githubusercontent.com/josefer3d/solidcraft-print-wing-generator/main/cover.png",
    "has_topic": false,
    "category": "Aero & marine",
@@ -8502,7 +8507,7 @@
     "zip": "https://github.com/AlpDmr/relief-panels/releases/download/v0.2.2/relief-panels.zip",
     "notes": "**Full Changelog**: https://github.com/AlpDmr/relief-panels/compare/v0.2.1...v0.2.2"
    },
-   "downloads": 31,
+   "downloads": 32,
    "image": "https://raw.githubusercontent.com/AlpDmr/relief-panels/main/docs/faceted-wall.png",
    "has_topic": false,
    "category": "Shapes & patterns",
@@ -8781,7 +8786,7 @@
     "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.6.1/shop-sheets-0.6.1.zip",
     "notes": "**Reports**: a new Reports command with Cabinet Vision-style report groups (Board Stock, Panel Stock, Hardware, Frame, Drawer, Door, Assembly). Each report prints on letter sheets at the end of the drawing; the optimizer exports are written as CSV to the shop folder's `exports/`. Your own reports and groups go in `shop.json` and the shop folder's `reports/`.\n\n- Cut lists count alike parts together, with the cabinets each comes from.\n- Parts are sorted into board stock and panel stock by their material, and face frame parts from Woodwork's face frame option go to the face frame reports.\n- The README is rewritten, with new pictures from the test kitchen.\n\n**Updating from 0.5:** Shop Sheets now asks for write access to its shop folder, for the report CSVs.\n\nSame plugin as the v0.6.0 release, whose tag was made before the README pictures and the version bump. Use this one."
    },
-   "downloads": 45,
+   "downloads": 46,
    "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-shop-sheets/main/docs/images/ribbon.png",
    "has_topic": false,
    "category": "Aero & marine",
@@ -9220,7 +9225,7 @@
     "zip": "https://github.com/Modurion/SolidCraftColorPallet/releases/download/v0.1.1/solid-color-palet-0.1.1.zip",
     "notes": "Verified SolidCraft add-in for body color assignment. Download solid-color-palet-0.1.1.zip and install it from Preferences > Plugins. See CHANGELOG.md for changes. Licensed under Apache-2.0."
    },
-   "downloads": 3,
+   "downloads": 4,
    "image": "https://raw.githubusercontent.com/Modurion/SolidCraftColorPallet/main/assets/screenshots/grey-before.png",
    "has_topic": false,
    "category": "Other",
@@ -9245,7 +9250,7 @@
    "name": "SolidCraft Learn",
    "description": "An interactive CAD course in a docked panel: watch each step, or do it yourself and have your work checked.",
    "note": null,
-   "version": "0.1.10",
+   "version": "0.1.11",
    "entries": [
     "Model",
     "pick",
@@ -9271,25 +9276,21 @@
    "stars": 0,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:46:26Z",
+   "updated": "2026-12-23T05:15:17Z",
    "created": "2026-12-21T00:34:06Z",
    "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/raykholo/solidcraft-learn/releases/tag/v0.1.10",
-    "date": "2026-12-22T20:20:40Z",
-    "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.10/learn.zip",
-    "notes": "## What's Changed\n* Learn 0.1.10 and 0.2.6: one thing per page in lessons 9 and 10 by @raykholo in https://github.com/raykholo/solidcraft-learn/pull/7\n\n\n**Full Changelog**: https://github.com/raykholo/solidcraft-learn/compare/v0.1.9...v0.1.10"
+    "tag": "v0.1.11",
+    "url": "https://github.com/raykholo/solidcraft-learn/releases/tag/v0.1.11",
+    "date": "2026-12-22T23:05:53Z",
+    "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.11/learn.zip",
+    "notes": "## What's Changed\n* Learn 0.2.7: a new design says what to press, no dead end at Undo by @raykholo in https://github.com/raykholo/solidcraft-learn/pull/8\n\n\n**Full Changelog**: https://github.com/raykholo/solidcraft-learn/compare/v0.1.10...v0.1.11"
    },
-   "downloads": 143,
+   "downloads": 158,
    "image": null,
    "has_topic": false,
    "category": "Import & export",
    "slug": "learn",
-   "tested": {
-    "label": "✓ Loads in SolidCraft 0.69.1",
-    "date": "2026-12-22",
-    "title": "Tested 2026-12-22 on Linux: SolidCraft 0.69.1 loaded this release. Its commands need something picked or set up first, so they weren't all run."
-   },
+   "tested": null,
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCraft+Learn&plugin=SolidCraft+Learn+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsolidcraft-learn%29",
    "report_author": "https://github.com/raykholo/solidcraft-learn/issues/new?title=SolidCraft+Learn%3A+"
@@ -9646,7 +9647,7 @@
     "zip": "https://github.com/MarkusReichart/solidcraft-teardrop-holes/releases/download/v1.1.0/teardrop-holes-1.1.0.zip",
     "notes": "**New: Flat bottom (optional, off by default).** Lines at the overhang angle run down to a flat just below the circle (0.3 mm by default, about one layer height). The hole keeps its size where the printer squashes its lowest layers. It works with both shapes, for new and for converted holes.\n\n**Fully defined sketches.** Every hole's sketch now ends with no degree of freedom left: a diameter dimension, tangent lines with an angle dimension, and flats with a distance dimension from the centre. You can edit these dimensions in the sketch afterwards.\n\nTested on SolidCraft 0.53.0 with 25 cases (4 new for the flat bottom). Every case also checks that all sketches are fully defined.\n\nInstall: **File › Plugins… › Install from URL…** with `MarkusReichart/solidcraft-teardrop-holes`, or download the zip below and use **Install plugin…**. An installed 1.0.0 offers the update on its card."
    },
-   "downloads": 192,
+   "downloads": 193,
    "image": "https://raw.githubusercontent.com/MarkusReichart/solidcraft-teardrop-holes/main/docs/shapes.png",
    "has_topic": false,
    "category": "3D printing",
@@ -10162,7 +10163,7 @@
    "stars": 11,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-16T21:59:22Z",
+   "updated": "2026-12-23T03:41:22Z",
    "created": "2026-12-03T00:26:59Z",
    "release": {
     "tag": "v0.5.0",
@@ -10526,7 +10527,7 @@
    "stars": 1,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-22T14:35:00Z",
+   "updated": "2026-12-23T05:07:41Z",
    "created": "2026-12-01T06:15:48Z",
    "release": null,
    "downloads": 0,
@@ -10548,7 +10549,7 @@
    "name": "Cutwork CIX",
    "description": "Exports the panels, laid flat and nested on sheets, as Biesse CIX files.",
    "note": null,
-   "version": "0.8.0",
+   "version": "0.9.2",
    "entries": [
     "cix"
    ],
@@ -10558,14 +10559,14 @@
    "stars": 1,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T21:00:01Z",
+   "updated": "2026-12-22T22:06:03Z",
    "created": "2026-12-17T04:24:43Z",
    "release": {
-    "tag": "v0.9.1",
-    "url": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.9.1",
-    "date": "2026-12-22T21:00:02Z",
+    "tag": "v0.9.2",
+    "url": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.9.2",
+    "date": "2026-12-22T22:06:04Z",
     "zip": null,
-    "notes": "0.9.1 writes the folding head cut , and SlabLabs now sits under Woodwork in the README. The 0.2 mm left at the fold is still a placeholder. For folds in 3/4\" board, set Part spacing to 56 mm or more."
+    "notes": "Miterfolds with a vbit or saw\r\n\r\nHow it cuts\r\n\r\nIt's one program with no added stop. All the saw cuts on a sheet come first, so the strips come out at the change to the folding head.\r\nThe report and nest sheet both have a loose strip note, because other shops' machines may not pause or be guarded like yours.\r\nIt leaves 0.1 mm at the fold, as in the program. The saw depth follows the board thickness, so nobody has to retype the 19.\r\nThe saw runs well past the end of a fold. In 19 mm board, 83 mm of part spacing always clears it. With less, Cutwork checks each fold and stops for review if the saw would hit another part."
    },
    "downloads": 0,
    "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg",
@@ -10800,7 +10801,7 @@
    "stars": 1,
    "issues": true,
    "license": "Apache-2.0",
-   "updated": "2026-12-22T14:35:00Z",
+   "updated": "2026-12-23T05:07:41Z",
    "created": "2026-12-01T06:15:48Z",
    "release": null,
    "downloads": 0,
@@ -12283,7 +12284,7 @@
    "stars": 0,
    "issues": true,
    "license": "MIT",
-   "updated": "2026-12-22T19:10:23Z",
+   "updated": "2026-12-23T03:57:34Z",
    "created": "2026-11-24T23:10:17Z",
    "release": null,
    "downloads": 0,

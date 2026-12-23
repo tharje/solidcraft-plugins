@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Randomize</title>
+  <path d="M32 6L43.31 12.5L32 19L20.69 12.5Z" fill="#f1d2af"/>
+  <path d="M20.69 12.5L32 19L32 32L20.69 25.5Z" fill="#c06f00"/>
+  <path d="M43.31 12.5L43.31 25.5L32 32L32 19Z" fill="#a45000"/>
+  <path d="M32 6L43.31 12.5L32 19L20.69 12.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20.69 12.5L32 19L32 32L20.69 25.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M43.31 12.5L43.31 25.5L32 32L32 19Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.5 30L29.81 36.5L18.5 43L7.19 36.5Z" fill="#e5d99b"/>
+  <path d="M7.19 36.5L18.5 43L18.5 56L7.19 49.5Z" fill="#a28200"/>
+  <path d="M29.81 36.5L29.81 49.5L18.5 56L18.5 43Z" fill="#826700"/>
+  <path d="M18.5 30L29.81 36.5L18.5 43L7.19 36.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7.19 36.5L18.5 43L18.5 56L7.19 49.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M29.81 36.5L29.81 49.5L18.5 56L18.5 43Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.5 30L56.81 36.5L45.5 43L34.19 36.5Z" fill="#b9ddf8"/>
+  <path d="M34.19 36.5L45.5 43L45.5 56L34.19 49.5Z" fill="#328bd3"/>
+  <path d="M56.81 36.5L56.81 49.5L45.5 56L45.5 43Z" fill="#236ead"/>
+  <path d="M45.5 30L56.81 36.5L45.5 43L34.19 36.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M34.19 36.5L45.5 43L45.5 56L34.19 49.5Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M56.81 36.5L56.81 49.5L45.5 56L45.5 43Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
