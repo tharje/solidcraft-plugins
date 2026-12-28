@@ -1,4 +1,4 @@
-import os, sys, unittest
+import json, os, sys, unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
@@ -83,6 +83,42 @@ class OnePluginRepo(unittest.TestCase):
         out = collect([manifest("solo")], releases)
         self.assertEqual(out["solo"]["release"]["tag"], "v2.0.0")
         self.assertEqual(out["solo"]["release"]["zip"], "https://example.test/dl/anything.zip")
+
+
+class OddManifests(unittest.TestCase):
+    """#13: a test file in SolidCraft's own repository stopped every update for five days."""
+
+    def test_only_files_named_plugin_json_are_manifests(self):
+        files = {"kit/v2-plugin.json": {"id": "drill", "runtime": {"entries": ["set-peck"]}},
+                 "plate/plugin.json": {"id": "plate", "runtime": {"entries": []}},
+                 "plugin.json": {"id": "root", "runtime": {"entries": []}}}
+
+        def fake_get(path, raw=False):
+            if "/git/trees/" in path:
+                return {"tree": [{"path": p} for p in files]}
+            return json.dumps(files[path.split("/contents/")[1].split("?")[0]])
+        with mock.patch.object(update, "get", fake_get):
+            self.assertEqual([m["id"] for _, m in update.manifests("a/b", "main")], ["root", "plate"])
+
+    def test_entries_and_slots_that_are_plain_text(self):
+        self.assertEqual(update.entries({"runtime": {"entries": ["set-peck", {"name": "cut", "slots": ["ribbon"]},
+                                                                 {"name": "box", "slots": [{"name": "Create"}]}]}}),
+                         ["set-peck", "cut", "Create"])
+
+    def test_a_repository_that_cannot_be_read_keeps_its_old_cards_and_the_rest_go_on(self):
+        old = [{"repo": "Bad/one", "id": "kept"}, {"repo": "good/two", "id": "stale"}]
+
+        def fake_plugins(repo):
+            if repo == "bad/one":
+                raise AttributeError("'str' object has no attribute 'get'")
+            return [{"repo": repo, "id": "fresh"}]
+        with mock.patch.object(update, "plugins", fake_plugins):
+            self.assertEqual([p["id"] for p in update.collect(["bad/one", "good/two"], old)], ["kept", "fresh"])
+
+    def test_a_network_error_still_stops_the_run(self):
+        with mock.patch.object(update, "plugins", side_effect=update.urllib.error.URLError("down")):
+            with self.assertRaises(update.urllib.error.URLError):
+                update.collect(["a/b"], [])
 
 
 if __name__ == "__main__":

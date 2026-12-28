@@ -107,7 +107,7 @@ def manifests(repo, branch):
     tree = get(f"/repos/{repo}/git/trees/{urllib.parse.quote(branch)}?recursive=1")
     if not tree:
         return []
-    paths = sorted((t["path"] for t in tree.get("tree", []) if t["path"].endswith("plugin.json")
+    paths = sorted((t["path"] for t in tree.get("tree", []) if os.path.basename(t["path"]) == "plugin.json"
                     and "node_modules" not in t["path"] and "/target/" not in t["path"]), key=len)
     out, ids = [], set()
     for p in paths[:12]:
@@ -168,12 +168,14 @@ def tags(topics):
 def entries(m):
     rt = m.get("runtime", {})
     out = []
-    for e in rt.get("entries", []):
-        slots = [s.get("name") for s in e.get("slots", []) if s.get("name")]
+    # an entry or slot given as plain text is its name
+    all_entries = [e if isinstance(e, dict) else {"name": str(e)} for e in rt.get("entries") or []]
+    for e in all_entries:
+        slots = [s["name"] for s in e.get("slots") or [] if isinstance(s, dict) and s.get("name")]
         out.append(slots[0] if slots else e.get("name"))
     # Several entries in one menu (EasyPDM's four under "File"): the menu says nothing, the entry names do.
     if len(set(out)) < len(out):
-        out = [e.get("name") for e in rt.get("entries", [])]
+        out = [e.get("name") for e in all_entries]
     return out
 
 
@@ -445,11 +447,25 @@ def plugins(repo):
     return out
 
 
-def main():
+def collect(repos, old):
+    """Every repository's cards. One with a manifest this script can't read keeps the cards it had
+    (`old`), with a warning on the run, so it doesn't stop the rest. A network error does stop it."""
     out = []
-    for repo in listed():
+    for repo in repos:
         print(repo, file=sys.stderr)
-        out += plugins(repo)
+        try:
+            out += plugins(repo)
+        except (AttributeError, KeyError, TypeError, IndexError) as e:
+            kept = [p for p in old if p["repo"].lower() == repo.lower()]
+            print(f"::warning::{repo}: could not be read ({type(e).__name__}: {e}), kept its {len(kept)} old card(s)")
+            out += kept
+    return out
+
+
+def main():
+    with open(os.path.join(ROOT, "data", "plugins.json")) as f:
+        old = json.load(f)["plugins"]
+    out = collect(listed(), old)
     pages = workshop()
     for p in out:
         # a repository with one plugin is matched on the repository alone: its Workshop id may differ
