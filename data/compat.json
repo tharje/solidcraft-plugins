@@ -6,8 +6,8 @@
    "ran": [],
    "release": "v0.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/jonbitzen/aerofab/releases/download/v0.1.0/aerofab.zip"
   },
   "aluminum-extrusions": {
@@ -15,8 +15,8 @@
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/aluminum-extrusions.zip"
   },
   "arcweave": {
@@ -28,8 +28,8 @@
     "preview"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Hainlein4711/ArcWeave/releases/download/v0.4.0/arcweave-0.4.0.zip"
   },
   "arcweave-export": {
@@ -37,8 +37,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Hainlein4711/ArcWeave/releases/download/v0.4.0/arcweave-export-0.4.0.zip"
   },
   "astro-mounts": {
@@ -51,20 +51,20 @@
     "finder-shoe-cradle",
     "focuser-bracket"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-astro-mounts/releases/download/v0.1.0/astro-mounts-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-astro-mounts/releases/download/v0.1.5/astro-mounts-0.1.5.zip"
   },
   "autodesk-import": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.5.1",
+   "release": "v0.6.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.5.1/autodesk-import.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.6.0/autodesk-import.zip"
   },
   "ball-chain-lab": {
    "entries": 13,
@@ -82,8 +82,8 @@
     "regression-positioned"
    ],
    "release": "v0.5.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/pozek/ball-chain-lab/releases/download/v0.5.2/ball-chain-lab-0.5.2.zip"
   },
   "bearing-generator": {
@@ -93,8 +93,8 @@
     "deep-groove"
    ],
    "release": "v0.3.4",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/kaustubhg1/bearing-generator/releases/download/v0.3.4/bearing-generator-0.3.4.zip"
   },
   "belt-builder": {
@@ -104,8 +104,8 @@
     "idler"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/VCMystic/BeltBuilder/releases/download/v0.4.0/BeltBuilder-0.4.0-install.zip"
   },
   "bike-vanlife": {
@@ -118,20 +118,20 @@
     "molle-panel-adapter",
     "van-tube-clamp"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-bike-vanlife/releases/download/v0.1.0/bike-vanlife-0.1.0.zip"
+   "release": "v0.2.4",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-bike-vanlife/releases/download/v0.2.4/bike-vanlife-0.2.4.zip"
   },
   "blender-handoff": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.2.1",
+   "release": "v0.3.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-blender/releases/download/v0.2.1/solidcraft-plugin-blender-handoff-0.2.1.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ihartred-cpu/solidcraft-blender/releases/download/v0.3.0/solidcraft-plugin-blender-handoff-0.3.0.zip"
   },
   "boardgame-inserts": {
    "entries": 4,
@@ -142,18 +142,18 @@
     "box-planner",
     "save-defaults"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-boardgame-inserts/releases/download/v0.1.1/boardgame-inserts-0.1.1.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-boardgame-inserts/releases/download/v0.1.5/boardgame-inserts-0.1.5.zip"
   },
   "bodypaint": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/jbae-89/BodyPaint/releases/download/v0.1.0/bodypaint-0.1.0.zip"
   },
   "box-maker": {
@@ -163,12 +163,12 @@
     "create"
    ],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/ushakov/solidcraft-box/releases/download/v0.2.0/box-maker.zip"
   },
   "brackets": {
-   "entries": 8,
+   "entries": 11,
    "loads": true,
    "ran": [
     "l-bracket",
@@ -178,20 +178,23 @@
     "corner-brace",
     "t-plate",
     "shelf-bracket",
-    "desk-clamp"
+    "desk-clamp",
+    "pipe-clamp",
+    "double-pipe-clamp",
+    "hinge-bracket"
    ],
-   "release": "v0.3.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-brackets/releases/download/v0.3.3/brackets-0.3.3.zip"
+   "release": "v0.5.3",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-brackets/releases/download/v0.5.3/brackets-0.5.3.zip"
   },
   "breakaway-supports": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/breakaway-supports.zip"
   },
   "button-generator": {
@@ -199,8 +202,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.1.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/pro-d-e-v/solidcraft-plugin-button/releases/download/v0.1.3/button-generator-0.1.3.zip"
   },
   "cabinet-door": {
@@ -208,10 +211,10 @@
    "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
    "loads": false,
    "ran": [],
-   "release": "v0.5.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/CAMCarve/cabinet-door/releases/download/v0.5.1/cabinet-door.zip"
+   "release": "v0.6.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/CAMCarve/cabinet-door/releases/download/v0.6.0/cabinet-door.zip"
   },
   "cabinet-studio": {
    "entries": 11,
@@ -219,8 +222,8 @@
    "ran": [],
    "release": "v0.12.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/brendan779/CabinetStudioPlugin/releases/download/v0.12.0/cabinet-studio-0.12.0.zip"
   },
   "cable-chain": {
@@ -233,29 +236,29 @@
     "cable-comb",
     "gantry-strain-relief"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-cable-chain/releases/download/v0.1.0/cable-chain-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-cable-chain/releases/download/v0.1.5/cable-chain-0.1.5.zip"
   },
   "cablecauldron": {
    "entries": 8,
    "loads": true,
    "ran": [],
    "release": "v0.35.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/jbae-89/CableCauldron/releases/download/v0.35.0/cablecauldron-0.35.0.zip"
   },
   "cad-git-companion": {
    "entries": 15,
    "loads": true,
    "ran": [],
-   "release": "v1.3.1",
+   "release": "v1.3.2",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/matthewflinchbaugh/cad-git-companion/releases/download/v1.3.1/cad-git-companion-1.0.0.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/matthewflinchbaugh/cad-git-companion/releases/download/v1.3.2/cad-git-companion-1.0.0.zip"
   },
   "camera-rig": {
    "entries": 5,
@@ -267,19 +270,21 @@
     "nato-rail",
     "lens-filter-case"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-camera-rig/releases/download/v0.1.0/camera-rig-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-camera-rig/releases/download/v0.1.5/camera-rig-0.1.5.zip"
   },
   "cartouche": {
-   "entries": 2,
+   "entries": 3,
    "loads": true,
-   "ran": [],
-   "release": "0.11.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Philippe-LEV/Solidcraft-Cartouche/releases/download/0.11.1/cartouche.zip"
+   "ran": [
+    "show"
+   ],
+   "release": "0.16.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Philippe-LEV/Solidcraft-Cartouche/releases/download/0.16.1/cartouche.zip"
   },
   "carvepath": {
    "entries": 31,
@@ -287,8 +292,8 @@
    "ran": [],
    "release": "v0.5.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/CAMCarve/Carvepath/releases/download/v0.5.0/carvepath.zip"
   },
   "casewright": {
@@ -300,8 +305,8 @@
     "manual"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Starkhammar/solidcraft-casewright/releases/download/v0.1.1/casewright-0.1.1.zip"
   },
   "cat-chases-mouse": {
@@ -310,27 +315,27 @@
    "loads": false,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/raykholo/sc-cat/releases/download/v0.4.0/cat-chases-mouse.zip"
   },
   "chipcam": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.5.1",
+   "release": "v0.6.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/chippybrown/chipcam/releases/download/v0.5.1/ChipCAM-windows.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/chippybrown/chipcam/releases/download/v0.6.0/chipcam-plugin.zip"
   },
   "christmas-snow": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MisterMakerNL/sc-christmas-snow/releases/download/v1.1.0/christmas-snow.zip"
   },
   "christmas-tree": {
@@ -340,8 +345,8 @@
     "tree"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bnegt/solidcraft-christmas-tree/releases/download/v0.1.1/christmas-tree.zip"
   },
   "code-maker": {
@@ -349,8 +354,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.7.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MMMatth/solidcraft-code-maker/releases/download/v0.7.2/code-maker-0.7.2.zip"
   },
   "codemode": {
@@ -359,8 +364,8 @@
    "ran": [],
    "release": "v0.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/foah/solidcraft-code-mode/releases/download/v0.1.0/codemode.zip"
   },
   "configuration-batch-exporter": {
@@ -369,8 +374,8 @@
    "ran": [],
    "release": "v0.2.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/satoshimiyagawa/solidcraft-config-batch-exporter/releases/download/v0.2.4/ConfigurationBatchExporter_0.2.4_Install.zip"
   },
   "curve-generator": {
@@ -388,8 +393,8 @@
     "show-textures"
    ],
    "release": "v1.0.8",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/trentster/curve-generator/releases/download/v1.0.8/curve-generator-1.0.8.zip"
   },
   "custom-threads": {
@@ -400,27 +405,48 @@
     "custom-thread"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Sooner4500/solidcraft-custom-threads/releases/download/v0.4.0/custom-threads.zip"
+  },
+  "cutters": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "text-stencil"
+   ],
+   "release": "v0.1.2",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-cutters/releases/download/v0.1.2/cutters-0.1.2.zip"
   },
   "cutwork": {
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v0.9.2",
+   "release": "v0.10.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.9.2/cutwork-0.9.2.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.10.0/cutwork-0.10.0.zip"
+  },
+  "deviation-check": {
+   "entries": 9,
+   "loads": true,
+   "ran": [],
+   "release": "v1.0.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Ubermeisters/solidcraft_DeviationCheck/releases/download/v1.0.0/deviation-check.zip"
   },
   "digital-rain": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/raykholo/sc-digital-rain/releases/download/v1.1.0/digital-rain.zip"
   },
   "din168": {
@@ -433,17 +459,26 @@
     "build-lid"
    ],
    "release": "v0.3.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gundestrup/solidcraft-DIN168-plugin/releases/download/v0.3.1/din168-0.3.1.zip"
+  },
+  "din332-centre-hole": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.2.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/schkai1978-cell/Solidcraft-Centre-Holes-DIN332/releases/download/v0.2.0/din332-centre-hole.zip"
   },
   "din76-freistich": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.0/din76-freistich.zip"
   },
   "din76-freistich-schkai1978-cell": {
@@ -451,8 +486,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.0/din76-freistich.zip"
   },
   "doom": {
@@ -460,8 +495,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bherbruck/solidcraft-doom/releases/download/v0.2.0/doom-0.2.0.zip"
   },
   "drawer-bin-planner": {
@@ -471,37 +506,37 @@
     "drawer-bins"
    ],
    "release": "v1.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/mrhansen7692/drawer-bin-planner/releases/download/v1.1.0/drawer-bin-planner-1.1.0.zip"
   },
   "dutchman": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.3",
+   "release": "v0.6.6",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.6/dutchman-0.6.6.zip"
   },
   "easypdm": {
    "entries": 6,
    "loads": true,
    "ran": [],
-   "release": "v26.12.23",
+   "release": "v26.12.24",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v26.12.23/easypdm-plugin.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/download/v26.12.24/easypdm-plugin.zip"
   },
   "embedded-hex-nut": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/kaustubhg1/embedded-hex-nut/releases/download/v1.1.0/embedded-hex-nut-1.1.0.zip"
   },
   "enclosures": {
@@ -514,20 +549,20 @@
     "sliding-lid-box",
     "hinged-box"
    ],
-   "release": "v0.3.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-enclosures/releases/download/v0.3.3/enclosures-0.3.3.zip"
+   "release": "v0.7.3",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-enclosures/releases/download/v0.7.3/enclosures-0.7.3.zip"
   },
   "euro-hinge": {
    "entries": 0,
    "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
    "loads": false,
    "ran": [],
-   "release": "v0.8.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/CAMCarve/euro-hinge/releases/download/v0.8.1/euro-hinge.zip"
+   "release": "v0.9.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/CAMCarve/euro-hinge/releases/download/v0.9.0/euro-hinge.zip"
   },
   "extrusion-kit": {
    "entries": 9,
@@ -542,10 +577,27 @@
     "panel-clip",
     "mount-plate"
    ],
-   "release": "v0.4.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/releases/download/v0.4.2/extrusion-kit-0.4.2.zip"
+   "release": "v0.4.6",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/releases/download/v0.4.6/extrusion-kit-0.4.6.zip"
+  },
+  "fan-airflow": {
+   "entries": 8,
+   "loads": true,
+   "ran": [
+    "guard",
+    "filter-frame",
+    "duct-adapter",
+    "size-adapter",
+    "louvre-hood",
+    "slot-nozzle",
+    "blower-adapter"
+   ],
+   "release": "v0.2.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-fan-airflow/releases/download/v0.2.1/fan-airflow-0.2.1.zip"
   },
   "fcam": {
    "entries": 32,
@@ -553,8 +605,8 @@
    "ran": [],
    "release": "v0.62.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/HansFel/CAM-Plugin/releases/download/v0.62.0/fcam-0.62.0.zip"
   },
   "fdm-mounts": {
@@ -564,16 +616,15 @@
     "clearance",
     "language"
    ],
-   "release": "v0.4.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/releases/download/v0.4.3/fdm-mounts-0.4.3.zip"
+   "release": "v0.4.7",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-fdm-mounts/releases/download/v0.4.7/fdm-mounts-0.4.7.zip"
   },
   "fdm-toolkit": {
-   "entries": 32,
+   "entries": 26,
    "loads": true,
    "ran": [
-    "reset-sizes",
     "preflight",
     "preflight-gaps",
     "preflight-changed",
@@ -583,13 +634,12 @@
     "pip-hinge",
     "flexure",
     "cable-channel",
-    "hose-barb",
-    "language"
+    "hose-barb"
    ],
-   "release": "v0.26.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/releases/download/v0.26.3/fdm-toolkit-0.26.3.zip"
+   "release": "v0.31.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/releases/download/v0.31.1/fdm-toolkit-0.31.1.zip"
   },
   "filament-swatch": {
    "entries": 1,
@@ -598,8 +648,8 @@
     "swatch"
    ],
    "release": "v0.3.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/tharje/filament-swatch-solidcraft/releases/download/v0.3.1/filament-swatch-0.3.1.zip"
   },
   "first-gear-maker": {
@@ -617,9 +667,18 @@
     "center-distance"
    ],
    "release": "v0.3.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/ooISHoo/solidcraft-first-gear-maker/releases/download/v0.3.1/first-gear-maker-0.3.1.zip"
+  },
+  "flatpack": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v1.1.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/sethvoltz/solidcraft-flatpack-laser/releases/download/v1.1.1/flatpack.zip"
   },
   "foil-forge": {
    "entries": 4,
@@ -631,8 +690,8 @@
     "analyze"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/SuperKohl/foil-forge/releases/download/v1.0.0/foil-forge-1.0.0.zip"
   },
   "for-scale": {
@@ -642,9 +701,19 @@
     "add"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MisterMakerNL/solidcraft-for-scale/releases/download/v0.3.0/for-scale.zip"
+  },
+  "formwerk": {
+   "entries": 5,
+   "loads": true,
+   "ran": [],
+   "release": "v0.12.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ArtEvo3D/solidcraft-formwerk/releases/download/v0.12.0/formwerk.zip"
   },
   "fpv-parts": {
    "entries": 5,
@@ -656,18 +725,18 @@
     "camera-cage",
     "arm-bumper"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-fpv-parts/releases/download/v0.1.0/fpv-parts-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-fpv-parts/releases/download/v0.1.5/fpv-parts-0.1.5.zip"
   },
   "fusion-import": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/3Detalki/solidcraft-fusion-import/releases/download/v0.1.0/fusion-import-0.1.0.zip"
   },
   "galaxy": {
@@ -675,8 +744,8 @@
    "loads": true,
    "ran": [],
    "release": "v3.0.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/dudedagger42/solidcraft-galaxy/releases/download/v3.0.2/galaxy-3.0.2.zip"
   },
   "gear-generator": {
@@ -684,8 +753,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.4.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/pro-d-e-v/solidcraft-plugin-gear/releases/download/v0.4.1/gear-generator-0.4.1.zip"
   },
   "gear-kit": {
@@ -698,8 +767,8 @@
     "timing-pulleys"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/rob089/solidcraft-gear-kit/releases/download/v1.0.0/gear-kit-1.0.0.zip"
   },
   "gearlab-configurator": {
@@ -729,8 +798,8 @@
     "gearlab-settings"
    ],
    "release": "v1.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Energy-Quant/GearsLab/releases/download/v1.3.0/gearlab-configurator-1.3.0.zip"
   },
   "gears": {
@@ -738,8 +807,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.15.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bbonsen/solidcraftGearsPlugin/releases/download/v0.15.1/gears-0.15.1.zip"
   },
   "gears-dizory": {
@@ -761,8 +830,8 @@
     "cycloidal-drive"
    ],
    "release": "v0.10.11",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Dizory/solidcraft-gears-ru/releases/download/v0.10.11/gears-0.10.11.zip"
   },
   "gears-starkhammar": {
@@ -774,8 +843,8 @@
     "manual"
    ],
    "release": "v0.5.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Starkhammar/solidcraft-gearwright/releases/download/v0.5.1/gears-0.5.1.zip"
   },
   "gen-design-engine": {
@@ -787,20 +856,21 @@
     "materials",
     "optimise-plate",
     "bar-bracket",
+    "optimise-block",
     "solver-benchmark"
    ],
-   "release": "v0.25.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.25.0/gen-design-engine-0.25.0.zip"
+   "release": "v0.26.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.26.0/gen-design-engine-0.26.0.zip"
   },
   "geometry-selector": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v1.4.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/exotsk/solidcraft-snap-fit-generator/releases/download/v1.4.1/geometry-selector.zip"
   },
   "go-no-go": {
@@ -812,12 +882,12 @@
     "requirements"
    ],
    "release": "v0.5.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Jule-Labs/go-no-go/releases/download/v0.5.2/go-no-go.zip"
   },
   "gridfinity": {
-   "entries": 17,
+   "entries": 18,
    "loads": true,
    "ran": [
     "bin",
@@ -827,6 +897,7 @@
     "panel-refresh",
     "panel-select",
     "panel-show",
+    "panel-edit",
     "panel-delete",
     "quick-bin-1x1",
     "quick-bin-scoop",
@@ -836,10 +907,10 @@
     "layout-remove",
     "layout-restore"
    ],
-   "release": "v1.7.7",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/tharje/gridfinity-solidcraft/releases/download/v1.7.7/gridfinity-1.7.7.zip"
+   "release": "v1.8.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/tharje/gridfinity-solidcraft/releases/download/v1.8.0/gridfinity-1.8.0.zip"
   },
   "gridfinity-generator": {
    "entries": 12,
@@ -858,8 +929,8 @@
     "cells-restore"
    ],
    "release": "v0.6.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/download/v0.6.2/gridfinity-0.6.2.zip"
   },
   "gridfinity-stuartforsyth": {
@@ -872,8 +943,8 @@
     "shelf"
    ],
    "release": "v0.8.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/stuartforsyth/solidcraft-gridfinity/releases/download/v0.8.1/gridfinity-0.8.1.zip"
   },
   "hackbricks": {
@@ -904,10 +975,10 @@
     "part",
     "attach"
    ],
-   "release": "v0.9.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/github-cyprien/hackbricks-plugin/releases/download/v0.9.2/hackbricks.zip"
+   "release": "v0.9.9",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/github-cyprien/hackbricks-plugin/releases/download/v0.9.9/hackbricks.zip"
   },
   "hand-bend-relief": {
    "entries": 0,
@@ -915,8 +986,8 @@
    "loads": false,
    "ran": [],
    "release": "V0.0.66",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TravisDuane/HandBendRelief/releases/download/V0.0.66/HandBendRelief_Fusion_v0.0.66.zip"
   },
   "heatset-insert": {
@@ -926,8 +997,8 @@
     "insert"
    ],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/heatset-insert.zip"
   },
   "hydro-aqua": {
@@ -940,18 +1011,18 @@
     "nft-pipe-collar",
     "hose-rim-clip"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-hydro-aqua/releases/download/v0.1.0/hydro-aqua-0.1.0.zip"
+   "release": "v0.1.4",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-hydro-aqua/releases/download/v0.1.4/hydro-aqua-0.1.4.zip"
   },
   "igus-bearings": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.2.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/80think/solidcraft-igus-bearings/releases/download/v0.2.3/igus-bearings.zip"
   },
   "infill": {
@@ -959,8 +1030,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.3.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/CP304/solidcraft-infill/releases/download/v0.3.2/infill.zip"
   },
   "inlay-fit": {
@@ -974,8 +1045,8 @@
     "show-panel"
    ],
    "release": "v1.0.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/trentster/inlay-fit/releases/download/v1.0.1/inlay-fit-1.0.1.zip"
   },
   "iso-sheet": {
@@ -984,8 +1055,8 @@
    "ran": [],
    "release": "v1.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/jcar01/solidcraft-plugin-iso-sheet/releases/download/v1.1.0/iso-sheet.zip"
   },
   "jis-hex-bolt": {
@@ -995,18 +1066,18 @@
     "make"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/aoka2/solidcraft-jis-screws/releases/download/v0.3.0/jis-hex-bolt.zip"
   },
   "joinery": {
    "entries": 5,
    "loads": true,
    "ran": [],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-joinery/releases/download/v0.1.1/joinery-0.1.1.zip"
+   "release": "v0.2.2",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-joinery/releases/download/v0.2.2/joinery-0.2.2.zip"
   },
   "keyboard-plates": {
    "entries": 3,
@@ -1016,10 +1087,10 @@
     "macro-pad",
     "switch-tester"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-keyboard-plates/releases/download/v0.1.1/keyboard-plates-0.1.1.zip"
+   "release": "v0.1.6",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-keyboard-plates/releases/download/v0.1.6/keyboard-plates-0.1.6.zip"
   },
   "keycraft": {
    "entries": 32,
@@ -1027,47 +1098,47 @@
    "ran": [],
    "release": "v0.19.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/jbae-89/KeyCraft/releases/download/v0.19.1/keycraft-0.19.1.zip"
   },
   "kicad-import": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-kicad-import/releases/download/v0.1.0/kicad-import-0.1.0.zip"
+   "release": "v1.0.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-kicad-import/releases/download/v1.0.0/kicad-import-1.0.0.zip"
   },
   "kle-import": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-kle-import/releases/download/v0.1.0/kle-import-0.1.0.zip"
+   "release": "v0.1.4",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-kle-import/releases/download/v0.1.4/kle-import-0.1.4.zip"
   },
   "ks-asme-piping": {
-   "entries": 8,
+   "entries": 10,
    "loads": true,
    "ran": [],
-   "release": "v0.8.0",
+   "release": "v0.9.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/nihaou/ks-asme-piping/releases/download/v0.8.0/ks-asme-piping-0.8.0.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/nihaou/ks-asme-piping/releases/download/v0.9.0/ks-asme-piping-0.9.0.zip"
   },
   "ks-jis-ifx": {
-   "entries": 4,
+   "entries": 9,
    "loads": true,
    "ran": [],
-   "release": "v0.2.0",
+   "release": "v0.5.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/nihaou/ks-jis-ifx/releases/download/v0.2.0/ks-jis-ifx-0.2.0.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/nihaou/ks-jis-ifx/releases/download/v0.5.0/ks-jis-ifx-0.5.0.zip"
   },
   "laser-box": {
    "entries": 27,
@@ -1075,8 +1146,8 @@
    "ran": [],
    "release": "v0.9.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-laser-box/releases/download/v0.9.1/laser-box.zip"
   },
   "laser-box-en": {
@@ -1085,8 +1156,8 @@
    "ran": [],
    "release": "v0.9.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-laser-box/releases/download/v0.9.1/laser-box-en.zip"
   },
   "laser-box-export": {
@@ -1094,8 +1165,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.9.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-laser-box/releases/download/v0.9.1/laser-box-export.zip"
   },
   "laser-box-export-en": {
@@ -1103,8 +1174,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.9.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-laser-box/releases/download/v0.9.1/laser-box-export-en.zip"
   },
   "laser-slicer": {
@@ -1113,8 +1184,8 @@
    "ran": [],
    "release": "v0.4.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/g-thn/laser-slicer-plugin/releases/download/v0.4.0/laser-slicer.zip"
   },
   "lattice-generator": {
@@ -1123,12 +1194,12 @@
    "ran": [],
    "release": "v1.0.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/trentster/lattice-generator/releases/download/v1.0.1/lattice-generator-1.0.1.zip"
   },
   "learn": {
-   "entries": 15,
+   "entries": 17,
    "loads": true,
    "ran": [
     "start",
@@ -1144,30 +1215,32 @@
     "learner",
     "rename",
     "add",
-    "remove"
+    "remove",
+    "find",
+    "topic"
    ],
-   "release": "v0.1.11",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.11/learn.zip"
+   "release": "v0.1.14",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/raykholo/solidcraft-learn/releases/download/v0.1.14/learn.zip"
   },
   "lightbox": {
    "entries": 0,
    "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
    "loads": false,
    "ran": [],
-   "release": "v0.6.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/CAMCarve/lightbox/releases/download/v0.6.0/lightbox.zip"
+   "release": "v0.7.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/CAMCarve/lightbox/releases/download/v0.7.0/lightbox.zip"
   },
   "linear-rails": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/oxidized-elias/solidcraft-plugins/releases/download/build-4570d36209bf9872ebbdd34ba9bd2dc635d164ab/linear-rails.zip"
   },
   "liquid-craft": {
@@ -1175,8 +1248,8 @@
    "loads": true,
    "ran": [],
    "release": "v3.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/dudedagger42/solidcraft-liquid-craft/releases/download/v3.1.0/liquid-craft-3.1.0.zip"
   },
   "makeorbit": {
@@ -1185,8 +1258,8 @@
    "ran": [],
    "release": "v0.2.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/645DF/MakeOrbit-SolidCraft/releases/download/v0.2.0/makeorbit-0.2.0.zip"
   },
   "makeorbit-cnc-studio": {
@@ -1195,8 +1268,8 @@
    "ran": [],
    "release": "v0.2.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/645DF/MakeOrbit-SolidCraft/releases/download/v0.2.0/makeorbit-cnc-studio-0.2.0.zip"
   },
   "mcmaster": {
@@ -1205,8 +1278,8 @@
    "ran": [],
    "release": "v0.3.1",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/luwi8011/solidcraft-mcmaster/releases/download/v0.3.1/mcmaster.zip"
   },
   "mcp-plus": {
@@ -1216,18 +1289,18 @@
     "design"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/dudedagger42/solidcraft-mcp-plus/releases/download/v0.1.1/mcp-plus-0.1.1.zip"
   },
   "mechvane-bolted": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/mechvane/mechvane/releases/download/v0.2.0/mechvane-bolted-0.2.0.zip"
+   "release": "v0.2.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/mechvane/mechvane/releases/download/v0.2.1/mechvane-bolted-0.2.1.zip"
   },
   "mechvane-checks": {
    "entries": 12,
@@ -1246,28 +1319,28 @@
     "all-rules",
     "select-finding"
    ],
-   "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/mechvane/mechvane/releases/download/v0.2.0/mechvane-checks-0.2.0.zip"
+   "release": "v0.2.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/mechvane/mechvane/releases/download/v0.2.1/mechvane-checks-0.2.1.zip"
   },
   "mesh-check-viewer": {
    "entries": 3,
    "loads": true,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.11.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/alphadl/mesh-repair-mcp/releases/download/v0.6.0/mesh-check-viewer.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/alphadl/mesh-repair-mcp/releases/download/v0.11.0/mesh-check-viewer.zip"
   },
   "mesh-solidify": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/JakeMathews/mesh-solidify/releases/download/v0.2.0/mesh-solidify-plugin.zip"
   },
   "mesh-to-panels": {
@@ -1276,8 +1349,8 @@
    "ran": [],
    "release": "v1.0.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Lamassafa/solidcraft-mesh-to-panels-plugin/releases/download/v1.0.0/mesh-to-panels.zip"
   },
   "mexmox-lochmuster": {
@@ -1285,8 +1358,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MexMox/mexmox-lochmuster/releases/download/v0.2.0/mexmox-lochmuster-0.2.0.zip"
   },
   "milestone": {
@@ -1295,8 +1368,8 @@
    "ran": [],
    "release": "v0.7.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/LMoesman/solidcraft-milestone/releases/download/v0.7.0/milestone-0.7.0.zip"
   },
   "mise-a-plat-cnc": {
@@ -1305,35 +1378,44 @@
    "ran": [],
    "release": "v0.9.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/minimaxi9491/mise-a-plat-cnc/releases/download/v0.9.0/mise-a-plat-cnc-0.9.0.zip"
   },
   "model-importer": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/f3d-soft/model-importer/releases/download/v0.5.0/model-importer-0.5.0.zip"
+   "release": "v0.13.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/f3d-soft/model-importer/releases/download/v0.13.0/model-importer-0.13.0.zip"
   },
   "mould-maker": {
    "entries": 3,
    "loads": true,
    "ran": [],
-   "release": "v0.5.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Mechmoth/solidcraft-mould-maker/releases/download/v0.5.2/mould-maker-0.5.2.zip"
+   "release": "v0.7.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Mechmoth/solidcraft-mould-maker/releases/download/v0.7.0/mould-maker-0.7.0.zip"
+  },
+  "musterwerk": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "v0.3.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ArtEvo3D/solidcraft-musterwerk/releases/download/v0.3.0/musterwerk.zip"
   },
   "nc1-exporter": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/DraftCraft-DEV/nc1-export-plugin/releases/download/v0.1.0/nc1-exporter.zip"
   },
   "nc1-importer": {
@@ -1341,8 +1423,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/DraftCraft-DEV/nc1-import-plugin/releases/download/v0.1.0/nc1-importer.zip"
   },
   "nomenclature": {
@@ -1352,10 +1434,10 @@
     "include-all",
     "exclude-all"
    ],
-   "release": "0.12.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/releases/download/0.12.0/nomenclature.zip"
+   "release": "0.13.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Philippe-LEV/Solidcraft-Nomenclature/releases/download/0.13.1/nomenclature.zip"
   },
   "notes-panel": {
    "entries": 9,
@@ -1369,8 +1451,8 @@
     "add"
    ],
    "release": "v0.2.6",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Terhiman/solidcraft-notes-panel-plugin/releases/download/v0.2.6/notes-panel.zip"
   },
   "obj-cage-importer": {
@@ -1378,18 +1460,18 @@
    "loads": true,
    "ran": [],
    "release": "v0.3.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/AlpDmr/obj-cage-importer/releases/download/v0.3.1/obj-cage-importer.zip"
   },
   "oled-mockup": {
    "entries": 0,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-oled-mockup/releases/download/v0.1.0/oled-mockup-0.1.0.zip"
+   "release": "v1.0.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-oled-mockup/releases/download/v1.0.0/oled-mockup-1.0.0.zip"
   },
   "opengrid": {
    "entries": 4,
@@ -1401,18 +1483,18 @@
     "snap"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/tharje/opengrid-solidcraft/releases/download/v0.4.0/opengrid-0.4.0.zip"
   },
   "openscad-import": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-openscad-import/releases/download/v0.1.0/openscad-import-0.1.0.zip"
+   "release": "v1.0.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-openscad-import/releases/download/v1.0.0/openscad-import-1.0.0.zip"
   },
   "oprp": {
    "entries": 3,
@@ -1422,17 +1504,53 @@
     "select"
    ],
    "release": "v0.6.8",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder/releases/download/v0.6.8/oprp.zip"
+  },
+  "pattern-grid": {
+   "entries": 10,
+   "loads": true,
+   "ran": [
+    "manage",
+    "close",
+    "refresh"
+   ],
+   "release": "v1.2.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/cdhigh/pattern-grid/releases/download/v1.2.0/pattern-grid.zip"
+  },
+  "pdf-to-dxf": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/NorthwestNosmo/solidcraft-pdf-to-dxf/releases/download/v0.1.0/pdf-to-dxf.zip"
+  },
+  "pdf2sc-open": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "tick",
+    "rename",
+    "make",
+    "build"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/mkinney/pdf2sc/releases/download/v0.1.0/pdf2sc-0.1.0.zip"
   },
   "pinhole": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Nils-Boldt/solidcraft-pinholes/releases/download/v0.4.0/pinhole.zip"
   },
   "planetary-gear": {
@@ -1440,8 +1558,8 @@
    "loads": true,
    "ran": [],
    "release": "planetary-gear-0.1.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/barry941105-ctrl/Solidcraft-planetary-gear-0.1.2/releases/download/planetary-gear-0.1.2/planetary-gear-0.1.2.zip"
   },
   "ppfc": {
@@ -1450,8 +1568,8 @@
    "ran": [],
    "release": "v1.3.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/paratwa66/PPFC/releases/download/v1.3.0/ppfc.zip"
   },
   "print-sketch": {
@@ -1460,8 +1578,8 @@
    "ran": [],
    "release": "v0.3.3",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/f3d-soft/print-sketch/releases/download/v0.3.3/print-sketch-0.1.1.zip"
   },
   "print-wing-generator": {
@@ -1471,18 +1589,18 @@
     "generate-wing"
    ],
    "release": "v1.0.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/josefer3d/solidcraft-print-wing-generator/releases/download/v1.0.0/print-wing-generator-1.0.0.zip"
   },
   "project-bundle-export": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-project-bundle-export/releases/download/v0.1.0/project-bundle-export-0.1.0.zip"
+   "release": "v1.0.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-project-bundle-export/releases/download/v1.0.0/project-bundle-export-1.0.0.zip"
   },
   "propellers": {
    "entries": 1,
@@ -1491,8 +1609,8 @@
     "propeller"
    ],
    "release": "v0.5.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bbonsen/solidcraftPropellerPlugin/releases/download/v0.5.1/propellers-0.5.1.zip"
   },
   "rack-maker": {
@@ -1509,18 +1627,18 @@
     "rails",
     "save-defaults"
    ],
-   "release": "v0.3.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-rack-maker/releases/download/v0.3.3/rack-maker-0.3.3.zip"
+   "release": "v0.3.8",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-rack-maker/releases/download/v0.3.8/rack-maker-0.3.8.zip"
   },
   "rain": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v4.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/dudedagger42/solidcraft-rain/releases/download/v4.1.0/rain-4.1.0.zip"
   },
   "reference-parts": {
@@ -1533,10 +1651,10 @@
     "display",
     "stepper"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-reference-parts/releases/download/v0.1.1/reference-parts-0.1.1.zip"
+   "release": "v1.0.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-reference-parts/releases/download/v1.0.0/reference-parts-1.0.0.zip"
   },
   "relief-panels": {
    "entries": 4,
@@ -1547,27 +1665,27 @@
     "facet-wall",
     "fin-wall"
    ],
-   "release": "v0.2.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/AlpDmr/relief-panels/releases/download/v0.2.2/relief-panels.zip"
+   "release": "v0.2.3",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/AlpDmr/relief-panels/releases/download/v0.2.3/relief-panels.zip"
   },
   "revmesh": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.13.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/stritti/revmesh/releases/download/v0.13.0/revmesh-0.13.0.zip"
+   "release": "v0.15.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/stritti/revmesh/releases/download/v0.15.0/revmesh-0.15.0.zip"
   },
   "rgb-wave": {
    "entries": 0,
    "loads": true,
    "ran": [],
    "release": "v2.0.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/dudedagger42/solidcraft-rgb-wave/releases/download/v2.0.2/rgb-wave-2.0.2.zip"
   },
   "rocketry": {
@@ -1579,18 +1697,18 @@
     "fin-can",
     "coupler"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-rocketry/releases/download/v0.1.1/rocketry-0.1.1.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-rocketry/releases/download/v0.1.5/rocketry-0.1.5.zip"
   },
   "self-forming-threads": {
    "entries": 1,
    "loads": true,
    "ran": [],
    "release": "v0.8.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/VCMystic/SelfFormingThreadsAddon/releases/download/v0.8.2/self-forming-threads-0.8.2.zip"
   },
   "sendcutsend": {
@@ -1599,8 +1717,8 @@
    "ran": [],
    "release": "v0.3.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/luwi8011/solidcraft-sendcutsend/releases/download/v0.3.4/sendcutsend.zip"
   },
   "shaper-origin-svg": {
@@ -1608,8 +1726,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Lamassafa/solidcraft-shaper-origin-plugin/releases/download/v0.2.1/shaper-origin-svg.zip"
   },
   "shipshape": {
@@ -1618,19 +1736,19 @@
    "ran": [],
    "release": "v0.8.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/loganrf/shipshape/releases/download/v0.8.0/shipshape-0.8.0.zip"
   },
   "shop-sheets": {
-   "entries": 6,
+   "entries": 10,
    "loads": true,
    "ran": [],
-   "release": "v0.6.1",
+   "release": "v0.9.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.6.1/shop-sheets-0.6.1.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.9.0/shop-sheets-0.9.0.zip"
   },
   "sign-maker": {
    "entries": 3,
@@ -1639,8 +1757,8 @@
     "create-sign"
    ],
    "release": "v0.5.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-0.5.3.zip"
   },
   "sim-rig": {
@@ -1653,10 +1771,10 @@
     "hotas-plate",
     "wheel-wall-hanger"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-sim-rig/releases/download/v0.1.0/sim-rig-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-sim-rig/releases/download/v0.1.5/sim-rig-0.1.5.zip"
   },
   "skadis-board": {
    "entries": 4,
@@ -1668,8 +1786,8 @@
     "fit-coupon"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/winctrlaltdel/solidcraft-skadis-plugin/releases/download/v0.5.0/skadis-board-0.5.0.zip"
   },
   "skadis-enabler": {
@@ -1681,8 +1799,8 @@
     "skadis-slots"
    ],
    "release": "v1.5.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/benoitjadinon/skadis-enabler/releases/download/v1.5.2/skadis-enabler-1.5.2.zip"
   },
   "skadis-hooks": {
@@ -1690,8 +1808,8 @@
    "loads": true,
    "ran": [],
    "release": "skadis-hooks-v0.6.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/nldroid/Solidcraft-plugins/releases/download/skadis-hooks-v0.6.0/skadis-hooks.zip"
   },
   "skadis-pegs": {
@@ -1699,8 +1817,8 @@
    "loads": true,
    "ran": [],
    "release": "v1.0.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/LoopingStudio/solidcraft-skadis-pegs/releases/download/v1.0.1/skadis-pegs.zip"
   },
   "slablabs": {
@@ -1709,8 +1827,8 @@
    "ran": [],
    "release": "v0.6.52",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/GcodeGearHead/SlabLabs/releases/download/v0.6.52/slablabs.zip"
   },
   "smarthome-mounts": {
@@ -1723,18 +1841,18 @@
     "din-relay-wago-tray",
     "sensor-spacer"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-smarthome-mounts/releases/download/v0.1.0/smarthome-mounts-0.1.0.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-smarthome-mounts/releases/download/v0.1.5/smarthome-mounts-0.1.5.zip"
   },
   "snap-fit-generator": {
    "entries": 6,
    "loads": true,
    "ran": [],
    "release": "v1.4.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/exotsk/solidcraft-snap-fit-generator/releases/download/v1.4.1/snap-fit-generator.zip"
   },
   "snap-fit-pins": {
@@ -1742,8 +1860,8 @@
    "loads": true,
    "ran": [],
    "release": "snap-fit-pins-v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/nldroid/Solidcraft-plugins/releases/download/snap-fit-pins-v0.2.0/snap-fit-pins.zip"
   },
   "solid-color-palet": {
@@ -1756,8 +1874,8 @@
     "reset-colors"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Modurion/SolidCraftColorPallet/releases/download/v0.1.1/solid-color-palet-0.1.1.zip"
   },
   "solidcraft-3d-printing-holes": {
@@ -1768,8 +1886,8 @@
     "sacrificial-bridges"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/SB97/solidcraft-3d-printing-holes/releases/download/v0.3.0/solidcraft-3d-printing-holes.zip"
   },
   "solidcraft-airfoil": {
@@ -1779,8 +1897,8 @@
     "design"
    ],
    "release": "v0.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bbonsen/solidcraftAirfoilPlugin/releases/download/v0.3.0/solidcraft-airfoil-0.3.0.zip"
   },
   "solidcraft-aprilcube": {
@@ -1791,8 +1909,8 @@
     "preview-target"
    ],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/takuto-NA/solidcraft-aprilcube/releases/download/v0.4.0/solidcraft-aprilcube-0.4.0.zip"
   },
   "solidcraft-bumpmesh": {
@@ -1800,9 +1918,20 @@
    "loads": true,
    "ran": [],
    "release": "v0.7.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/zeekens/solidcraft-plugin-bumpmesh/releases/download/v0.7.0/solidcraft-bumpmesh-0.7.0.zip"
+  },
+  "solidcraft-dice": {
+   "entries": 1,
+   "loads": true,
+   "ran": [
+    "make-dice"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/thelonecabbage/solidcraft-dice/releases/download/v0.1.0/solidcraft-dice-0.1.0.zip"
   },
   "solidcraft-fdm-threads": {
    "entries": 5,
@@ -1812,18 +1941,18 @@
     "thread-settings"
    ],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/kstimp/solidcraft-fdm-threads/releases/download/v0.1.0/solidcraft-fdm-threads-0.1.0.zip"
   },
   "solidcraft-frame": {
-   "entries": 1,
+   "entries": 8,
    "loads": true,
    "ran": [],
-   "release": "v2.13.70",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/ArtemU1453/SolidCraft-Frame/releases/download/v2.13.70/solidcraft-frame.zip"
+   "release": "v2.13.93",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/ArtemU1453/SolidCraft-Frame/releases/download/v2.13.93/solidcraft-frame.zip"
   },
   "solidcraft-gears": {
    "entries": 1,
@@ -1832,8 +1961,8 @@
     "make-gear"
    ],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bherbruck/solidcraft-gears/releases/download/v0.1.1/solidcraft-gears-0.1.1.zip"
   },
   "solidcraft-gridfinity": {
@@ -1844,8 +1973,8 @@
     "make-baseplate"
    ],
    "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/haashimrehan/solidcraft-gridfinity/releases/download/v0.1.0/solidcraft-gridfinity-0.1.0.zip"
   },
   "solidcraft-hole-plugs": {
@@ -1853,8 +1982,8 @@
    "loads": true,
    "ran": [],
    "release": "hole-plugs-v0.1.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/AnalogEnby/SolidCraftPlugins/releases/download/hole-plugs-v0.1.2/solidcraft-hole-plugs-0.1.2.zip"
   },
   "solidcraft-honeycomb": {
@@ -1862,8 +1991,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Xusr404/solidcraft-honeycomb-plugin/releases/download/v0.2.1/solidcraft-honeycomb.zip"
   },
   "solidcraft-ipt-native": {
@@ -1871,8 +2000,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Nomis91/solidcraft-ipt-importer/releases/download/v0.2.0/SolidCraft-IPT-Plugin-0.2.0.zip"
   },
   "solidcraft-kicad": {
@@ -1881,8 +2010,8 @@
    "loads": false,
    "ran": [],
    "release": "v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/fpoussin/solidcraft-kicad/releases/download/v0.4.0/solidcraft-kicad-v0.4.0-x86_64-pc-windows-msvc.zip"
   },
   "solidcraft-laserjoints": {
@@ -1890,26 +2019,27 @@
    "loads": true,
    "ran": [],
    "release": "Plugin",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/timobickert/Laser-joints-for-Solidcraft/releases/download/Plugin/solidcraft-laserjoints.zip"
   },
   "solidcraft-mold": {
-   "entries": 5,
+   "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.8.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.8.1/solidcraft-mold.zip"
+   "release": "v0.25.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.25.0/solidcraft-mold.zip"
   },
   "solidcraft-osd": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/anzory/solidcraft-osd/releases/download/v0.5.0/solidcraft-osd-0.5.0.zip"
   },
   "solidcraft-osd-import": {
@@ -1917,8 +2047,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/anzory/solidcraft-osd/releases/download/v0.5.0/solidcraft-osd-import-0.5.0.zip"
   },
   "solidcraft-parasolid": {
@@ -1926,8 +2056,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.3.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/41Opty41/solidcraft-parasolid/releases/download/v0.3.2/solidcraft-parasolid-0.3.2.zip"
   },
   "solidcraft-parasolid-export": {
@@ -1935,8 +2065,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.3.2",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/41Opty41/solidcraft-parasolid/releases/download/v0.3.2/solidcraft-parasolid-export-0.1.0.zip"
   },
   "solidcraft-printable-threads": {
@@ -1944,8 +2074,8 @@
    "loads": true,
    "ran": [],
    "release": "printable-threads-v0.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/AnalogEnby/SolidCraftPlugins/releases/download/printable-threads-v0.4.0/solidcraft-printable-threads-0.4.0.zip"
   },
   "solidcraft-sprockets": {
@@ -1953,8 +2083,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Yassine1120/solidcraft-sprockets/releases/download/v0.2.0/solidcraft-sprockets-0.2.0.zip"
   },
   "solidcraft-stl2sketch": {
@@ -1962,17 +2092,26 @@
    "loads": true,
    "ran": [],
    "release": "stl2sketch-v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/AnalogEnby/SolidCraftPlugins/releases/download/stl2sketch-v0.1.1/solidcraft-stl2sketch-0.1.1.zip"
+  },
+  "solidcraft-views": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.105.0",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-views/releases/download/v0.105.0/solidcraft-views.zip"
   },
   "solidinserts": {
    "entries": 2,
    "loads": true,
    "ran": [],
    "release": "v1.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/NoOneExceptEnderk/SolidInserts/releases/download/v1.4.0/solidinserts-1.4.0.zip"
   },
   "spline": {
@@ -1980,8 +2119,8 @@
    "loads": true,
    "ran": [],
    "release": "v0.2.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/bbonsen/solidcraftSplinePlugin/releases/download/v0.2.1/spline.zip"
   },
   "stacked-bridges": {
@@ -1989,9 +2128,19 @@
    "loads": true,
    "ran": [],
    "release": "v1.0.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MarkusReichart/solidcraft-stacked-bridges/releases/download/v1.0.1/stacked-bridges-1.0.1.zip"
+  },
+  "stl-rebuild": {
+   "entries": 7,
+   "loads": true,
+   "ran": [],
+   "release": "v0.34.0",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/glitchau/stl-rebuild-solidcraft/releases/download/v0.34.0/stl-rebuild-0.34.0.zip"
   },
   "studio-showcase": {
    "entries": 1,
@@ -1999,8 +2148,8 @@
    "ran": [],
    "release": "v0.3.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/satoshimiyagawa/solidcraft-studio-showcase/releases/download/v0.3.0/studio-showcase-0.3.0.zip"
   },
   "support-fins": {
@@ -2009,8 +2158,8 @@
    "ran": [],
    "release": "v0.1.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-support-fins/releases/download/v0.1.4/support-fins.zip"
   },
   "support-fins-en": {
@@ -2019,8 +2168,8 @@
    "ran": [],
    "release": "v0.1.4",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/gbomacfly/solidcraft-support-fins/releases/download/v0.1.4/support-fins-en.zip"
   },
   "surfacing": {
@@ -2029,8 +2178,8 @@
    "loads": false,
    "ran": [],
    "release": "v0.2.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/CAMCarve/surfacing/releases/download/v0.2.1/surfacing.zip"
   },
   "svg-coaster": {
@@ -2038,18 +2187,28 @@
    "loads": true,
    "ran": [],
    "release": "svg-coaster-v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/nldroid/Solidcraft-plugins/releases/download/svg-coaster-v0.1.1/svg-coaster.zip"
   },
-  "sw2sc": {
-   "entries": 1,
+  "sw-style-users-ui": {
+   "entries": 0,
    "loads": true,
    "ran": [],
-   "release": "v0.19.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.19.1/sw2sc-0.19.1.zip"
+   "release": "v0.1.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/cgwendt/sw-style-users-ui/releases/download/v0.1.1/sw-style-users-ui.zip"
+  },
+  "sw2sc": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "v0.19.2",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.19.2/sw2sc-0.19.2.zip"
   },
   "sw2sc-next": {
    "entries": 1,
@@ -2057,8 +2216,8 @@
    "ran": [],
    "release": "v0.1.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/felloze/sw2sc-next/releases/download/v0.1.0/sw2sc-next.zip"
   },
   "teardrop-holes": {
@@ -2066,8 +2225,8 @@
    "loads": true,
    "ran": [],
    "release": "v1.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/MarkusReichart/solidcraft-teardrop-holes/releases/download/v1.1.0/teardrop-holes-1.1.0.zip"
   },
   "techsquid-bearings": {
@@ -2077,8 +2236,8 @@
     "make-bearing"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-bearings-0.5.0.zip"
   },
   "techsquid-extrusions": {
@@ -2089,8 +2248,8 @@
     "make-t-nut"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-extrusions-0.5.0.zip"
   },
   "techsquid-inserts": {
@@ -2100,8 +2259,8 @@
     "make-insert"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-inserts-0.5.0.zip"
   },
   "techsquid-nuts": {
@@ -2111,8 +2270,8 @@
     "make-nut"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-nuts-0.5.0.zip"
   },
   "techsquid-screws": {
@@ -2122,8 +2281,8 @@
     "make-screw"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-screws-0.5.0.zip"
   },
   "techsquid-v-wheels": {
@@ -2133,8 +2292,8 @@
     "make-v-wheel"
    ],
    "release": "v0.5.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-v-wheels-0.5.0.zip"
   },
   "thread-generator": {
@@ -2142,8 +2301,8 @@
    "loads": true,
    "ran": [],
    "release": "v1.8.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Stigern/SolidThreadsPlugin/releases/download/v1.8.0/thread-generator-1.8.0.zip"
   },
   "threemf-color": {
@@ -2151,9 +2310,18 @@
    "loads": true,
    "ran": [],
    "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/reztierk/solidcraft-3mf-color-plugin/releases/download/v0.1.1/threemf-color.zip"
+  },
+  "tidy-dimensions": {
+   "entries": 6,
+   "loads": true,
+   "ran": [],
+   "release": "v0.3.2",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/truehazker/solidcraft-tidy-dimensions/releases/download/v0.3.2/tidy-dimensions.zip"
   },
   "timber": {
    "entries": 1,
@@ -2162,8 +2330,8 @@
     "timber"
    ],
    "release": "0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/TheCraftyAlien/SolidCraft-Timber-Plugin/releases/download/0.1.1/timber-0.1.1.zip"
   },
   "tool-inserts": {
@@ -2172,10 +2340,10 @@
    "ran": [
     "insert-block"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-tool-inserts/releases/download/v0.1.1/tool-inserts-0.1.1.zip"
+   "release": "v0.1.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-tool-inserts/releases/download/v0.1.5/tool-inserts-0.1.5.zip"
   },
   "topopt": {
    "entries": 11,
@@ -2183,8 +2351,8 @@
    "ran": [],
    "release": "v0.13.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/0ndrec/solidcraft-topopt/releases/download/v0.13.0/topopt-0.13.0.zip"
   },
   "tubecraft": {
@@ -2192,12 +2360,12 @@
    "loads": true,
    "ran": [],
    "release": "v0.4.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/JPDoesDev/TubeCraft/releases/download/v0.4.1/tubecraft-0.4.1.zip"
   },
   "vac-adapter": {
-   "entries": 8,
+   "entries": 9,
    "loads": true,
    "ran": [
     "coupler",
@@ -2207,12 +2375,13 @@
     "elbow",
     "y-splitter",
     "rect-to-round",
+    "pipe-adapter",
     "save-defaults"
    ],
-   "release": "v0.3.3",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-vac-adapter/releases/download/v0.3.3/vac-adapter-0.3.3.zip"
+   "release": "v0.5.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-vac-adapter/releases/download/v0.5.1/vac-adapter-0.5.1.zip"
   },
   "versions-panel": {
    "entries": 10,
@@ -2220,8 +2389,8 @@
    "ran": [],
    "release": "v0.5.3",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Rechooo/versions-history/releases/download/v0.5.3/versions-panel.zip"
   },
   "voronoi-holes": {
@@ -2229,8 +2398,8 @@
    "loads": true,
    "ran": [],
    "release": "voronoi-holes-v0.2.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/nldroid/Solidcraft-plugins/releases/download/voronoi-holes-v0.2.0/voronoi-holes.zip"
   },
   "wall-mounts": {
@@ -2245,42 +2414,67 @@
     "goews-tile",
     "french-cleat-rail"
    ],
-   "release": "v0.1.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-wall-mounts/releases/download/v0.1.1/wall-mounts-0.1.1.zip"
+   "release": "v0.1.6",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-wall-mounts/releases/download/v0.1.6/wall-mounts-0.1.6.zip"
   },
   "wave-lattice-perforated-tube": {
    "entries": 3,
    "loads": true,
-   "ran": [],
+   "ran": [
+    "tube"
+   ],
    "release": "plugin-v0.3.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Dthgrnds/wave-wall-tool/releases/download/plugin-v0.3.0/wave-lattice-perforated-tube.zip"
   },
-  "wood-joinery": {
-   "entries": 0,
-   "error": "ValueError: no plugin.json in the zip",
-   "loads": false,
+  "wire-harness-suite": {
+   "entries": 23,
+   "loads": true,
    "ran": [],
-   "release": "v0.24.1",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/download/v0.24.1/examples-joints.zip"
+   "release": "v1.0.8",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/nihaou/wire-harness-suite/releases/download/v1.0.8/wire-harness-suite-1.0.8.zip"
+  },
+  "wood-grain": {
+   "entries": 2,
+   "loads": true,
+   "ran": [
+    "grain-vase"
+   ],
+   "release": "v0.2.1",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-wood-grain/releases/download/v0.2.1/wood-grain-0.2.1.zip"
+  },
+  "wood-joinery": {
+   "entries": 20,
+   "loads": true,
+   "ran": [
+    "update-joints",
+    "panel-refresh"
+   ],
+   "release": "v0.27.2",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/WilliamHJKL/solidcraft-wood-joinery/releases/download/v0.27.2/wood-joinery-en.zip"
   },
   "woodwork": {
    "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.8.0",
+   "release": "v0.9.0",
    "skipped": "asks for permissions",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/TomasDJo/solidcraft-woodwork/releases/download/v0.8.0/woodwork-0.8.0.zip"
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/TomasDJo/solidcraft-woodwork/releases/download/v0.9.0/woodwork-0.9.0.zip"
   },
   "workshop-jigs": {
-   "entries": 5,
+   "entries": 6,
    "loads": true,
    "ran": [
     "router-radius-jig",
@@ -2289,10 +2483,10 @@
     "mft-bench-dog",
     "clamping-square"
    ],
-   "release": "v0.1.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
-   "zip": "https://github.com/Hainlein4711/solidcraft-workshop-jigs/releases/download/v0.1.0/workshop-jigs-0.1.0.zip"
+   "release": "v0.2.5",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
+   "zip": "https://github.com/Hainlein4711/solidcraft-workshop-jigs/releases/download/v0.2.5/workshop-jigs-0.2.5.zip"
   },
   "zahnrad": {
    "entries": 1,
@@ -2301,10 +2495,10 @@
     "gear"
    ],
    "release": "v1.4.0",
-   "solidcraft": "0.75.0",
-   "tested": "2026-12-27",
+   "solidcraft": "0.76.0",
+   "tested": "2026-12-28",
    "zip": "https://github.com/Colpa1972/zahnrad-gear-generator/releases/download/v1.4.0/zahnrad-1.4.0.zip"
   }
  },
- "solidcraft": "0.75.0"
+ "solidcraft": "0.76.0"
 }
