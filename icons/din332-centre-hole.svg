@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>DIN 332 centre hole</title>
+  <path d="M 58 10 L 8 10 L 8 18 L 26 28 L 40 28 L 43 32 L 40 36 L 26 36 L 8 46 L 8 54 L 58 54" fill="none" stroke="currentColor" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 8 18 L 26 28 L 26 36 L 8 46 Z" fill="#c06f00"/>
+  <path d="M 3 32 L 60 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="8 3 2 3"/>
+</svg>

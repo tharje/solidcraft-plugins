@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tidy</title>
+  <path d="M26 20L35.01 5.58" fill="none" stroke="currentColor" stroke-width="4.25" stroke-linecap="round"/>
+  <path d="M20.91 16.82L31.09 23.18L28.95 27.74L17.75 20.74Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M15.34 23.48L27.55 31.11L24.52 45.02L15.61 39.45L18.46 32.07L13.07 37.86L4.17 32.3Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M44 34.67L52 34.67" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linecap="round"/>
+  <path d="M35 34.67L44 40.67L44 28.67ZM61 34.67L52 28.67L52 40.67Z" fill="#236ead"/>
+  <path d="M13 54.67L51 54.67" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linecap="round"/>
+  <path d="M3 54.67L13 60.67L13 48.67ZM61 54.67L51 48.67L51 60.67Z" fill="#236ead"/>
+</svg>

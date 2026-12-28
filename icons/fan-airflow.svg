@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Fan cutout</title>
+  <path d="M5 11 L59 11 L59 53 L5 53 Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="15" fill="#ffffff" stroke="#328bd3" stroke-width="4"/>
+  <circle cx="17" cy="17" r="2.4" fill="#34465b"/>
+  <circle cx="17" cy="47" r="2.4" fill="#34465b"/>
+  <circle cx="47" cy="17" r="2.4" fill="#34465b"/>
+  <circle cx="47" cy="47" r="2.4" fill="#34465b"/>
+</svg>

@@ -1,20 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Casting mold</title>
-  <path d="M4.96 43.65L17.84 51.08L17.84 26.30L4.96 18.87Z" fill="#b8c3cf"/>
-  <path d="M43.59 36.21L17.84 51.08L17.84 26.30L43.59 11.43Z" fill="#8e9faf"/>
-  <path d="M30.71 4.00L43.59 11.43L17.84 26.30L4.96 18.87Z" fill="#e2e8ef"/>
-  <path d="M30.71 4.00L43.59 11.43L43.59 36.21L17.84 51.08L4.96 43.65L4.96 18.87Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M4.96 18.87L17.84 26.30L43.59 11.43" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M17.84 26.30L17.84 51.08" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M20.41 52.57L33.29 60.00L33.29 35.22L20.41 27.79Z" fill="#b8c3cf"/>
-  <path d="M59.04 45.13L33.29 60.00L33.29 35.22L59.04 20.35Z" fill="#8e9faf"/>
-  <path d="M46.16 12.92L59.04 20.35L33.29 35.22L20.41 27.79Z" fill="#e2e8ef"/>
-  <path d="M46.16 12.92L59.04 20.35L59.04 45.13L33.29 60.00L20.41 52.57L20.41 27.79Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M20.41 27.79L33.29 35.22L59.04 20.35" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M33.29 35.22L33.29 60.00" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M28.14 17.38L35.86 17.38L35.86 21.84L28.14 21.84Z" fill="#236ead"/>
-  <path d="M28.14 17.38L35.86 17.38L35.86 21.84L28.14 21.84Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M30.35 4.93L33.65 4.93L33.65 19.61L30.35 19.61Z" fill="#328bd3"/>
-  <path d="M30.35 4.93L30.35 19.61" fill="none" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M33.65 4.93L33.65 19.61" fill="none" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <title>Check the part first</title>
+  <path d="M4.00 42.53L32.00 58.69L32.00 39.83L4.00 23.67Z" fill="#328bd3"/>
+  <path d="M60.00 42.53L32.00 58.69L32.00 39.83L60.00 23.67Z" fill="#236ead"/>
+  <path d="M32.00 7.50L60.00 23.67L32.00 39.83L4.00 23.67Z" fill="#b9ddf8"/>
+  <path d="M32.00 7.50L60.00 23.67L60.00 42.53L32.00 58.69L4.00 42.53L4.00 23.67Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4.00 23.67L32.00 39.83L60.00 23.67" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32.00 39.83L32.00 58.69" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M42.73 25.90L55.70 38.87L52.59 41.98L39.62 29.00Z" fill="#8e9faf"/>
+  <path d="M42.73 25.90L55.70 38.87L52.59 41.98L39.62 29.00Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M44.97 18.28L44.34 22.29L42.50 25.90L39.63 28.77L36.01 30.62L32.00 31.25L27.99 30.62L24.37 28.77L21.50 25.90L19.66 22.29L19.03 18.28L19.66 14.27L21.50 10.65L24.37 7.78L27.99 5.94L32.00 5.31L36.01 5.94L39.63 7.78L42.50 10.65L44.34 14.27Z" fill="#e2e8ef"/>
+  <path d="M44.97 18.28L44.34 22.29L42.50 25.90L39.63 28.77L36.01 30.62L32.00 31.25L27.99 30.62L24.37 28.77L21.50 25.90L19.66 22.29L19.03 18.28L19.66 14.27L21.50 10.65L24.37 7.78L27.99 5.94L32.00 5.31L36.01 5.94L39.63 7.78L42.50 10.65L44.34 14.27Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26.51 18.28L30.50 22.77L37.99 13.29" fill="none" stroke="#236ead" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

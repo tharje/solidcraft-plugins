@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Pattern Grid</title>
+  <path d="M31.83 5.5L26.86 18.75L17.25 18.75L22.23 5.5Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M31.83 58.5L26.86 45.25L17.25 45.25L22.23 58.5Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M16.91 18.75L11.94 32L2.34 32L7.31 18.75Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M11.94 32L16.91 45.25L7.31 45.25L2.34 32Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M61.66 32L56.69 45.25L46.74 45.25L41.77 58.5L31.83 58.5L26.86 45.25L16.91 45.25L11.94 32L16.91 18.75L26.86 18.75L31.83 5.5L41.77 5.5L46.74 18.75L56.69 18.75Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.11 41.61L44.5 32L48.11 22.39L55.33 22.39L58.93 32L55.33 41.61Z" fill="#236ead"/>
+  <path d="M48.11 41.61L44.5 32L48.11 22.39L50.92 22.39L54.53 32L50.93 41.61Z" fill="#328bd3"/>
+  <path d="M48.11 41.61L44.5 32L48.11 22.39L55.33 22.39L58.93 32L55.33 41.61Z" fill="none" stroke="#34465b" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.19 28.36L29.58 18.75L33.19 9.14L40.41 9.14L44.01 18.75L40.41 28.36Z" fill="#236ead"/>
+  <path d="M33.19 28.36L29.58 18.75L33.19 9.14L36.01 9.14L39.61 18.75L36.01 28.36Z" fill="#328bd3"/>
+  <path d="M33.19 28.36L29.58 18.75L33.19 9.14L40.41 9.14L44.01 18.75L40.41 28.36Z" fill="none" stroke="#34465b" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M33.19 54.86L29.58 45.25L33.19 35.64L40.41 35.64L44.01 45.25L40.41 54.86Z" fill="#236ead"/>
+  <path d="M33.19 54.86L29.58 45.25L33.19 35.64L36.01 35.64L39.61 45.25L36.01 54.86Z" fill="#328bd3"/>
+  <path d="M33.19 54.86L29.58 45.25L33.19 35.64L40.41 35.64L44.01 45.25L40.41 54.86Z" fill="none" stroke="#34465b" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M18.27 41.61L14.67 32L18.27 22.39L25.49 22.39L29.1 32L25.49 41.61Z" fill="#236ead"/>
+  <path d="M18.27 41.61L14.67 32L18.27 22.39L21.09 22.39L24.7 32L21.09 41.61Z" fill="#328bd3"/>
+  <path d="M18.27 41.61L14.67 32L18.27 22.39L25.49 22.39L29.1 32L25.49 41.61Z" fill="none" stroke="#34465b" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

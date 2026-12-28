@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Connect Points to 3D Line</title>
+  <path d="M10.2 44.3 L29.4 17.7 L34.6 21.3 L15.4 47.9 Z" fill="currentColor"/>
+  <path d="M30.8 21.9 L51.1 39.2 L54.9 34.8 L34.6 17.5 Z" fill="currentColor"/>
+  <circle cx="12.8" cy="46.1" r="6" fill="currentColor"/>
+  <circle cx="32" cy="19.5" r="5.5" fill="currentColor"/>
+  <circle cx="53" cy="37" r="6" fill="currentColor"/>
+</svg>
