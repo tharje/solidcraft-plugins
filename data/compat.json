@@ -476,19 +476,19 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.4.0",
+   "release": "v0.4.2",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.0/din76-freistich.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.2/din76-freistich.zip"
   },
   "din76-freistich-schkai1978-cell": {
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.4.0",
+   "release": "v0.4.2",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.0/din76-freistich.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/releases/download/v0.4.2/din76-freistich.zip"
   },
   "doom": {
    "entries": 0,
@@ -859,10 +859,10 @@
     "optimise-block",
     "solver-benchmark"
    ],
-   "release": "v0.26.0",
+   "release": "v0.26.1",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.26.0/gen-design-engine-0.26.0.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/releases/download/v0.26.1/gen-design-engine-0.26.1.zip"
   },
   "geometry-selector": {
    "entries": 2,
@@ -1732,14 +1732,14 @@
    "zip": "https://github.com/loganrf/shipshape/releases/download/v0.8.0/shipshape-0.8.0.zip"
   },
   "shop-sheets": {
-   "entries": 10,
+   "entries": 11,
    "loads": true,
    "ran": [],
-   "release": "v0.9.1",
+   "release": "v0.12.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
    "tested": "2026-12-29",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.9.1/shop-sheets-0.9.1.zip"
+   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.12.1/shop-sheets-0.12.1.zip"
   },
   "sign-maker": {
    "entries": 3,
@@ -1747,10 +1747,10 @@
    "ran": [
     "create-sign"
    ],
-   "release": "v0.5.5",
+   "release": "v0.5.6",
    "solidcraft": "0.76.0",
    "tested": "2026-12-29",
-   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-0.5.5.zip"
+   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/sign-maker-0.5.6.zip"
   },
   "sim-rig": {
    "entries": 5,

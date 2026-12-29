@@ -1048,7 +1048,11 @@
    "category": "Analysis & simulation",
    "slug": "gen-design-engine",
    "icon": "icons/gen-design-engine.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Generative+Design+Engine&plugin=Generative+Design+Engine+%28https%3A%2F%2Fgithub.com%2FLudaLunizz%2FGenerative-design-plugin-for-SolidCraft%29",
    "report_author": "https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft/issues/new?title=Generative+Design+Engine%3A+"
@@ -2725,7 +2729,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker",
    "slug": "sign-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sign+Maker&plugin=Sign+Maker+%28https%3A%2F%2Fgithub.com%2Fpostmanpat-303%2FSignMaker-for-SolidCraft%29",
    "report_author": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/issues/new?title=Sign+Maker%3A+"
@@ -4191,7 +4199,11 @@
    "category": "Woodworking",
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/shop-sheets",
    "slug": "shop-sheets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -6264,7 +6276,11 @@
    "category": "Hardware & fasteners",
    "slug": "din76-freistich",
    "icon": "icons/din76-freistich.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+DIN+76+%2F+DIN+509+Undercuts&plugin=DIN+76+%2F+DIN+509+Undercuts+%28https%3A%2F%2Fgithub.com%2Fschkai1978-cell%2FSolidcraft-Freistiche-DIN76-DIN509%29",
    "report_author": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/issues/new?title=DIN+76+%2F+DIN+509+Undercuts%3A+"
@@ -6304,7 +6320,11 @@
    "category": "Hardware & fasteners",
    "slug": "din76-freistich-schkai1978-cell",
    "icon": "icons/din76-freistich-schkai1978-cell.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+DIN+76+%2F+DIN+509+Undercuts&plugin=DIN+76+%2F+DIN+509+Undercuts+%28https%3A%2F%2Fgithub.com%2Fschkai1978-cell%2FSolidcraft-Freistiche-DIN76-DIN509%29",
    "report_author": "https://github.com/schkai1978-cell/Solidcraft-Freistiche-DIN76-DIN509/issues/new?title=DIN+76+%2F+DIN+509+Undercuts%3A+"
