@@ -947,7 +947,11 @@
    "category": "Storage & organizing",
    "slug": "gridfinity-generator",
    "icon": "icons/gridfinity-generator.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gridfinity+Generator&plugin=Gridfinity+Generator+%28https%3A%2F%2Fgithub.com%2Fbitcldr%2Fsolidcraft-gridfinity-generator%29",
    "report_author": "https://github.com/bitcldr/solidcraft-gridfinity-generator/issues/new?title=Gridfinity+Generator%3A+"
@@ -989,7 +993,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "sw2sc",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1256,7 +1264,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyber-tec/solidcraft-mold",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2704,7 +2716,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker",
    "slug": "sign-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sign+Maker&plugin=Sign+Maker+%28https%3A%2F%2Fgithub.com%2Fpostmanpat-303%2FSignMaker-for-SolidCraft%29",
    "report_author": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/issues/new?title=Sign+Maker%3A+"
@@ -2748,7 +2764,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/gcodegearhead/slablabs",
    "slug": "slablabs",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2844,7 +2864,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/glitchau/stl-rebuild",
    "slug": "stl-rebuild",
    "icon": "icons/stl-rebuild.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -4153,7 +4177,11 @@
    "category": "Aero & marine",
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/shop-sheets",
    "slug": "shop-sheets",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -5487,7 +5515,11 @@
    "has_topic": false,
    "category": "Other",
    "slug": "cad-git-companion",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -6587,7 +6619,11 @@
    "category": "Import & export",
    "workshop": "https://workshop.solidcraft.io/plugin/kjkroeker/model-importer",
    "slug": "model-importer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+File+Importer&plugin=File+Importer+%28https%3A%2F%2Fgithub.com%2Ff3d-soft%2Fmodel-importer%29",
    "report_author": "https://github.com/f3d-soft/model-importer/issues/new?title=File+Importer%3A+"
@@ -8904,7 +8940,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cdhigh/pattern-grid",
    "slug": "pattern-grid",
    "icon": "icons/pattern-grid.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.76.0",
+    "date": "2026-12-29",
+    "title": "Tested 2026-12-29 on Linux: SolidCraft 0.76.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Pattern+Grid&plugin=Pattern+Grid+%28https%3A%2F%2Fgithub.com%2Fcdhigh%2Fpattern-grid%29",
    "report_author": "https://github.com/cdhigh/pattern-grid/issues/new?title=Pattern+Grid%3A+"

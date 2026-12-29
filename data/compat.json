@@ -211,10 +211,10 @@
    "error": "error: plugin: invalid manifest field runtime.commands: uses `routing.job_setup`, which this version of SolidCraft does not have; update SolidCraft or the plugin",
    "loads": false,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.8.0",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/CAMCarve/cabinet-door/releases/download/v0.6.0/cabinet-door.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/CAMCarve/cabinet-door/releases/download/v0.8.0/cabinet-door.zip"
   },
   "cabinet-studio": {
    "entries": 11,
@@ -254,11 +254,11 @@
    "entries": 15,
    "loads": true,
    "ran": [],
-   "release": "v1.3.2",
+   "release": "v1.4.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/matthewflinchbaugh/cad-git-companion/releases/download/v1.3.2/cad-git-companion-1.0.0.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/matthewflinchbaugh/cad-git-companion/releases/download/v1.4.0/cad-git-companion-1.0.0.zip"
   },
   "camera-rig": {
    "entries": 5,
@@ -928,10 +928,10 @@
     "cells-remove",
     "cells-restore"
    ],
-   "release": "v0.6.2",
+   "release": "v0.7.0",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/download/v0.6.2/gridfinity-0.6.2.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/bitcldr/solidcraft-gridfinity-generator/releases/download/v0.7.0/gridfinity-0.7.0.zip"
   },
   "gridfinity-stuartforsyth": {
    "entries": 4,
@@ -1024,15 +1024,6 @@
    "solidcraft": "0.76.0",
    "tested": "2026-12-28",
    "zip": "https://github.com/80think/solidcraft-igus-bearings/releases/download/v0.2.3/igus-bearings.zip"
-  },
-  "infill": {
-   "entries": 1,
-   "loads": true,
-   "ran": [],
-   "release": "v0.3.2",
-   "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/CP304/solidcraft-infill/releases/download/v0.3.2/infill.zip"
   },
   "inlay-fit": {
    "entries": 6,
@@ -1386,10 +1377,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.13.0",
+   "release": "v0.15.0",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/f3d-soft/model-importer/releases/download/v0.13.0/model-importer-0.13.0.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/f3d-soft/model-importer/releases/download/v0.15.0/model-importer-0.15.0.zip"
   },
   "mould-maker": {
    "entries": 3,
@@ -1516,10 +1507,10 @@
     "close",
     "refresh"
    ],
-   "release": "v1.2.0",
+   "release": "v1.3.0",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/cdhigh/pattern-grid/releases/download/v1.2.0/pattern-grid.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/cdhigh/pattern-grid/releases/download/v1.3.0/pattern-grid.zip"
   },
   "pdf-to-dxf": {
    "entries": 1,
@@ -1744,11 +1735,11 @@
    "entries": 10,
    "loads": true,
    "ran": [],
-   "release": "v0.9.0",
+   "release": "v0.9.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.9.0/shop-sheets-0.9.0.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/ihartred-cpu/solidcraft-shop-sheets/releases/download/v0.9.1/shop-sheets-0.9.1.zip"
   },
   "sign-maker": {
    "entries": 3,
@@ -1756,10 +1747,10 @@
    "ran": [
     "create-sign"
    ],
-   "release": "v0.5.3",
+   "release": "v0.5.5",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-0.5.3.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-0.5.5.zip"
   },
   "sim-rig": {
    "entries": 5,
@@ -1825,11 +1816,11 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.6.52",
+   "release": "v0.6.58",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/GcodeGearHead/SlabLabs/releases/download/v0.6.52/slablabs.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/GcodeGearHead/SlabLabs/releases/download/v0.6.58/slablabs.zip"
   },
   "smarthome-mounts": {
    "entries": 5,
@@ -2027,11 +2018,11 @@
    "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.25.0",
+   "release": "v0.25.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.25.0/solidcraft-mold.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.25.1/solidcraft-mold.zip"
   },
   "solidcraft-osd": {
    "entries": 2,
@@ -2136,11 +2127,11 @@
    "entries": 7,
    "loads": true,
    "ran": [],
-   "release": "v0.34.0",
+   "release": "v0.35.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/glitchau/stl-rebuild-solidcraft/releases/download/v0.34.0/stl-rebuild-0.34.0.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/glitchau/stl-rebuild-solidcraft/releases/download/v0.35.0/stl-rebuild-0.35.0.zip"
   },
   "studio-showcase": {
    "entries": 1,
@@ -2204,11 +2195,11 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.19.2",
+   "release": "v0.19.3",
    "skipped": "asks for permissions",
    "solidcraft": "0.76.0",
-   "tested": "2026-12-28",
-   "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.19.2/sw2sc-0.19.2.zip"
+   "tested": "2026-12-29",
+   "zip": "https://github.com/bobthecooldad/sw2sc/releases/download/v0.19.3/sw2sc-0.19.3.zip"
   },
   "sw2sc-next": {
    "entries": 1,
