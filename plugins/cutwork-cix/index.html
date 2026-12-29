@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cutwork CIX", "description": "Exports the panels, laid flat and nested on sheets, as Biesse CIX files.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "ihartred-cpu", "url": "https://github.com/ihartred-cpu"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/ihartred-cpu/solidcraft-cutwork/tree/main/cix-export", "softwareVersion": "0.10.0", "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-12-28T00:42:59Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cutwork CIX", "description": "Exports the panels, laid flat and nested on sheets, as Biesse CIX files.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "ihartred-cpu", "url": "https://github.com/ihartred-cpu"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/ihartred-cpu/solidcraft-cutwork/tree/main/cix-export", "softwareVersion": "0.12.0", "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-12-29T08:29:17Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "Cutwork CIX", "item": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/"}]}</script>
 </head>
 <body>
@@ -36,7 +36,7 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Cutwork CIX</p>
-  <h1>Cutwork CIX <span class="ver">v0.10.0</span></h1>
+  <h1>Cutwork CIX <span class="ver">v0.12.0</span></h1>
   <p class="lead">Exports the panels, laid flat and nested on sheets, as Biesse CIX files.</p>
   <div class="actions">
     <a class="btn primary disabled">No release yet</a>
@@ -58,20 +58,15 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Cutwork+CIX&amp;plugin=Cutwork+CIX+%28https%3A%2F%2Fgithub.com%2Fihartred-cpu%2Fsolidcraft-cutwork%2Ftree%2Fmain%2Fcix-export%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/ihartred-cpu">ihartred-cpu</a></dd><dt>Category</dt><dd><a href="../../?category=Woodworking">Woodworking</a></dd><dt>Version</dt><dd>0.10.0</dd><dt>Latest release</dt><dd><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.10.0">v0.10.0</a> (2026-12-27)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 2 stars · ⬇ 0 downloads</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/ihartred-cpu">ihartred-cpu</a></dd><dt>Category</dt><dd><a href="../../?category=Woodworking">Woodworking</a></dd><dt>Version</dt><dd>0.12.0</dd><dt>Latest release</dt><dd><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.11.1">v0.11.1</a> (2026-12-29)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 4 stars · ⬇ 0 downloads</dd></dl>
       <div class="chips"><span>cabinet</span><span>cabinet-making</span><span>cabinetmaking</span><span>cabinetry</span><span>cnc</span><span>cnc-machine</span><span>cnc-milling</span><span>cnc-programming</span><span>cnc-router</span><span>gcode</span><span>v-carving</span><span>woodworking</span></div>
     </aside>
   </div>
   <section class="notes">
-    <h2>What's new in v0.10.0 (2026-12-27)</h2>
-    <h3>New</h3>
-<ul><li><b>V-carving.</b> Pick a face and its lettering is cut with a V-bit in 3 axes, with an optional flat floor. G-code, or Biesse CIX as <code>ROUT</code> paths or ISO lines. <a href="https://github.com/ihartred-cpu/solidcraft-cutwork/blob/main/docs/v-carving.md" rel="nofollow noopener">How to use it</a></li><li><b>Engraving.</b> Shallow numbers and lines too fine for a router are cut with the V-bit, with no face to pick.</li></ul>
-<h3>Fixed</h3>
-<ul><li>Pockets are cleared round raised shapes and letter counters instead of milling them off.</li><li>A raised-letter sign&#x27;s screw holes are drilled from the face that is up.</li><li>The margin outside a sign&#x27;s border is one pocket, without corner nubs.</li></ul>
-<h3>Changed</h3>
-<ul><li>V cuts for miters now run before the outlines, while the sheet holds the parts.</li></ul>
-<p><b>Before you cut:</b> V-carving and engraving have not been run on a machine. Check the file in a viewer or bSolid and air-cut it first.</p>
-    <p><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.10.0">The release on GitHub ›</a></p>
+    <h2>What's new in v0.11.1 (2026-12-29)</h2>
+    <p>Notes:</p>
+<p>Sheets with nothing that can be cut no longer get a program; uncut parts are marked NOT CUT OUT. Large jobs use much less of SolidCraft&#x27;s run limit. Case back grooves narrower than your bits (6 mm with a 6.35 mm bit) are widened toward the back and listed in report.txt. The front wall stays where you drew it. Drawer bottom grooves are not changed. G-code now changes to your groove router (T11) for those grooves. Check the tool is loaded and set. The G-code, DXF and groove widening have not been cut on a machine yet. Check before you cut.</p>
+    <p><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.11.1">The release on GitHub ›</a></p>
   </section>
   <section class="more">
     <h2>Similar SolidCraft plugins</h2>
