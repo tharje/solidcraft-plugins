@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cutwork CIX", "description": "Exports the panels, laid flat and nested on sheets, as Biesse CIX files.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "ihartred-cpu", "url": "https://github.com/ihartred-cpu"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/ihartred-cpu/solidcraft-cutwork/tree/main/cix-export", "softwareVersion": "0.15.1", "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-12-30T02:39:51Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cutwork CIX", "description": "Exports the panels, laid flat and nested on sheets, as Biesse CIX files.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "ihartred-cpu", "url": "https://github.com/ihartred-cpu"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/ihartred-cpu/solidcraft-cutwork/tree/main/cix-export", "softwareVersion": "0.17.0", "image": "https://raw.githubusercontent.com/ihartred-cpu/solidcraft-cutwork/main/docs/images/hero.jpg", "license": "https://spdx.org/licenses/MIT", "dateModified": "2026-12-30T09:15:00Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "Cutwork CIX", "item": "https://tharje.github.io/solidcraft-plugins/plugins/cutwork-cix/"}]}</script>
 </head>
 <body>
@@ -36,7 +36,7 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Cutwork CIX</p>
-  <h1>Cutwork CIX <span class="ver">v0.15.1</span></h1>
+  <h1>Cutwork CIX <span class="ver">v0.17.0</span></h1>
   <p class="lead">Exports the panels, laid flat and nested on sheets, as Biesse CIX files.</p>
   <div class="actions">
     <a class="btn primary disabled">No release yet</a>
@@ -58,17 +58,18 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Cutwork+CIX&amp;plugin=Cutwork+CIX+%28https%3A%2F%2Fgithub.com%2Fihartred-cpu%2Fsolidcraft-cutwork%2Ftree%2Fmain%2Fcix-export%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/ihartred-cpu">ihartred-cpu</a></dd><dt>Category</dt><dd><a href="../../?category=Woodworking">Woodworking</a></dd><dt>Version</dt><dd>0.15.1</dd><dt>Latest release</dt><dd><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.14.1">v0.14.1</a> (2026-12-30)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 4 stars · ⬇ 0 downloads</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/ihartred-cpu">ihartred-cpu</a></dd><dt>Category</dt><dd><a href="../../?category=Woodworking">Woodworking</a></dd><dt>Version</dt><dd>0.17.0</dd><dt>Latest release</dt><dd><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.14.1">v0.14.1</a> (2026-12-30)</dd><dt>Licence</dt><dd>MIT</dd><dt>GitHub</dt><dd>★ 4 stars · ⬇ 0 downloads</dd></dl>
       <div class="chips"><span>cabinet</span><span>cabinet-making</span><span>cabinetmaking</span><span>cabinetry</span><span>cnc</span><span>cnc-machine</span><span>cnc-milling</span><span>cnc-programming</span><span>cnc-router</span><span>gcode</span><span>v-carving</span><span>woodworking</span></div>
     </aside>
   </div>
   <section class="notes">
     <h2>What's new in v0.14.1 (2026-12-30)</h2>
-    <p>Includes 0.12.0 and 0.13.0, which were never released on their own.</p>
+    <p>Known problem: in Biesse CIX, V-carved, raised-letter, and small or curved parts can plunge the router too steeply. Don&#x27;t run those yet. A fix is being tested.</p>
+<p>Includes 0.12.0 and 0.13.0, which were never released on their own.</p>
 <p>Cut-outs (fixed in 0.14.1)</p>
 <p>An opening right through a board is now cut once, round its edge. Before, a rectangular one was cleared out completely at full depth first, even with an onion skin on, and other shapes were routed twice. A round hole right through and over 35 mm is now routed round its edge, with the onion skin. Before, Biesse CIX wrote it as a drill bore of that size, and G-code milled out the whole disk at full depth. If you have a bit that size, name it in the bore map. A cut-out&#x27;s middle now comes out as a loose piece. Cutwork lists each one that nothing holds in the report and asks you to review it before writing. Use an onion skin to hold them. An opening narrower than your router is no longer routed anyway: a slot is cut with a groove router that fits (Biesse CIX), or left out and listed as NOT CUT. Machine setup (new)</p>
 <p>Set your tools, G-code settings, passes, onion skin and label sizes once in Cutwork &gt; Machine setup. Write machine files now asks only what changes from job to job. New guide: <a href="https://github.com/ihartred-cpu/solidcraft-cutwork/blob/main/docs/tools.md" rel="nofollow noopener">Set up your tools</a>. First time: run Machine setup before you write files. If you use a tooling.json, turn on Use tooling file there. Scripts set these with cutwork.setup; cutwork.cix no longer takes them. New</p>
-<p>Show cut paths: see every sheet&#x27;s cuts as coloured solids beside the model, or pick one sheet. Tick it in Write machine files, then run Cutwork &gt; Show cut paths. CamCraft tool libraries: read your CamCraft tools into Cutwork. Miterfolds: a folding-head option for 90 degree folds in Biesse CIX. Not cut on a machine yet. V-carving: large letters work out much faster.</p>
+<p>Show cut paths: see every sheet&#x27;s cuts as coloured solids beside the model, or pick one sheet. Tick it in Write machine files, then run Cutwork &gt; Show cut paths. CamCraft tool libraries: read your CamCraft tools into Cutwork.</p>
     <p><a href="https://github.com/ihartred-cpu/solidcraft-cutwork/releases/tag/v0.14.1">Read all of it on GitHub ›</a></p>
   </section>
   <section class="more">
