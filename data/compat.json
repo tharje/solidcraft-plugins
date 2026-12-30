@@ -60,11 +60,11 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.6.0",
+   "release": "v0.6.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.6.0/autodesk-import.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/patrickiel/solidcraft-autodesk-import/releases/download/v0.6.1/autodesk-import.zip"
   },
   "ball-chain-lab": {
    "entries": 13,
@@ -85,6 +85,21 @@
    "solidcraft": "0.77.0",
    "tested": "2026-12-29",
    "zip": "https://github.com/pozek/ball-chain-lab/releases/download/v0.5.2/ball-chain-lab-0.5.2.zip"
+  },
+  "battery-holders": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "cell-holder",
+    "slide-lid-box",
+    "coin-cell-holder",
+    "pack-spacer",
+    "charger-bay"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-battery-holders/releases/download/v0.1.0/battery-holders-0.1.0.zip"
   },
   "bearing-generator": {
    "entries": 1,
@@ -421,14 +436,14 @@
    "zip": "https://github.com/Hainlein4711/solidcraft-cutters/releases/download/v0.1.2/cutters-0.1.2.zip"
   },
   "cutwork": {
-   "entries": 6,
+   "entries": 8,
    "loads": true,
    "ran": [],
-   "release": "v0.11.1",
+   "release": "v0.14.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.11.1/cutwork-0.11.1.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.14.1/cutwork-0.14.1.zip"
   },
   "deviation-check": {
    "entries": 9,
@@ -577,10 +592,10 @@
     "panel-clip",
     "mount-plate"
    ],
-   "release": "v0.4.6",
+   "release": "v0.5.0",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/releases/download/v0.4.6/extrusion-kit-0.4.6.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/releases/download/v0.5.0/extrusion-kit-0.5.0.zip"
   },
   "fan-airflow": {
    "entries": 8,
@@ -640,6 +655,16 @@
    "solidcraft": "0.77.0",
    "tested": "2026-12-29",
    "zip": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/releases/download/v0.31.1/fdm-toolkit-0.31.1.zip"
+  },
+  "filament-library": {
+   "entries": 15,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.2",
+   "skipped": "asks for permissions",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/chrislibuilds/sc-plugin-filament-importer/releases/download/v0.1.2/filament-library-0.1.2.zip"
   },
   "filament-swatch": {
    "entries": 1,
@@ -1093,6 +1118,15 @@
    "tested": "2026-12-29",
    "zip": "https://github.com/jbae-89/KeyCraft/releases/download/v0.19.1/keycraft-0.19.1.zip"
   },
+  "keyways": {
+   "entries": 1,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/feveal/keyways/releases/download/v0.1.0/keyways-0.1.0.zip"
+  },
   "kicad-import": {
    "entries": 1,
    "loads": true,
@@ -1178,6 +1212,21 @@
    "solidcraft": "0.77.0",
    "tested": "2026-12-29",
    "zip": "https://github.com/g-thn/laser-slicer-plugin/releases/download/v0.4.0/laser-slicer.zip"
+  },
+  "latches-joints": {
+   "entries": 5,
+   "loads": true,
+   "ran": [
+    "toggle-latch",
+    "detent-hinge",
+    "thumb-nut",
+    "ball-joint",
+    "cam-lock"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-latches-joints/releases/download/v0.1.0/latches-joints-0.1.0.zip"
   },
   "lattice-generator": {
    "entries": 3,
@@ -1400,6 +1449,16 @@
    "tested": "2026-12-29",
    "zip": "https://github.com/ArtEvo3D/solidcraft-musterwerk/releases/download/v0.3.0/musterwerk.zip"
   },
+  "nabs": {
+   "entries": 0,
+   "error": "ValueError: no plugin.json in the zip",
+   "loads": false,
+   "ran": [],
+   "release": "2026.12.29.1",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/notbs-org/solidcraft-connector/releases/download/2026.12.29.1/solidcraft-connector-windows-x86_64.zip"
+  },
   "nc1-exporter": {
    "entries": 1,
    "loads": true,
@@ -1604,6 +1663,20 @@
    "tested": "2026-12-29",
    "zip": "https://github.com/bbonsen/solidcraftPropellerPlugin/releases/download/v0.5.1/propellers-0.5.1.zip"
   },
+  "propellers-hainlein4711": {
+   "entries": 4,
+   "loads": true,
+   "ran": [
+    "propeller",
+    "ducted-impeller",
+    "blower-wheel",
+    "nose-spinner"
+   ],
+   "release": "v0.1.1",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-propellers/releases/download/v0.1.1/propellers-0.1.1.zip"
+  },
   "rack-maker": {
    "entries": 9,
    "loads": true,
@@ -1665,19 +1738,19 @@
    "entries": 0,
    "loads": true,
    "ran": [],
-   "release": "v1.0.1",
+   "release": "v1.0.5",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/Ubermeisters/solidcraft_RetroFutureSkinPack/releases/download/v1.0.1/retro-future-skin-pack.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Ubermeisters/solidcraft_RetroFutureSkinPack/releases/download/v1.0.5/retro-future-skin-pack.zip"
   },
   "revmesh": {
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.15.0",
+   "release": "v0.16.0",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/stritti/revmesh/releases/download/v0.15.0/revmesh-0.15.0.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/stritti/revmesh/releases/download/v0.16.0/revmesh-0.16.0.zip"
   },
   "rgb-wave": {
    "entries": 0,
@@ -1756,10 +1829,10 @@
    "ran": [
     "create-sign"
    ],
-   "release": "v0.5.6",
+   "release": "v0.5.9",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/sign-maker-0.5.6.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/sign-maker-0.5.9.zip"
   },
   "sim-rig": {
    "entries": 5,
@@ -2027,11 +2100,11 @@
    "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.25.1",
+   "release": "v0.26.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.25.1/solidcraft-mold.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.26.0/solidcraft-mold.zip"
   },
   "solidcraft-osd": {
    "entries": 2,
@@ -2133,14 +2206,14 @@
    "zip": "https://github.com/MarkusReichart/solidcraft-stacked-bridges/releases/download/v1.0.1/stacked-bridges-1.0.1.zip"
   },
   "stl-rebuild": {
-   "entries": 7,
+   "entries": 9,
    "loads": true,
    "ran": [],
-   "release": "v0.35.0",
+   "release": "v0.36.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/glitchau/stl-rebuild-solidcraft/releases/download/v0.35.0/stl-rebuild-0.35.0.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/glitchau/stl-rebuild-solidcraft/releases/download/v0.36.0/stl-rebuild-0.36.0.zip"
   },
   "studio-showcase": {
    "entries": 1,

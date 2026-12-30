@@ -292,7 +292,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/patrickiel/autodesk-import",
    "slug": "autodesk-import",
    "icon": "icons/autodesk-import.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -737,7 +741,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1256,7 +1264,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyber-tec/solidcraft-mold",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1648,7 +1660,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/cutwork",
    "slug": "cutwork",
    "icon": "icons/cutwork.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2181,7 +2197,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/glitchau/stl-rebuild",
    "slug": "stl-rebuild",
    "icon": "icons/stl-rebuild.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -2771,7 +2791,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker",
    "slug": "sign-maker",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sign+Maker&plugin=Sign+Maker+%28https%3A%2F%2Fgithub.com%2Fpostmanpat-303%2FSignMaker-for-SolidCraft%29",
    "report_author": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/issues/new?title=Sign+Maker%3A+"
@@ -5196,7 +5220,11 @@
    "category": "3D printing",
    "slug": "battery-holders",
    "icon": "icons/battery-holders.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Battery+Holders&plugin=Battery+Holders+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-battery-holders%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-battery-holders/issues/new?title=Battery+Holders%3A+"
@@ -6594,7 +6622,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/extrusion-kit",
    "slug": "extrusion-kit",
    "icon": "icons/extrusion-kit.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Extrusion+Kit&plugin=Extrusion+Kit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-extrusion-kit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-extrusion-kit/issues/new?title=Extrusion+Kit%3A+"
@@ -6745,7 +6777,11 @@
    "has_topic": false,
    "category": "Storage & organizing",
    "slug": "filament-library",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -7721,7 +7757,11 @@
    "has_topic": false,
    "category": "Other",
    "slug": "keyways",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Keyways+%26+Splines&plugin=Keyways+%26+Splines+%28https%3A%2F%2Fgithub.com%2Ffeveal%2Fkeyways%29",
    "report_author": "https://github.com/feveal/keyways/issues/new?title=Keyways+%26+Splines%3A+"
@@ -8333,7 +8373,11 @@
    "category": "Gears & motion",
    "slug": "latches-joints",
    "icon": "icons/latches-joints.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Latches+%26+Joints&plugin=Latches+%26+Joints+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-latches-joints%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-latches-joints/issues/new?title=Latches+%26+Joints%3A+"
@@ -9657,7 +9701,11 @@
    "category": "Aero & marine",
    "slug": "propellers-hainlein4711",
    "icon": "icons/propellers-hainlein4711.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Propellers+%26+Impellers&plugin=Propellers+%26+Impellers+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-propellers%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-propellers/issues/new?title=Propellers+%26+Impellers%3A+"
@@ -9838,7 +9886,11 @@
    "category": "Themes & looks",
    "workshop": "https://workshop.solidcraft.io/plugin/ubermeisters/retro-future-skin-pack",
    "slug": "retro-future-skin-pack",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Retro+Future+Skin+Pack&plugin=Retro+Future+Skin+Pack+%28https%3A%2F%2Fgithub.com%2FUbermeisters%2Fsolidcraft_RetroFutureSkinPack%29",
    "report_author": "https://github.com/Ubermeisters/solidcraft_RetroFutureSkinPack/issues/new?title=Retro+Future+Skin+Pack%3A+"
