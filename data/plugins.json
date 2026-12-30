@@ -57,7 +57,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/alphadl/mesh-check-viewer",
    "slug": "mesh-check-viewer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -737,7 +741,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -2846,7 +2854,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker",
    "slug": "sign-maker",
    "icon": "icons/sign-maker.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sign+Maker&plugin=Sign+Maker+%28https%3A%2F%2Fgithub.com%2Fpostmanpat-303%2FSignMaker-for-SolidCraft%29",
    "report_author": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/issues/new?title=Sign+Maker%3A+"
@@ -5210,7 +5222,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/battery-holders",
    "slug": "battery-holders",
    "icon": "icons/battery-holders.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Battery+Holders&plugin=Battery+Holders+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-battery-holders%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-battery-holders/issues/new?title=Battery+Holders%3A+"
@@ -8360,7 +8376,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/latches-joints",
    "slug": "latches-joints",
    "icon": "icons/latches-joints.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Latches+%26+Joints&plugin=Latches+%26+Joints+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-latches-joints%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-latches-joints/issues/new?title=Latches+%26+Joints%3A+"
@@ -9277,7 +9297,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/pcb-enclosure",
    "slug": "pcb-enclosure",
    "icon": "icons/pcb-enclosure.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+PCB+Enclosure+Wizard&plugin=PCB+Enclosure+Wizard+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-pcb-enclosure%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-pcb-enclosure/issues/new?title=PCB+Enclosure+Wizard%3A+"
@@ -9544,7 +9568,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/plate-layout",
    "slug": "plate-layout",
    "icon": "icons/plate-layout.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Print+Plate+Layout&plugin=Print+Plate+Layout+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-plate-layout%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-plate-layout/issues/new?title=Print+Plate+Layout%3A+"
@@ -9780,7 +9808,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/propellers",
    "slug": "propellers-hainlein4711",
    "icon": "icons/propellers-hainlein4711.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.77.0",
+    "date": "2026-12-30",
+    "title": "Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Propellers+%26+Impellers&plugin=Propellers+%26+Impellers+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-propellers%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-propellers/issues/new?title=Propellers+%26+Impellers%3A+"

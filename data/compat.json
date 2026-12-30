@@ -96,10 +96,10 @@
     "pack-spacer",
     "charger-bay"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.77.0",
    "tested": "2026-12-30",
-   "zip": "https://github.com/Hainlein4711/solidcraft-battery-holders/releases/download/v0.1.0/battery-holders-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-battery-holders/releases/download/v0.1.1/battery-holders-0.1.1.zip"
   },
   "bearing-generator": {
    "entries": 1,
@@ -1223,10 +1223,10 @@
     "ball-joint",
     "cam-lock"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.77.0",
    "tested": "2026-12-30",
-   "zip": "https://github.com/Hainlein4711/solidcraft-latches-joints/releases/download/v0.1.0/latches-joints-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-latches-joints/releases/download/v0.1.1/latches-joints-0.1.1.zip"
   },
   "lattice-generator": {
    "entries": 3,
@@ -1368,11 +1368,11 @@
    "entries": 3,
    "loads": true,
    "ran": [],
-   "release": "v0.11.0",
+   "release": "v0.11.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.77.0",
-   "tested": "2026-12-29",
-   "zip": "https://github.com/alphadl/mesh-repair-mcp/releases/download/v0.11.0/mesh-check-viewer.zip"
+   "tested": "2026-12-30",
+   "zip": "https://github.com/alphadl/mesh-repair-mcp/releases/download/v0.11.1/mesh-check-viewer.zip"
   },
   "mesh-solidify": {
    "entries": 2,
@@ -1571,6 +1571,15 @@
    "tested": "2026-12-29",
    "zip": "https://github.com/cdhigh/pattern-grid/releases/download/v1.3.1/pattern-grid.zip"
   },
+  "pcb-enclosure": {
+   "entries": 2,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-pcb-enclosure/releases/download/v0.1.0/pcb-enclosure-0.1.0.zip"
+  },
   "pdf-to-dxf": {
    "entries": 1,
    "loads": true,
@@ -1611,6 +1620,17 @@
    "solidcraft": "0.77.0",
    "tested": "2026-12-29",
    "zip": "https://github.com/barry941105-ctrl/Solidcraft-planetary-gear-0.1.2/releases/download/planetary-gear-0.1.2/planetary-gear-0.1.2.zip"
+  },
+  "plate-layout": {
+   "entries": 3,
+   "loads": true,
+   "ran": [
+    "add-plate-frame"
+   ],
+   "release": "v0.1.0",
+   "solidcraft": "0.77.0",
+   "tested": "2026-12-30",
+   "zip": "https://github.com/Hainlein4711/solidcraft-plate-layout/releases/download/v0.1.0/plate-layout-0.1.0.zip"
   },
   "ppfc": {
    "entries": 2,
@@ -1672,10 +1692,10 @@
     "blower-wheel",
     "nose-spinner"
    ],
-   "release": "v0.1.1",
+   "release": "v0.1.2",
    "solidcraft": "0.77.0",
    "tested": "2026-12-30",
-   "zip": "https://github.com/Hainlein4711/solidcraft-propellers/releases/download/v0.1.1/propellers-0.1.1.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-propellers/releases/download/v0.1.2/propellers-0.1.2.zip"
   },
   "rack-maker": {
    "entries": 9,
@@ -1747,10 +1767,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.16.0",
+   "release": "v0.17.1",
    "solidcraft": "0.77.0",
    "tested": "2026-12-30",
-   "zip": "https://github.com/stritti/revmesh/releases/download/v0.16.0/revmesh-0.16.0.zip"
+   "zip": "https://github.com/stritti/revmesh/releases/download/v0.17.1/revmesh-0.17.1.zip"
   },
   "rgb-wave": {
    "entries": 0,
@@ -1829,10 +1849,10 @@
    "ran": [
     "create-sign"
    ],
-   "release": "v0.5.9",
+   "release": "v0.5.11",
    "solidcraft": "0.77.0",
    "tested": "2026-12-30",
-   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/sign-maker-0.5.9.zip"
+   "zip": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.11/sign-maker-0.5.11.zip"
   },
   "sim-rig": {
    "entries": 5,
