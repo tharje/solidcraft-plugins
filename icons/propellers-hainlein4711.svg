@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Parametric Propeller</title>
+  <path d="M32 32 L10 20 L16 14 Z M32 32 L54 20 L48 14 Z M32 32 L32 56 L25 53 Z" fill="#b9ddf8" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <path d="M32 26 A6 6 0 1 1 31.9 26 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55"/>
+</svg>

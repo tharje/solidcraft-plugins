@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cylindrical Cell Holder</title>
+  <path d="M10 18 L54 18 L54 48 L10 48 Z" fill="#b9ddf8" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <path d="M14 24 L50 24 L50 31 L14 31 Z" fill="#328bd3" stroke="#34465b" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M14 35 L50 35 L50 42 L14 42 Z" fill="#328bd3" stroke="#34465b" stroke-width="2" stroke-linejoin="round"/>
+</svg>
