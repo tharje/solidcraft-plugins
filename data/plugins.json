@@ -1174,7 +1174,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyber-tec/solidcraft-mold",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1768,7 +1772,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/ihartred/cutwork",
    "slug": "cutwork",
    "icon": "icons/cutwork.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -7259,7 +7267,11 @@
    "category": "Other",
    "slug": "fusion-library",
    "icon": "icons/fusion-library.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fusion+library&plugin=Fusion+library+%28https%3A%2F%2Fgithub.com%2Ffox-torch%2Ffusion-bridge-for-solidcraft%29",
    "report_author": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/issues/new?title=Fusion+library%3A+"
@@ -11172,7 +11184,11 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "tft-mockup",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+TFT+Color+Mockup&plugin=TFT+Color+Mockup+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-tft-mockup%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-tft-mockup/issues/new?title=TFT+Color+Mockup%3A+"

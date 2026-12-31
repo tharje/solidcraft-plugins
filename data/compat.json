@@ -443,11 +443,11 @@
    "entries": 8,
    "loads": true,
    "ran": [],
-   "release": "v0.14.1",
+   "release": "v0.17.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
-   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.14.1/cutwork-0.14.1.zip"
+   "zip": "https://github.com/ihartred-cpu/solidcraft-cutwork/releases/download/v0.17.0/cutwork-0.17.0.zip"
   },
   "deviation-check": {
    "entries": 9,
@@ -778,6 +778,19 @@
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
    "zip": "https://github.com/3Detalki/solidcraft-fusion-import/releases/download/v0.1.0/fusion-import-0.1.0.zip"
+  },
+  "fusion-library": {
+   "entries": 3,
+   "loads": true,
+   "ran": [
+    "browse",
+    "save",
+    "history"
+   ],
+   "release": "v0.5.0",
+   "solidcraft": "0.78.0",
+   "tested": "2026-12-31",
+   "zip": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/releases/download/v0.5.0/solidcraft-fusion-link.zip"
   },
   "galaxy": {
    "entries": 0,
@@ -2176,11 +2189,11 @@
    "entries": 18,
    "loads": true,
    "ran": [],
-   "release": "v0.26.0",
+   "release": "v0.27.0",
    "skipped": "asks for permissions",
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
-   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.26.0/solidcraft-mold.zip"
+   "zip": "https://github.com/Cyber-Tec-3D/solidcraft-mold/releases/download/v0.27.0/solidcraft-mold.zip"
   },
   "solidcraft-osd": {
    "entries": 2,
@@ -2444,6 +2457,15 @@
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
    "zip": "https://github.com/TechSquidTV/SolidCraft-Plugins/releases/download/v0.5.0/techsquid-v-wheels-0.5.0.zip"
+  },
+  "tft-mockup": {
+   "entries": 0,
+   "loads": true,
+   "ran": [],
+   "release": "v0.1.0",
+   "solidcraft": "0.78.0",
+   "tested": "2026-12-31",
+   "zip": "https://github.com/Hainlein4711/solidcraft-tft-mockup/releases/download/v0.1.0/tft-mockup-0.1.0.zip"
   },
   "thread-generator": {
    "entries": 0,
