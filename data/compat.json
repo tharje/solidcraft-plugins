@@ -787,10 +787,10 @@
     "save",
     "history"
    ],
-   "release": "v0.5.0",
+   "release": "v0.6.0",
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
-   "zip": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/releases/download/v0.5.0/solidcraft-fusion-link.zip"
+   "zip": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/releases/download/v0.6.0/solidcraft-fusion-link.zip"
   },
   "galaxy": {
    "entries": 0,
@@ -2035,10 +2035,10 @@
    "entries": 4,
    "loads": true,
    "ran": [],
-   "release": "v0.5.2",
+   "release": "v0.5.5",
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
-   "zip": "https://github.com/kawah24/3D-Print-Threads-SolidCraft/releases/download/v0.5.2/solidcraft-3d-print-threads.zip"
+   "zip": "https://github.com/kawah24/3D-Print-Threads-SolidCraft/releases/download/v0.5.5/solidcraft-3d-print-threads.zip"
   },
   "solidcraft-3d-printing-holes": {
    "entries": 2,
@@ -2603,11 +2603,11 @@
    "entries": 32,
    "loads": true,
    "ran": [],
-   "release": "v1.6.1",
+   "release": "v1.7.4",
    "skipped": "asks for permissions",
    "solidcraft": "0.78.0",
    "tested": "2026-12-31",
-   "zip": "https://github.com/nihaou/wire-harness-suite/releases/download/v1.6.1/wire-harness-suite-1.6.1.zip"
+   "zip": "https://github.com/nihaou/wire-harness-suite/releases/download/v1.7.4/wire-harness-suite-1.7.4.zip"
   },
   "wood-grain": {
    "entries": 2,

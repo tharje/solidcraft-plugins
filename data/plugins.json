@@ -4949,7 +4949,11 @@
    "category": "Hardware & fasteners",
    "slug": "solidcraft-3d-print-threads",
    "icon": "icons/solidcraft-3d-print-threads.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+3D+Print+Threads+%28XML%29&plugin=3D+Print+Threads+%28XML%29+%28https%3A%2F%2Fgithub.com%2Fkawah24%2F3D-Print-Threads-SolidCraft%29",
    "report_author": "https://github.com/kawah24/3D-Print-Threads-SolidCraft/issues/new?title=3D+Print+Threads+%28XML%29%3A+"
@@ -7263,7 +7267,11 @@
    "category": "Other",
    "slug": "fusion-library",
    "icon": "icons/fusion-library.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fusion+library&plugin=Fusion+library+%28https%3A%2F%2Fgithub.com%2Ffox-torch%2Ffusion-bridge-for-solidcraft%29",
    "report_author": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/issues/new?title=Fusion+library%3A+"
@@ -11552,7 +11560,11 @@
    "category": "Other",
    "slug": "wire-harness-suite",
    "icon": "icons/wire-harness-suite.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.78.0",
+    "date": "2026-12-31",
+    "title": "Tested 2026-12-31 on Linux: SolidCraft 0.78.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
