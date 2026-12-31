@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style.css">
 <script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Print Plate Layout", "description": "Multi-plate 3D-print bed nesting for SolidCraft assemblies: pack bodies onto Bambu Lab (X1/P1/A1/H2S/H2D), Prusa, Voron, Ender, or custom beds, drop to Z=0, check fit, and generate printable A4 plate sheets.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/plate-layout/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "Hainlein4711", "url": "https://github.com/Hainlein4711"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/Hainlein4711/solidcraft-plate-layout", "softwareVersion": "0.1.0", "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-plate-layout/main/images/workshop-card.png", "downloadUrl": "https://github.com/Hainlein4711/solidcraft-plate-layout/releases/download/v0.1.0/plate-layout-0.1.0.zip", "license": "https://spdx.org/licenses/Apache-2.0", "dateModified": "2026-12-30T08:06:10Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Print Plate Layout", "description": "Multi-plate 3D-print bed nesting for SolidCraft assemblies: pack bodies onto Bambu Lab (X1/P1/A1/H2S/H2D), Prusa, Voron, Ender, or custom beds, drop to Z=0, check fit, and generate printable A4 plate sheets.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/plate-layout/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "Hainlein4711", "url": "https://github.com/Hainlein4711"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/Hainlein4711/solidcraft-plate-layout", "softwareVersion": "0.3.0", "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-plate-layout/main/images/workshop-card.png", "downloadUrl": "https://github.com/Hainlein4711/solidcraft-plate-layout/releases/download/v0.3.0/plate-layout-0.3.0.zip", "license": "https://spdx.org/licenses/Apache-2.0", "dateModified": "2026-12-30T17:27:39Z"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "Print Plate Layout", "item": "https://tharje.github.io/solidcraft-plugins/plugins/plate-layout/"}]}</script>
 </head>
 <body>
@@ -36,10 +36,10 @@
 
 <main class="wrap page">
   <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Print Plate Layout</p>
-  <h1><img class="icon" src="../../icons/plate-layout.svg" alt="">Print Plate Layout <span class="ver">v0.1.0</span></h1>
+  <h1><img class="icon" src="../../icons/plate-layout.svg" alt="">Print Plate Layout <span class="ver">v0.3.0</span></h1>
   <p class="lead">Multi-plate 3D-print bed nesting for SolidCraft assemblies: pack bodies onto Bambu Lab (X1/P1/A1/H2S/H2D), Prusa, Voron, Ender, or custom beds, drop to Z=0, check fit, and generate printable A4 plate sheets.</p>
   <div class="actions">
-    <a class="btn primary" href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/download/v0.1.0/plate-layout-0.1.0.zip">Download .zip</a>
+    <a class="btn primary" href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/download/v0.3.0/plate-layout-0.3.0.zip">Download .zip</a>
     <a class="btn gh" href="https://github.com/Hainlein4711/solidcraft-plate-layout">Source on GitHub</a>
     <a class="btn ws" href="https://workshop.solidcraft.io/plugin/hainlein/plate-layout">On the SolidCraft Workshop</a>
   </div>
@@ -47,10 +47,10 @@
   <div class="cols">
     <section>
       <h2>What it adds to SolidCraft</h2>
-      <ul><li>arrange-plates</li><li>add-plate-frame</li><li>check-fit</li></ul>
+      <ul><li>arrange-plates</li><li>add-plate-frame</li><li>check-fit</li><li>plate-panel</li><li>plate-changed</li></ul>
       <h2>Install Print Plate Layout</h2>
       <ol>
-        <li>Download the zip above (from release v0.1.0).</li>
+        <li>Download the zip above (from release v0.3.0).</li>
         <li>In SolidCraft: <b>Plugins › Install plugin…</b> and pick the zip.</li>
         <li>Run it from the <b>Plugins</b> menu, or its button in the ribbon (SolidCraft 0.42 and later).</li>
       </ol>
@@ -60,16 +60,15 @@
         or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Print+Plate+Layout&amp;plugin=Print+Plate+Layout+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-plate-layout%29">report it to this list</a>, so others can be warned.</p>
     </section>
     <aside>
-      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/Hainlein4711">Hainlein4711</a></dd><dt>Category</dt><dd><a href="../../?category=3D%20printing">3D printing</a></dd><dt>Version</dt><dd>0.1.0</dd><dt>Latest release</dt><dd><a href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/tag/v0.1.0">v0.1.0</a> (2026-12-30)</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>GitHub</dt><dd>★ 0 stars · ⬇ 4 downloads</dd><dt>Tested</dt><dd title="Tested 2026-12-30 on Linux: SolidCraft 0.77.0 loaded this release. Its commands need something picked or set up first, so they weren&#x27;t all run.">✓ Loads in SolidCraft 0.77.0 (2026-12-30)</dd></dl>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/Hainlein4711">Hainlein4711</a></dd><dt>Category</dt><dd><a href="../../?category=3D%20printing">3D printing</a></dd><dt>Version</dt><dd>0.3.0</dd><dt>Latest release</dt><dd><a href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/tag/v0.3.0">v0.3.0</a> (2026-12-30)</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>GitHub</dt><dd>★ 0 stars · ⬇ 12 downloads</dd></dl>
       <div class="chips"><span>3d-printing</span><span>layout</span><span>nesting</span><span>productivity</span><span>slicer</span></div>
     </aside>
   </div>
   <section class="notes">
-    <h2>What's new in v0.1.0 (2026-12-30)</h2>
-    <h3>Print Plate Layout 0.1.0</h3>
-<p>Initial release of <b>Print Plate Layout</b> for SolidCraft:</p>
-<ul><li><b>Arrange on Print Plates (<code>plate-layout.arrange-plates</code>):</b> 2D multi-plate nesting onto Bambu Lab (<code>X1 / P1 / A1</code>, <code>H2S</code>, <code>H2D Single/Dual</code>, <code>A1 mini</code>), Prusa (<code>MK4 / CORE One</code>, <code>XL</code>), Voron (<code>300</code>, <code>350</code>), Ender 3, or <b>Custom</b> (<code>50–1000 mm</code>) build plates, with optional 90° Z rotation, <code>Z = 0</code> drop, reference build-plate slabs, and printable A4 <code>Plate Layout</code> Drawing sheets.</li><li><b>Add Reference Build Plate (<code>plate-layout.add-plate-frame</code>):</b> visual 1.5 mm build-plate reference slab below <code>Z = 0</code>.</li><li><b>Check Build Volume Fit (<code>plate-layout.check-fit</code>):</b> read-only fit, plate count, and utilization check.</li></ul>
-    <p><a href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/tag/v0.1.0">The release on GitHub ›</a></p>
+    <h2>What's new in v0.3.0 (2026-12-30)</h2>
+    <h3>Print Plate Layout 0.3.0</h3>
+<ul><li><b>Live Plate Layout Panel (<code>ui@0.1</code> + <code>design@0.1</code>):</b> Docked <b>Plate Layout</b> panel showing live plate assignments, part dimensions (auto-converted to mm or inches), fit status, and bed utilization, with quick <b>Refresh</b>, <b>Arrange Plates</b>, and <b>Check Fit</b> toolbar actions.</li><li><b>Automatic change tracking:</b> Marks the panel when the design changes so you always know when to refresh.</li></ul>
+    <p><a href="https://github.com/Hainlein4711/solidcraft-plate-layout/releases/tag/v0.3.0">The release on GitHub ›</a></p>
   </section>
   <section class="more">
     <h2>Similar SolidCraft plugins</h2>

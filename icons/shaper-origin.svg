@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Shaper Origin: contour and router bit</title>
+  <path d="M10 14 L42 14 A12 12 0 0 1 54 26 L54 50 L10 50 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="28" cy="32" r="8" fill="#328bd3" stroke="#34465b" stroke-width="2"/>
+</svg>
