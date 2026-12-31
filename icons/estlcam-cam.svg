@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Setup</title>
+  <path d="M6.02 38.86L32 53.86L32 47.61L6.02 32.61Z" fill="#b8c3cf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M57.98 38.86L32 53.86L32 47.61L57.98 32.61Z" fill="#8e9faf" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 17.61L57.98 32.61L32 47.61L6.02 32.61Z" fill="#e2e8ef" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 32.61L44.56 39.86" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M51.49 43.86L41.22 43.65L46.17 35.07Z" fill="#236ead"/>
+  <path d="M32 32.61L19.44 39.86" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12.51 43.86L17.83 35.07L22.78 43.65Z" fill="#236ead"/>
+  <path d="M32 32.61L32 16.86" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M32 8.86L36.95 17.86L27.05 17.86Z" fill="#236ead"/>
+</svg>
