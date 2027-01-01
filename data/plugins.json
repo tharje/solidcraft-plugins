@@ -57,7 +57,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/alphadl/mesh-check-viewer",
    "slug": "mesh-check-viewer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -802,7 +806,11 @@
    "category": "Import & export",
    "slug": "revmesh",
    "icon": "icons/revmesh.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+revmesh&plugin=revmesh+%28https%3A%2F%2Fgithub.com%2Fstritti%2Frevmesh%29",
    "report_author": "https://github.com/stritti/revmesh/issues/new?title=revmesh%3A+"
@@ -1166,7 +1174,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/cyber-tec/solidcraft-mold",
    "slug": "solidcraft-mold",
    "icon": "icons/solidcraft-mold.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -1891,7 +1903,11 @@
    "category": "Hardware & fasteners",
    "slug": "mechvane-bolted",
    "icon": "icons/mechvane-bolted.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Bolted+connection&plugin=Mechvane%3A+Bolted+connection+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%2Ftree%2Fmain%2Fplugins%2Fbolted%2Fmechvane-bolted%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Bolted+connection%3A+"
@@ -1948,7 +1964,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/nilsgollub/mechvane-checks",
    "slug": "mechvane-checks",
    "icon": "icons/mechvane-checks.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Mechvane%3A+Design+checks&plugin=Mechvane%3A+Design+checks+%28https%3A%2F%2Fgithub.com%2Fmechvane%2Fmechvane%2Ftree%2Fmain%2Fplugins%2Fchecks%2Fmechvane-checks%29",
    "report_author": "https://github.com/mechvane/mechvane/issues/new?title=Mechvane%3A+Design+checks%3A+"
@@ -2523,7 +2543,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fdm-toolkit",
    "slug": "fdm-toolkit",
    "icon": "icons/fdm-toolkit.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+FDM+Toolkit&plugin=FDM+Toolkit+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fdm-toolkit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fdm-toolkit/issues/new?title=FDM+Toolkit%3A+"
@@ -2880,7 +2904,11 @@
    "category": "3D printing",
    "workshop": "https://workshop.solidcraft.io/plugin/gcodegearhead/slablabs",
    "slug": "slablabs",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -3653,7 +3681,11 @@
    "has_topic": false,
    "category": "CNC, laser & tubes",
    "slug": "flatpack",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Flatpack&plugin=Flatpack+%28https%3A%2F%2Fgithub.com%2Fsethvoltz%2Fsolidcraft-flatpack-laser%29",
    "report_author": "https://github.com/sethvoltz/solidcraft-flatpack-laser/issues/new?title=Flatpack%3A+"
@@ -5121,7 +5153,11 @@
    "category": "3D printing",
    "slug": "arcweave",
    "icon": "icons/arcweave.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave&plugin=ArcWeave+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave%29",
    "report_author": "https://github.com/Hainlein4711/ArcWeave/issues/new?title=ArcWeave%3A+"
@@ -5171,7 +5207,11 @@
    "category": "3D printing",
    "slug": "arcweave-export",
    "icon": "icons/arcweave-export.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ArcWeave+Exporter&plugin=ArcWeave+Exporter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2FArcWeave%2Ftree%2Fmain%2Fplugins%2Farcweave-export%29",
    "report_author": "https://github.com/Hainlein4711/ArcWeave/issues/new?title=ArcWeave+Exporter%3A+"
@@ -5281,7 +5321,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/battery-holders",
    "slug": "battery-holders",
    "icon": "icons/battery-holders.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Battery+Holders&plugin=Battery+Holders+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-battery-holders%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-battery-holders/issues/new?title=Battery+Holders%3A+"
@@ -5659,7 +5703,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/cabinet-doors",
    "slug": "cabinet-doors",
    "icon": "icons/cabinet-doors.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Cabinet+Doors&plugin=Cabinet+Doors+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-cabinet-doors%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-cabinet-doors/issues/new?title=Cabinet+Doors%3A+"
@@ -6112,7 +6160,11 @@
    "category": "Other",
    "workshop": "https://workshop.solidcraft.io/plugin/hmurlopez/changecraft",
    "slug": "changecraft",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+ChangeCraft&plugin=ChangeCraft+%28https%3A%2F%2Fgithub.com%2Fhmurlopez%2Fchangecraft-plugin%29",
    "report_author": "https://github.com/hmurlopez/changecraft-plugin/issues/new?title=ChangeCraft%3A+"
@@ -6384,7 +6436,11 @@
    "has_topic": false,
    "category": "Other",
    "slug": "design-customizer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Design+Customizer&plugin=Design+Customizer+%28https%3A%2F%2Fgithub.com%2Fpsinx%2Fsolidcraft-design-customizer%29",
    "report_author": "https://github.com/psinx/solidcraft-design-customizer/issues/new?title=Design+Customizer%3A+"
@@ -6437,7 +6493,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/dials-scales",
    "slug": "dials-scales",
    "icon": "icons/dials-scales.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Dials+%26+Scales&plugin=Dials+%26+Scales+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-dials-scales%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-dials-scales/issues/new?title=Dials+%26+Scales%3A+"
@@ -6798,7 +6858,11 @@
    "category": "Storage & organizing",
    "slug": "drawer-planner",
    "icon": "icons/drawer-planner.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Drawer+%26+Storage+Organizer+Planner&plugin=Drawer+%26+Storage+Organizer+Planner+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-drawer-planner%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-drawer-planner/issues/new?title=Drawer+%26+Storage+Organizer+Planner%3A+"
@@ -7093,7 +7157,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/fan-airflow",
    "slug": "fan-airflow",
    "icon": "icons/fan-airflow.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fan+%26+Airflow&plugin=Fan+%26+Airflow+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-fan-airflow%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-fan-airflow/issues/new?title=Fan+%26+Airflow%3A+"
@@ -7487,7 +7555,11 @@
    "category": "Other",
    "slug": "fusion-library",
    "icon": "icons/fusion-library.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fusion+library&plugin=Fusion+library+%28https%3A%2F%2Fgithub.com%2Ffox-torch%2Ffusion-bridge-for-solidcraft%29",
    "report_author": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/issues/new?title=Fusion+library%3A+"
@@ -7540,7 +7612,11 @@
    "category": "Hardware & fasteners",
    "slug": "gaskets-seals",
    "icon": "icons/gaskets-seals.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Gaskets%2C+O-Rings+%26+Seals&plugin=Gaskets%2C+O-Rings+%26+Seals+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-gaskets-seals%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-gaskets-seals/issues/new?title=Gaskets%2C+O-Rings+%26+Seals%3A+"
@@ -8645,7 +8721,11 @@
    "category": "CNC, laser & tubes",
    "slug": "laser-svg-export",
    "icon": "icons/laser-svg-export.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Laser+SVG+%26+Cutlist+Exporter&plugin=Laser+SVG+%26+Cutlist+Exporter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-laser-svg-export%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-laser-svg-export/issues/new?title=Laser+SVG+%26+Cutlist+Exporter%3A+"
@@ -8944,7 +9024,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/latches-joints",
    "slug": "latches-joints",
    "icon": "icons/latches-joints.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Latches+%26+Joints&plugin=Latches+%26+Joints+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-latches-joints%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-latches-joints/issues/new?title=Latches+%26+Joints%3A+"
@@ -9049,7 +9133,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/lightbox-maker",
    "slug": "lightbox-maker",
    "icon": "icons/lightbox-maker.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Lightbox+Maker&plugin=Lightbox+Maker+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-lightbox-maker%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-lightbox-maker/issues/new?title=Lightbox+Maker%3A+"
@@ -9774,7 +9862,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/openscad-import",
    "slug": "openscad-import",
    "icon": "icons/openscad-import.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+OpenSCAD+Subset+Importer&plugin=OpenSCAD+Subset+Importer+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-openscad-import%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-openscad-import/issues/new?title=OpenSCAD+Subset+Importer%3A+"
@@ -9912,7 +10004,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/pcb-enclosure",
    "slug": "pcb-enclosure",
    "icon": "icons/pcb-enclosure.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+PCB+Enclosure+Wizard&plugin=PCB+Enclosure+Wizard+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-pcb-enclosure%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-pcb-enclosure/issues/new?title=PCB+Enclosure+Wizard%3A+"
@@ -10366,7 +10462,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/project-bundle-export",
    "slug": "project-bundle-export",
    "icon": "icons/project-bundle-export.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Project+Bundle+Exporter&plugin=Project+Bundle+Exporter+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-project-bundle-export%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-project-bundle-export/issues/new?title=Project+Bundle+Exporter%3A+"
@@ -10765,7 +10865,11 @@
    "category": "Gears & motion",
    "slug": "couplings",
    "icon": "icons/couplings.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Shaft+Couplings+%26+Hubs&plugin=Shaft+Couplings+%26+Hubs+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-couplings%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-couplings/issues/new?title=Shaft+Couplings+%26+Hubs%3A+"
@@ -10814,7 +10918,11 @@
    "category": "CNC, laser & tubes",
    "slug": "sheetmetal-tools",
    "icon": "icons/sheetmetal-tools.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Sheetmetal+%26+Laser+Tools&plugin=Sheetmetal+%26+Laser+Tools+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-sheetmetal-tools%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-sheetmetal-tools/issues/new?title=Sheetmetal+%26+Laser+Tools%3A+"
@@ -11081,7 +11189,11 @@
    "category": "3D printing",
    "slug": "snap-fits",
    "icon": "icons/snap-fits.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Snap-Fits+%26+Print+Hinges&plugin=Snap-Fits+%26+Print+Hinges+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-snap-fits%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-snap-fits/issues/new?title=Snap-Fits+%26+Print+Hinges%3A+"
@@ -11319,7 +11431,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "solidworks-importer",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: a folder",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -11405,7 +11521,11 @@
    "has_topic": false,
    "category": "Import & export",
    "slug": "step-rebuild",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Step+Rebuild&plugin=Step+Rebuild+%28https%3A%2F%2Fgithub.com%2FP-tite-tete%2Fstep-rebuild%29",
    "report_author": "https://github.com/P-tite-tete/step-rebuild/issues/new?title=Step+Rebuild%3A+"
@@ -11497,7 +11617,11 @@
    "category": "Workflow",
    "slug": "stock-nest",
    "icon": "icons/stock-nest.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Stock+%26+Sheet+Nest&plugin=Stock+%26+Sheet+Nest+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-stock-nest%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-stock-nest/issues/new?title=Stock+%26+Sheet+Nest%3A+"
@@ -11550,7 +11674,11 @@
    "category": "Analysis & simulation",
    "slug": "beam-calc",
    "icon": "icons/beam-calc.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Structural+Beam+%26+Stability+Calc&plugin=Structural+Beam+%26+Stability+Calc+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-beam-calc%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-beam-calc/issues/new?title=Structural+Beam+%26+Stability+Calc%3A+"
@@ -11799,7 +11927,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/svg-import",
    "slug": "svg-import",
    "icon": "icons/svg-import.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SVG+Vector+Importer&plugin=SVG+Vector+Importer+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-svg-import%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-svg-import/issues/new?title=SVG+Vector+Importer%3A+"
@@ -12033,7 +12165,11 @@
    "category": "Woodworking",
    "slug": "timber-frames",
    "icon": "icons/timber-frames.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Timber+%26+Carcass+Frames&plugin=Timber+%26+Carcass+Frames+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-timber-frames%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-timber-frames/issues/new?title=Timber+%26+Carcass+Frames%3A+"
@@ -12084,7 +12220,11 @@
    "category": "Analysis & simulation",
    "slug": "tolerance-fit",
    "icon": "icons/tolerance-fit.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Tolerance+Stack+%26+ISO+Fit+Lab&plugin=Tolerance+Stack+%26+ISO+Fit+Lab+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-tolerance-fit%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-tolerance-fit/issues/new?title=Tolerance+Stack+%26+ISO+Fit+Lab%3A+"
@@ -12402,7 +12542,11 @@
    "category": "Other",
    "slug": "wire-harness-suite",
    "icon": "icons/wire-harness-suite.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -12446,7 +12590,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/wood-grain",
    "slug": "wood-grain",
    "icon": "icons/wood-grain.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.79.0",
+    "date": "2027-01-01",
+    "title": "Tested 2027-01-01 on Linux: SolidCraft 0.79.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Wood+Grain+Wrap&plugin=Wood+Grain+Wrap+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-wood-grain%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-wood-grain/issues/new?title=Wood+Grain+Wrap%3A+"
