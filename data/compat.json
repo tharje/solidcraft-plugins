@@ -112,10 +112,10 @@
     "open-inspector",
     "refresh-panel"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.2",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-beam-calc/releases/download/v0.2.0/beam-calc-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-beam-calc/releases/download/v0.2.2/beam-calc-0.2.2.zip"
   },
   "bearing-generator": {
    "entries": 1,
@@ -257,10 +257,10 @@
     "fluted-door",
     "slab-door"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-cabinet-doors/releases/download/v0.1.0/cabinet-doors-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-cabinet-doors/releases/download/v0.1.1/cabinet-doors-0.1.1.zip"
   },
   "cabinet-studio": {
    "entries": 11,
@@ -465,10 +465,10 @@
     "clamping-hub",
     "shaft-collar"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-couplings/releases/download/v0.2.0/couplings-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-couplings/releases/download/v0.2.1/couplings-0.2.1.zip"
   },
   "curve-generator": {
    "entries": 9,
@@ -552,10 +552,10 @@
     "linear-scale",
     "meter-bezel"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-dials-scales/releases/download/v0.2.0/dials-scales-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-dials-scales/releases/download/v0.2.1/dials-scales-0.2.1.zip"
   },
   "digital-rain": {
    "entries": 0,
@@ -638,10 +638,10 @@
     "open-cutlist",
     "refresh-panel"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-drawer-planner/releases/download/v0.2.0/drawer-planner-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-drawer-planner/releases/download/v0.2.1/drawer-planner-0.2.1.zip"
   },
   "dutchman": {
    "entries": 1,
@@ -829,10 +829,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v1.2.0",
+   "release": "v1.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/sethvoltz/solidcraft-flatpack-laser/releases/download/v1.2.0/flatpack.zip"
+   "zip": "https://github.com/sethvoltz/solidcraft-flatpack-laser/releases/download/v1.2.1/flatpack.zip"
   },
   "foil-forge": {
    "entries": 4,
@@ -901,10 +901,10 @@
     "save",
     "history"
    ],
-   "release": "v0.7.0",
+   "release": "v0.8.0",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/releases/download/v0.7.0/solidcraft-fusion-link.zip"
+   "zip": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/releases/download/v0.8.0/solidcraft-fusion-link.zip"
   },
   "galaxy": {
    "entries": 0,
@@ -923,10 +923,10 @@
     "flat-gasket",
     "cable-grommet"
    ],
-   "release": "v0.2.0",
+   "release": "v0.3.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-gaskets-seals/releases/download/v0.2.0/gaskets-seals-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-gaskets-seals/releases/download/v0.3.1/gaskets-seals-0.3.1.zip"
   },
   "gear-generator": {
    "entries": 1,
@@ -1391,10 +1391,10 @@
    "entries": 2,
    "loads": true,
    "ran": [],
-   "release": "v0.1.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-laser-svg-export/releases/download/v0.1.0/laser-svg-export-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-laser-svg-export/releases/download/v0.2.1/laser-svg-export-0.2.1.zip"
   },
   "latches-joints": {
    "entries": 6,
@@ -1465,10 +1465,10 @@
     "shape-lightbox",
     "led-clip-rail"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-lightbox-maker/releases/download/v0.2.0/lightbox-maker-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-lightbox-maker/releases/download/v0.2.1/lightbox-maker-0.2.1.zip"
   },
   "linear-rails": {
    "entries": 1,
@@ -1976,10 +1976,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.18.0",
+   "release": "v0.18.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/stritti/revmesh/releases/download/v0.18.0/revmesh-0.18.0.zip"
+   "zip": "https://github.com/stritti/revmesh/releases/download/v0.18.1/revmesh-0.18.1.zip"
   },
   "rgb-wave": {
    "entries": 0,
@@ -2040,10 +2040,10 @@
     "louver-panel",
     "gusset-plate"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-sheetmetal-tools/releases/download/v0.1.0/sheetmetal-tools-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-sheetmetal-tools/releases/download/v0.1.1/sheetmetal-tools-0.1.1.zip"
   },
   "shipshape": {
    "entries": 32,
@@ -2188,10 +2188,10 @@
     "print-hinge",
     "snap-pin-clip"
    ],
-   "release": "v0.2.0",
+   "release": "v0.2.2",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-snap-fits/releases/download/v0.2.0/snap-fits-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-snap-fits/releases/download/v0.2.2/snap-fits-0.2.2.zip"
   },
   "solid-color-palet": {
    "entries": 4,
@@ -2509,10 +2509,10 @@
     "part-bom-plaque",
     "tolerance-gauge"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-stock-nest/releases/download/v0.1.0/stock-nest-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-stock-nest/releases/download/v0.1.1/stock-nest-0.1.1.zip"
   },
   "studio-showcase": {
    "entries": 1,
@@ -2567,10 +2567,10 @@
    "entries": 1,
    "loads": true,
    "ran": [],
-   "release": "v0.2.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-svg-import/releases/download/v0.2.0/svg-import-0.2.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-svg-import/releases/download/v0.2.1/svg-import-0.2.1.zip"
   },
   "sw-style-users-ui": {
    "entries": 0,
@@ -2732,10 +2732,10 @@
     "timber-beam-frame",
     "slatted-bench"
    ],
-   "release": "v0.1.0",
+   "release": "v0.1.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-timber-frames/releases/download/v0.1.0/timber-frames-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-timber-frames/releases/download/v0.1.1/timber-frames-0.1.1.zip"
   },
   "tolerance-fit": {
    "entries": 4,
@@ -2745,10 +2745,10 @@
     "stackup-check",
     "print-clearance-comb"
    ],
-   "release": "v0.1.0",
+   "release": "v0.2.1",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/Hainlein4711/solidcraft-tolerance-fit/releases/download/v0.1.0/tolerance-fit-0.1.0.zip"
+   "zip": "https://github.com/Hainlein4711/solidcraft-tolerance-fit/releases/download/v0.2.1/tolerance-fit-0.2.1.zip"
   },
   "tool-inserts": {
    "entries": 4,
@@ -2848,11 +2848,11 @@
    "entries": 32,
    "loads": true,
    "ran": [],
-   "release": "v1.24.0",
+   "release": "v1.34.1",
    "skipped": "asks for permissions",
    "solidcraft": "0.79.0",
    "tested": "2027-01-01",
-   "zip": "https://github.com/nihaou/wire-harness-suite/releases/download/v1.24.0/wire-harness-suite-1.24.0.zip"
+   "zip": "https://github.com/nihaou/wire-harness-suite/releases/download/v1.34.1/wire-harness-suite-1.34.1.zip"
   },
   "wood-grain": {
    "entries": 2,
