@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structural Beam &amp; Stability Calc: SolidCraft plugin by Hainlein4711</title>
+<meta name="description" content="Engineering stress, deflection, safety factor, center-of-mass stability, and mass-estimation analysis with live dialog feedback, docked inspector panel,…">
+<link rel="canonical" href="https://tharje.github.io/solidcraft-plugins/plugins/beam-calc/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SolidCraft Plugins">
+<meta property="og:title" content="Structural Beam &amp; Stability Calc: SolidCraft plugin by Hainlein4711">
+<meta property="og:description" content="Engineering stress, deflection, safety factor, center-of-mass stability, and mass-estimation analysis with live dialog feedback, docked inspector panel,…">
+<meta property="og:url" content="https://tharje.github.io/solidcraft-plugins/plugins/beam-calc/">
+<meta property="og:image" content="https://raw.githubusercontent.com/Hainlein4711/solidcraft-beam-calc/main/images/workshop-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+<script data-goatcounter="https://tharje.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Structural Beam & Stability Calc", "description": "Engineering stress, deflection, safety factor, center-of-mass stability, and mass-estimation analysis with live dialog feedback, docked inspector panel, and parametric structural beam and ribbed bracket generation.", "url": "https://tharje.github.io/solidcraft-plugins/plugins/beam-calc/", "applicationCategory": "DesignApplication", "applicationSubCategory": "SolidCraft plugin", "operatingSystem": "Windows, macOS, Linux", "author": {"@type": "Person", "name": "Hainlein4711", "url": "https://github.com/Hainlein4711"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/Hainlein4711/solidcraft-beam-calc", "softwareVersion": "0.2.0", "image": "https://raw.githubusercontent.com/Hainlein4711/solidcraft-beam-calc/main/images/workshop-card.png", "downloadUrl": "https://github.com/Hainlein4711/solidcraft-beam-calc/releases/download/v0.2.0/beam-calc-0.2.0.zip", "license": "https://spdx.org/licenses/Apache-2.0", "dateModified": "2027-01-01T01:17:45Z"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SolidCraft Plugins", "item": "https://tharje.github.io/solidcraft-plugins/"}, {"@type": "ListItem", "position": 2, "name": "Structural Beam & Stability Calc", "item": "https://tharje.github.io/solidcraft-plugins/plugins/beam-calc/"}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2v4H7a1 1 0 0 0-1 1v4a6 6 0 0 0 5 5.9V22h2v-5.1A6 6 0 0 0 18 11V7a1 1 0 0 0-1-1h-2V2h-2v4h-2V2z"/></svg>
+      <span>SolidCraft Plugins</span>
+    </a>
+    <nav>
+      <a href="../../">All plugins</a>
+      <a href="../../#install">Install</a>
+      <a href="https://github.com/tangency-labs/solidcraft">SolidCraft</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <p class="crumbs"><a href="../../">SolidCraft Plugins</a> › Structural Beam &amp; Stability Calc</p>
+  <h1><img class="icon" src="../../icons/beam-calc.svg" alt="">Structural Beam &amp; Stability Calc <span class="ver">v0.2.0</span></h1>
+  <p class="lead">Engineering stress, deflection, safety factor, center-of-mass stability, and mass-estimation analysis with live dialog feedback, docked inspector panel, and parametric structural beam and ribbed bracket generation.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Hainlein4711/solidcraft-beam-calc/releases/download/v0.2.0/beam-calc-0.2.0.zip">Download .zip</a>
+    <a class="btn gh" href="https://github.com/Hainlein4711/solidcraft-beam-calc">Source on GitHub</a>
+  </div>
+  <img class="hero-pic" src="https://raw.githubusercontent.com/Hainlein4711/solidcraft-beam-calc/main/images/workshop-card.png" alt="Structural Beam &amp; Stability Calc in SolidCraft">
+  <div class="cols">
+    <section>
+      <h2>What it adds to SolidCraft</h2>
+      <ul><li>beam-sizer</li><li>cg-stability</li><li>ribbed-bracket</li><li>wall-mass-check</li><li>open-inspector</li><li>refresh-panel</li><li>edit-last</li></ul>
+      <h2>Install Structural Beam &amp; Stability Calc</h2>
+      <ol>
+        <li>Download the zip above (from release v0.2.0).</li>
+        <li>In SolidCraft: <b>Plugins › Install plugin…</b> and pick the zip.</li>
+        <li>Run it from the <b>Plugins</b> menu, or its button in the ribbon (SolidCraft 0.42 and later).</li>
+      </ol>
+      <p>Questions and bug reports go to the plugin's author, in the
+        <a href="https://github.com/Hainlein4711/solidcraft-beam-calc/issues">issues on GitHub</a>. If it crashes SolidCraft, harms a design
+        or looks unsafe, please also <a href="https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&amp;title=%5BPlugin+problem%5D+Structural+Beam+%26+Stability+Calc&amp;plugin=Structural+Beam+%26+Stability+Calc+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-beam-calc%29">report it to this list</a>, so others can be warned.</p>
+    </section>
+    <aside>
+      <dl class="facts"><dt>Author</dt><dd><a href="https://github.com/Hainlein4711">Hainlein4711</a></dd><dt>Category</dt><dd><a href="../../?category=Analysis%20%26%20simulation">Analysis &amp; simulation</a></dd><dt>Version</dt><dd>0.2.0</dd><dt>Latest release</dt><dd><a href="https://github.com/Hainlein4711/solidcraft-beam-calc/releases/tag/v0.2.0">v0.2.0</a> (2027-01-01)</dd><dt>Licence</dt><dd>Apache-2.0</dd><dt>GitHub</dt><dd>★ 0 stars · ⬇ 5 downloads</dd></dl>
+      <div class="chips"><span>analysis</span><span>beam</span><span>cad</span><span>mechanics</span><span>simulation</span><span>stress</span><span>structural</span></div>
+    </aside>
+  </div>
+  <section class="notes">
+    <h2>What's new in v0.2.0 (2027-01-01)</h2>
+    <h3>Release v0.2.0</h3>
+<p>Live intelligence &amp; docked panel upgrade for <b>Structural Beam &amp; Stability Calc (<code>beam-calc</code>)</b>:</p>
+<ul><li><b>Live Dialog Feedback (<code>dialog@0.1</code>)</b>: <code>beam-sizer</code> and <code>ribbed-bracket</code> now compute bending stress, deflection, safety factor, yield status, and mass live as you adjust parameters.</li><li><b>Docked Structural &amp; CG Inspector (<code>ui@0.1</code> + <code>design@0.1</code>)</b>: live-synced side/bottom panel showing design stability, tip-over angle, center of mass, and per-body volume/equivalent wall thickness with automatic <code>design.changed</code> refresh.</li><li><b>Per-User Material Memory (<code>user-storage@0.1</code>)</b>: remembers your preferred material across designs.</li><li><b>Distance-to-Body Check</b>: <code>wall-mass-check</code> now reports exact <code>min_center_clearance_mm</code> via <code>inspect.distance_to_body</code>.</li></ul>
+    <p><a href="https://github.com/Hainlein4711/solidcraft-beam-calc/releases/tag/v0.2.0">The release on GitHub ›</a></p>
+  </section>
+  <section class="more">
+    <h2>Similar SolidCraft plugins</h2>
+    <ul><li><a href="../topopt/">TopOpt</a> <span>Topology optimization: pick a design body, supports and loads; get a lightweight, stiff…</span></li><li><a href="../gen-design-engine/">Generative Design Engine</a> <span>Quick bracket from weight + material, material library (sourced cards), material report,…</span></li><li><a href="../tolerance-fit/">Tolerance Stack &amp; ISO Fit Lab</a> <span>Tolerance stack-up analysis, ISO 286 hole/shaft fit simulation, and calibrated 3D-print…</span></li><li><a href="../solidcraft-trivariate/">SolidCraft Trivariate</a> <span>Construction volumique native et simulation élastique des corps NURBS.</span></li><li><a href="../support-fins-en/">Support Fins</a> <span>Supports for 3D printing right in the model, after PrintFins: fins with tines and bed…</span></li><li><a href="../deviation-check/">Surface Deviation Check</a> <span>Colors a scan or a model by how far the two are apart, with adjustable ranges and colors.</span></li></ul>
+    <p><a href="../../">All SolidCraft plugins ›</a></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>A community list of <a href="https://github.com/tangency-labs/solidcraft">SolidCraft</a> plugins, not made by Tangency Labs. Each plugin belongs to its author.
+    <a href="https://github.com/tharje/solidcraft-plugins">This list on GitHub</a>.</span>
+</footer>
+</body>
+</html>
