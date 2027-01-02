@@ -5081,7 +5081,11 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "learn",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+SolidCraft+Learn&plugin=SolidCraft+Learn+%28https%3A%2F%2Fgithub.com%2Fraykholo%2Fsolidcraft-learn%29",
    "report_author": "https://github.com/raykholo/solidcraft-learn/issues/new?title=SolidCraft+Learn%3A+"
@@ -5788,7 +5792,11 @@
    "category": "Hardware & fasteners",
    "workshop": "https://workshop.solidcraft.io/plugin/carl-svensson/astro-adapter",
    "slug": "astro-adapter",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Astro+Adapter&plugin=Astro+Adapter+%28https%3A%2F%2Fgithub.com%2Fcecomp64%2Fsc-astro-adapters%29",
    "report_author": "https://github.com/cecomp64/sc-astro-adapters/issues/new?title=Astro+Adapter%3A+"
@@ -7575,7 +7583,11 @@
    "workshop": "https://workshop.solidcraft.io/plugin/hainlein/enclosures",
    "slug": "enclosures",
    "icon": "icons/enclosures.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Enclosures&plugin=Enclosures+%28https%3A%2F%2Fgithub.com%2FHainlein4711%2Fsolidcraft-enclosures%29",
    "report_author": "https://github.com/Hainlein4711/solidcraft-enclosures/issues/new?title=Enclosures%3A+"
@@ -12844,7 +12856,11 @@
    "category": "Other",
    "slug": "wire-harness-suite",
    "icon": "icons/wire-harness-suite.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
