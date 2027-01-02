@@ -1360,7 +1360,11 @@
    "has_topic": false,
    "category": "3D printing",
    "slug": "solidcraft-bumpmesh",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+BumpMesh+Surface+Texturing&plugin=BumpMesh+Surface+Texturing+%28https%3A%2F%2Fgithub.com%2Fzeekens%2Fsolidcraft-plugin-bumpmesh%29",
    "report_author": "https://github.com/zeekens/solidcraft-plugin-bumpmesh/issues/new?title=BumpMesh+Surface+Texturing%3A+"
@@ -7799,7 +7803,11 @@
    "category": "CNC, laser & tubes",
    "workshop": "https://workshop.solidcraft.io/plugin/notzenworks/fretboard-workbench",
    "slug": "fretboard-workbench",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files",
     "title": "SolidCraft asks you to allow this when you install the plugin."
@@ -7886,7 +7894,11 @@
    "category": "Other",
    "slug": "fusion-library",
    "icon": "icons/fusion-library.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Runs in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release and ran every command with its default values."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Fusion+library&plugin=Fusion+library+%28https%3A%2F%2Fgithub.com%2Ffox-torch%2Ffusion-bridge-for-solidcraft%29",
    "report_author": "https://github.com/fox-torch/fusion-bridge-for-solidcraft/issues/new?title=Fusion+library%3A+"
@@ -8341,7 +8353,11 @@
    "category": "Shapes & patterns",
    "slug": "infill",
    "icon": "icons/infill.svg",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. Its commands need something picked or set up first, so they weren't all run."
+   },
    "asks": null,
    "report": "https://github.com/tharje/solidcraft-plugins/issues/new?template=plugin-problem.yml&title=%5BPlugin+problem%5D+Infill&plugin=Infill+%28https%3A%2F%2Fgithub.com%2FCP304%2Fsolidcraft-infill%29",
    "report_author": "https://github.com/CP304/solidcraft-infill/issues/new?title=Infill%3A+"
@@ -10297,7 +10313,11 @@
    "has_topic": true,
    "category": "3D printing",
    "slug": "part-vault",
-   "tested": null,
+   "tested": {
+    "label": "✓ Loads in SolidCraft 0.80.0",
+    "date": "2027-01-02",
+    "title": "Tested 2027-01-02 on Linux: SolidCraft 0.80.0 loaded this release. It asks for file access or sensitive commands, so it wasn't run."
+   },
    "asks": {
     "label": "Asks for: files, extra SolidCraft commands",
     "title": "SolidCraft asks you to allow this when you install the plugin."
